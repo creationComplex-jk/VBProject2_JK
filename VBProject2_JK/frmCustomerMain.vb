@@ -1,9 +1,22 @@
 ﻿Public Class frmCustomerMain
-    Dim intCustomerID As Integer ' A class variable
+    Dim intCustomerID As Integer
     Public Sub New(ByVal intReceivedValue As Integer)
         InitializeComponent()
         intCustomerID = intReceivedValue
     End Sub
 
+    Private Sub btnUpdateCustomer_Click(sender As Object, e As EventArgs) Handles btnUpdateCustomer.Click
+        Dim frmCustomerUpdate As New frmCustomerUpdate(intCustomerID)
+        frmCustomerUpdate.ShowDialog()
+    End Sub
 
+    Private Sub btnCustomerFlights_Click(sender As Object, e As EventArgs) Handles btnCustomerFlights.Click
+        Dim frmCustomerFlights As New frmCustomerFlights(intCustomerID)
+        frmCustomerFlights.ShowDialog()
+    End Sub
+
+    Private Sub btnShowFlights_Click(sender As Object, e As EventArgs) Handles btnShowFlights.Click
+        Dim frmShowFlights As New frmShowFlights(intCustomerID)
+        frmShowFlights.ShowDialog()
+    End Sub
 End Class
