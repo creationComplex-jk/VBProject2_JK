@@ -59,7 +59,7 @@ Public Class frmCustomerUpdate
                 $"
                 UPDATE TPassengers
                 SET strFirstName = '{txtFirstName.Text}', strLastName = '{txtLastName.Text}', strCity = '{txtCity.Text}', intStateID = '{cboStates.SelectedValue}', strZip = '{txtZip.Text}', strPhoneNumber = '{txtPhoneNumber.Text}',strEmail = '{txtEmail.Text}'
-                WHERE intPassengerID = {cboPassengers.SelectedValue}
+                WHERE intPassengerID = {intCustomerID}
                 "
             Using command As New SQLiteCommand(strUpdateQuery, conn)
                 command.ExecuteNonQuery()

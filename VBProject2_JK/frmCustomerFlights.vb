@@ -4,4 +4,6 @@
         InitializeComponent()
         intCustomerID = intReceivedValue
     End Sub
+
+
 End Class
