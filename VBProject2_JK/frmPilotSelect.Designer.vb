@@ -22,9 +22,52 @@ Partial Class frmPilotSelect
     'Do not modify it using the code editor.
     <System.Diagnostics.DebuggerStepThrough()> _
     Private Sub InitializeComponent()
-        components = New System.ComponentModel.Container
-        Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
-        Me.ClientSize = New System.Drawing.Size(800, 450)
-        Me.Text = "frmPilotSelect"
+        btnSubmit = New Button()
+        cboPilots = New ComboBox()
+        Label1 = New Label()
+        SuspendLayout()
+        ' 
+        ' btnSubmit
+        ' 
+        btnSubmit.Location = New Point(71, 151)
+        btnSubmit.Name = "btnSubmit"
+        btnSubmit.Size = New Size(110, 63)
+        btnSubmit.TabIndex = 2
+        btnSubmit.Text = "Submit"
+        btnSubmit.UseVisualStyleBackColor = True
+        ' 
+        ' cboPilots
+        ' 
+        cboPilots.FormattingEnabled = True
+        cboPilots.Location = New Point(71, 31)
+        cboPilots.Name = "cboPilots"
+        cboPilots.Size = New Size(151, 28)
+        cboPilots.TabIndex = 3
+        ' 
+        ' Label1
+        ' 
+        Label1.AutoSize = True
+        Label1.Location = New Point(17, 34)
+        Label1.Name = "Label1"
+        Label1.Size = New Size(48, 20)
+        Label1.TabIndex = 4
+        Label1.Text = "Pilots:"
+        ' 
+        ' frmPilotSelect
+        ' 
+        AutoScaleDimensions = New SizeF(8F, 20F)
+        AutoScaleMode = AutoScaleMode.Font
+        ClientSize = New Size(256, 270)
+        Controls.Add(Label1)
+        Controls.Add(cboPilots)
+        Controls.Add(btnSubmit)
+        Name = "frmPilotSelect"
+        Text = "frmPilotSelect"
+        ResumeLayout(False)
+        PerformLayout()
     End Sub
+
+    Friend WithEvents btnSubmit As Button
+    Friend WithEvents cboPilots As ComboBox
+    Friend WithEvents Label1 As Label
 End Class

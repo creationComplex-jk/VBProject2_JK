@@ -24,4 +24,9 @@ Public Class frmCustomerSelect
     Private Sub btnAddCustomer_Click(sender As Object, e As EventArgs) Handles btnAddCustomer.Click
         frmCustomerAdd.Show()
     End Sub
+
+    Private Sub btnSubmit_Click(sender As Object, e As EventArgs) Handles btnSubmit.Click
+        Dim frmCustomerMain As New frmCustomerMain(cboCustomers.SelectedValue)
+        frmCustomerMain.ShowDialog()
+    End Sub
 End Class

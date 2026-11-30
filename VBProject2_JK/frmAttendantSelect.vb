@@ -1,3 +1,28 @@
-﻿Public Class frmAttendantSelect
+﻿Imports System.Data.SQLite
 
+Public Class frmAttendantSelect
+    Private Sub frmAttendantSelect_Load(sender As Object, e As EventArgs) Handles MyBase.Load
+        Using conn As New SQLiteConnection(connectionString)
+            conn.Open()
+            Dim strAttendantQuery As String =
+                "
+                SELECT intAttendantID, strLastName
+                FROM TAttendants
+                "
+            Using command As New SQLiteCommand(strAttendantQuery, conn)
+                Dim adapter As New SQLiteDataAdapter(command)
+                Dim dataTable As New DataTable()
+                adapter.Fill(dataTable)
+
+                cboAttendants.DataSource = dataTable
+                cboAttendants.DisplayMember = "strLastName"
+                cboAttendants.ValueMember = "intAttendantID"
+            End Using
+        End Using
+    End Sub
+
+    Private Sub btnSubmit_Click(sender As Object, e As EventArgs) Handles btnSubmit.Click
+        Dim frmCustomerMain As New frmCustomerMain(cboAttendants.SelectedValue)
+        frmCustomerMain.ShowDialog()
+    End Sub
 End Class
