@@ -6,12 +6,12 @@
     End Sub
 
     Private Sub btnUpdatePilots_Click(sender As Object, e As EventArgs) Handles btnUpdatePilots.Click
-        Dim frmUpdatePilots As New frmUpdatePilots(intPilotID)
+        Dim frmUpdatePilots As New frmPilotUpdate(intPilotID)
         frmUpdatePilots.ShowDialog()
     End Sub
 
     Private Sub btnShowPilotFlights_Click(sender As Object, e As EventArgs) Handles btnShowPilotFlights.Click
-        Dim frmShowPilotFlights As New frmShowPilotFlights(intPilotID)
+        Dim frmShowPilotFlights As New frmPilotShowFlights(intPilotID)
         frmShowPilotFlights.ShowDialog()
     End Sub
 End Class

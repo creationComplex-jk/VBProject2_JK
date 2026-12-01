@@ -1,13 +1,13 @@
 ﻿Imports System.Data.SQLite
 
-Public Class frmUpdatePilots
+Public Class frmPilotUpdate
     Dim intPilotID As Integer
     Public Sub New(ByVal intReceivedValue As Integer)
         InitializeComponent()
         intPilotID = intReceivedValue
     End Sub
 
-    Private Sub frmUpdatePilots_Load(sender As Object, e As EventArgs) Handles MyBase.Load
+    Private Sub frmPilotupdate_Load(sender As Object, e As EventArgs) Handles MyBase.Load
         Using conn As New SQLiteConnection(connectionString)
             conn.Open()
             Dim strRoleQuery As String =

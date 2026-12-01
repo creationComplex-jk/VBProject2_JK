@@ -4,4 +4,14 @@
         InitializeComponent()
         intAttendantID = intReceivedValue
     End Sub
+
+    Private Sub btnUpdateAttendants_Click(sender As Object, e As EventArgs) Handles btnUpdateAttendants.Click
+        Dim frmAttendantUpdate As New frmAttendantUpdate(intAttendantID)
+        frmAttendantUpdate.ShowDialog()
+    End Sub
+
+    Private Sub btnShowAttendantFlights_Click(sender As Object, e As EventArgs) Handles btnShowAttendantFlights.Click
+        Dim frmAttendantShowFlights As New frmAttendantShowFlights(intAttendantID)
+        frmAttendantShowFlights.ShowDialog()
+    End Sub
 End Class

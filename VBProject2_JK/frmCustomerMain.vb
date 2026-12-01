@@ -16,7 +16,7 @@
     End Sub
 
     Private Sub btnShowFlights_Click(sender As Object, e As EventArgs) Handles btnShowFlights.Click
-        Dim frmShowFlights As New frmShowFlights(intCustomerID)
+        Dim frmShowFlights As New frmCustomerShowFlights(intCustomerID)
         frmShowFlights.ShowDialog()
     End Sub
 End Class

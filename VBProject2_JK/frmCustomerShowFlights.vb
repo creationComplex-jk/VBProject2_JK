@@ -1,21 +1,21 @@
 ﻿Imports System.Data.SQLite
 
-Public Class frmShowPilotFlights
-    Dim intPilotID As Integer
+Public Class frmCustomerShowFlights
+    Dim intCustomerID As Integer
     Public Sub New(ByVal intReceivedValue As Integer)
         InitializeComponent()
-        intPilotID = intReceivedValue
+        intCustomerID = intReceivedValue
     End Sub
 
-    Private Sub frmShowPassenger_Load(sender As Object, e As EventArgs) Handles MyBase.Load
+    Private Sub frmCustomerShowFlights_Load(sender As Object, e As EventArgs) Handles MyBase.Load
         Using conn As New SQLiteConnection(connectionString)
             conn.Open()
             Dim strFlightQuery As String =
                 $"
                 SELECT (TFlights.intFlightID || ', ' || TFlights.strFlightNumber || ', ' || TFlights.dtmFlightDate || ', ' || TFlights.dtmTimeOfDeparture || ', ' || TFlights.dtmTimeOfLanding || ', ' || TFlights.intFromAirportID || ', ' || TFlights.intToAirportID || ', ' || TFlights.intMilesFlown || ', ' || TPlanes.strPlaneNumber) AS FlightData
-                FROM TPlanes JOIN TFlights JOIN TPilotFlights JOIN TPilots
-                ON TPlanes.intPlaneID = TFlights.intPlaneID AND TFlights.intFlightID = TPilotFlights.intFlightID AND TPilotFlights.intPilotID = TPilots.intPilotID
-                WHERE TPilots.intPilotID = {intPilotID}
+                FROM TPlanes JOIN TFlights JOIN TFlightPassengers JOIN TPassengers
+                ON TPlanes.intPlaneID = TFlights.intPlaneID AND TFlights.intFlightID = TFlightPassengers.intFlightID AND TFlightPassengers.intPassengerID = TPassengers.intPassengerID
+                WHERE TPassengers.intPassengerID = {intCustomerID}
                 "
             Using command As New SQLiteCommand(strFlightQuery, conn)
                 Dim adapter As New SQLiteDataAdapter(command)
@@ -29,9 +29,9 @@ Public Class frmShowPilotFlights
             Dim strMilesQuery As String =
                 $"
                 SELECT SUM(intMilesFlown)
-                FROM TFlights JOIN TPilotFlights JOIN TPilots
-                ON TFlights.intPlaneID AND TFlights.intFlightID = TPilotFlights.intFlightID AND TPilotFlights.intPilotID = TPilots.intPilotID
-                WHERE TPilots.intPilotID = {intPilotID}
+                FROM TFlights JOIN TFlightPassengers JOIN TPassengers
+                ON TFlights.intPlaneID AND TFlights.intFlightID = TFlightPassengers.intFlightID AND TFlightPassengers.intPassengerID = TPassengers.intPassengerID
+                WHERE TPassengers.intPassengerID = {intCustomerID}
                 "
             Using command As New SQLiteCommand(strMilesQuery, conn)
                 Using reader As SQLiteDataReader = command.ExecuteReader()
