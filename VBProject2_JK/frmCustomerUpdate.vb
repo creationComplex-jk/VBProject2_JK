@@ -58,7 +58,7 @@ Public Class frmCustomerUpdate
             Dim strUpdateQuery As String =
                 $"
                 UPDATE TPassengers
-                SET strFirstName = '{txtFirstName.Text}', strLastName = '{txtLastName.Text}', strCity = '{txtCity.Text}', intStateID = '{cboStates.SelectedValue}', strZip = '{txtZip.Text}', strPhoneNumber = '{txtPhoneNumber.Text}',strEmail = '{txtEmail.Text}'
+                SET strFirstName = '{txtFirstName.Text}', strLastName = '{txtLastName.Text}', strAddress = '{txtAddress.Text}', strCity = '{txtCity.Text}', intStateID = '{cboStates.SelectedValue}', strZip = '{txtZip.Text}', strPhoneNumber = '{txtPhoneNumber.Text}',strEmail = '{txtEmail.Text}'
                 WHERE intPassengerID = {intCustomerID}
                 "
             Using command As New SQLiteCommand(strUpdateQuery, conn)

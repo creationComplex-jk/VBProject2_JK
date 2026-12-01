@@ -22,7 +22,7 @@ Public Class frmPilotSelect
     End Sub
 
     Private Sub btnSubmit_Click(sender As Object, e As EventArgs) Handles btnSubmit.Click
-        Dim frmCustomerMain As New frmCustomerMain(cboPilots.SelectedValue)
-        frmCustomerMain.ShowDialog()
+        Dim frmPilotMain As New frmPilotMain(cboPilots.SelectedValue)
+        frmPilotMain.ShowDialog()
     End Sub
 End Class
