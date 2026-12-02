@@ -17,6 +17,7 @@
     End Sub
 
     Private Sub btnStatistics_Click(sender As Object, e As EventArgs) Handles btnStatistics.Click
+        'Console.WriteLine("lorem ipsum")
         frmOverallStatistics.ShowDialog()
     End Sub
 End Class

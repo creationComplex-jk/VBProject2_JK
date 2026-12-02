@@ -58,11 +58,11 @@ Partial Class frmMain
         ' 
         ' btnStatistics
         ' 
-        btnStatistics.Location = New Point(348, 180)
+        btnStatistics.Location = New Point(341, 191)
         btnStatistics.Name = "btnStatistics"
-        btnStatistics.Size = New Size(107, 60)
+        btnStatistics.Size = New Size(131, 60)
         btnStatistics.TabIndex = 6
-        btnStatistics.Text = "Statistics"
+        btnStatistics.Text = "FLyMe2theMoon Statistics"
         btnStatistics.UseVisualStyleBackColor = True
         ' 
         ' btnCustomer
