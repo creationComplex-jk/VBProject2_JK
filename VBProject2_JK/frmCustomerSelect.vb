@@ -6,7 +6,7 @@ Public Class frmCustomerSelect
             conn.Open()
             Dim strPassengerQuery As String =
                 "
-                SELECT intPassengerID, strLastName
+                SELECT intPassengerID, (strFirstName || ' ' || strLastName) AS strFullName
                 FROM TPassengers
                 "
             Using command As New SQLiteCommand(strPassengerQuery, conn)
@@ -15,7 +15,7 @@ Public Class frmCustomerSelect
                 adapter.Fill(dataTable)
 
                 cboCustomers.DataSource = dataTable
-                cboCustomers.DisplayMember = "strLastName"
+                cboCustomers.DisplayMember = "strFullName"
                 cboCustomers.ValueMember = "intPassengerID"
             End Using
         End Using

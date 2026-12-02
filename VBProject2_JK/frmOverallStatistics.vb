@@ -11,8 +11,8 @@ Public Class frmOverallStatistics
                 "
             Dim strFlightsQuery As String =
                 "
-                SELECT COUNT(intFlightID)
-                FROM TFlights
+                SELECT COUNT(intFlightPassengerID)
+                FROM TFlightPassengers
                 "
             Dim strMilesQuery As String =
                 "

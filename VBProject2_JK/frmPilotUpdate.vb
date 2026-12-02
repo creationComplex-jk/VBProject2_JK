@@ -57,7 +57,7 @@ Public Class frmPilotUpdate
                 $"
                 UPDATE TPilots
                 SET strFirstName = '{txtFirstName.Text}', strLastName = '{txtLastName.Text}', strEmployeeID = '{txtEmployeeID.Text}', dtmDateOfHire = '{txtHireDate.Text}', dtmDateOfTermination = '{txtTerminationDate.Text}', dtmDateOfLicense = '{txtLicenseDate.Text}', intPilotRoleID = '{cboPilotRole.SelectedValue}'
-                WHERE intPassengerID = {intPilotID}
+                WHERE intPilotID = {intPilotID}
                 "
             Using command As New SQLiteCommand(strUpdateQuery, conn)
                 command.ExecuteNonQuery()
