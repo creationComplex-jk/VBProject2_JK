@@ -29,18 +29,18 @@ Public Class frmAttendantUpdate
         End Using
     End Sub
 
-    Private Sub btnExit_Click(sender As Object, e As EventArgs)
-        Close()
+    Private Sub btnExit_Click(sender As Object, e As EventArgs) Handles btnExit.Click
+        Me.Close()
     End Sub
 
-    Private Sub btnSubmit_Click(sender As Object, e As EventArgs)
+    Private Sub btnSubmit_Click(sender As Object, e As EventArgs) Handles btnSubmit.Click
         Using conn As New SQLiteConnection(connectionString)
             conn.Open()
             Dim strUpdateQuery =
                 $"
                 UPDATE TAttendants
                 SET strFirstName = '{txtFirstName.Text}', strLastName = '{txtLastName.Text}', strEmployeeID = '{txtEmployeeID.Text}', dtmDateOfHire = '{txtHireDate.Text}', dtmDateOfTermination = '{txtTerminationDate.Text}'
-                WHERE intPassengerID = {intAttendantID}
+                WHERE intAttendantID = {intAttendantID}
                 "
             Using command As New SQLiteCommand(strUpdateQuery, conn)
                 command.ExecuteNonQuery()

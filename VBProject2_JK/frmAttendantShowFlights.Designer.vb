@@ -26,7 +26,7 @@ Partial Class frmAttendantShowFlights
         Label2 = New Label()
         Label1 = New Label()
         btnExit = New Button()
-        lstPilotFlights = New ListBox()
+        lstAttendantFlights = New ListBox()
         SuspendLayout()
         ' 
         ' lblTotalMilesFlown
@@ -66,14 +66,14 @@ Partial Class frmAttendantShowFlights
         btnExit.Text = "Exit"
         btnExit.UseVisualStyleBackColor = True
         ' 
-        ' lstPilotFlights
+        ' lstAttendantFlights
         ' 
-        lstPilotFlights.FormattingEnabled = True
-        lstPilotFlights.Location = New Point(11, 39)
-        lstPilotFlights.Margin = New Padding(2)
-        lstPilotFlights.Name = "lstPilotFlights"
-        lstPilotFlights.Size = New Size(778, 284)
-        lstPilotFlights.TabIndex = 28
+        lstAttendantFlights.FormattingEnabled = True
+        lstAttendantFlights.Location = New Point(11, 39)
+        lstAttendantFlights.Margin = New Padding(2)
+        lstAttendantFlights.Name = "lstAttendantFlights"
+        lstAttendantFlights.Size = New Size(778, 284)
+        lstAttendantFlights.TabIndex = 28
         ' 
         ' frmAttendantShowFlights
         ' 
@@ -84,7 +84,7 @@ Partial Class frmAttendantShowFlights
         Controls.Add(Label2)
         Controls.Add(Label1)
         Controls.Add(btnExit)
-        Controls.Add(lstPilotFlights)
+        Controls.Add(lstAttendantFlights)
         Name = "frmAttendantShowFlights"
         Text = "ShowAttendantFlights"
         ResumeLayout(False)
@@ -95,5 +95,5 @@ Partial Class frmAttendantShowFlights
     Friend WithEvents Label2 As Label
     Friend WithEvents Label1 As Label
     Friend WithEvents btnExit As Button
-    Friend WithEvents lstPilotFlights As ListBox
+    Friend WithEvents lstAttendantFlights As ListBox
 End Class

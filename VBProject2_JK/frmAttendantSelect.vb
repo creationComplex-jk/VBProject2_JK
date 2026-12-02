@@ -22,7 +22,7 @@ Public Class frmAttendantSelect
     End Sub
 
     Private Sub btnSubmit_Click(sender As Object, e As EventArgs) Handles btnSubmit.Click
-        Dim frmCustomerMain As New frmCustomerMain(cboAttendants.SelectedValue)
-        frmCustomerMain.ShowDialog()
+        Dim frmAttendantMain As New frmAttendantMain(cboAttendants.SelectedValue)
+        frmAttendantMain.ShowDialog()
     End Sub
 End Class

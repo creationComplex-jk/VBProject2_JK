@@ -32,7 +32,7 @@ Public Class frmCustomerFlights
             Dim intNextPrimaryKey As Integer
             Dim strKeyQuery As String =
                 "
-                SELECT MAX(intPilotID) + 1
+                SELECT MAX(intFlightPassengerID) + 1
                 FROM TFlightPassengers
                 "
             Using command As New SQLiteCommand(strKeyQuery, conn)

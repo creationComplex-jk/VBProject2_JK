@@ -18,12 +18,18 @@ Public Class frmAttendantShowFlights
                 WHERE TAttendants.intAttendantID = {intAttendantID}
                 "
             Using command As New SQLiteCommand(strFlightQuery, conn)
-                Dim adapter As New SQLiteDataAdapter(command)
-                Dim dataTable As New DataTable()
-                adapter.Fill(dataTable)
-
-                lstPilotFlights.DataSource = dataTable
-                lstPilotFlights.DisplayMember = "FlightData"
+                Using reader As SQLiteDataReader = command.ExecuteReader()
+                    If reader.Read() = Nothing Then
+                        lstAttendantFlights.Items.Add("No Flights")
+                    Else
+                        reader.Close()
+                        Dim adapter As New SQLiteDataAdapter(command)
+                        Dim dataTable As New DataTable()
+                        adapter.Fill(dataTable)
+                        lstAttendantFlights.DataSource = dataTable
+                        lstAttendantFlights.DisplayMember = "FlightData"
+                    End If
+                End Using
             End Using
 
             Dim strMilesQuery As String =
@@ -36,7 +42,11 @@ Public Class frmAttendantShowFlights
             Using command As New SQLiteCommand(strMilesQuery, conn)
                 Using reader As SQLiteDataReader = command.ExecuteReader()
                     reader.Read()
-                    lblTotalMilesFlown.Text = reader.GetInt32(0)
+                    If reader.IsDBNull(0) = True Then
+                        lblTotalMilesFlown.Text = 0
+                    Else
+                        lblTotalMilesFlown.Text = reader.GetInt32(0)
+                    End If
                 End Using
             End Using
         End Using
