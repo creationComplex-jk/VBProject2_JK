@@ -22,7 +22,7 @@ Public Class frmAdminAttendantFlights
             Dim strFlightQuery As String =
                 "
                 SELECT intFlightID, strFlightNumber
-                FROM TPilotRoles
+                FROM TFlights
                 "
             Using command As New SQLiteCommand(strFlightQuery, conn)
                 Dim adapter As New SQLiteDataAdapter(command)

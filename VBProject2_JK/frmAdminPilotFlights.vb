@@ -7,7 +7,7 @@ Public Class frmAdminPilotFlights
             Dim strPilotQuery As String =
                 "
                 SELECT intPilotID, (strFirstName || ' ' || strLastName) AS strFullName
-                FROM TPilotRoles
+                FROM TPilots
                 "
             Using command As New SQLiteCommand(strPilotQuery, conn)
                 Dim adapter As New SQLiteDataAdapter(command)
@@ -22,7 +22,7 @@ Public Class frmAdminPilotFlights
             Dim strFlightQuery As String =
                 "
                 SELECT intFlightID, strFlightNumber
-                FROM TPilotRoles
+                FROM TFlights
                 "
             Using command As New SQLiteCommand(strFlightQuery, conn)
                 Dim adapter As New SQLiteDataAdapter(command)
