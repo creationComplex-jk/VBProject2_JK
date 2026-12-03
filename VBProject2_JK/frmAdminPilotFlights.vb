@@ -37,6 +37,30 @@ Public Class frmAdminPilotFlights
     End Sub
 
     Private Sub btnSubmit_Click(sender As Object, e As EventArgs) Handles btnSubmit.Click
+        Using conn As New SQLiteConnection(connectionString)
+            conn.Open()
+            Dim intNextPrimaryKey As Integer
+            Dim strKeyQuery As String =
+                "
+                SELECT MAX(intPilotFlightID) + 1
+                FROM TPilotFlights
+                "
+            Using command As New SQLiteCommand(strKeyQuery, conn)
+                Using reader As SQLiteDataReader = command.ExecuteReader()
+                    reader.Read()
+                    intNextPrimaryKey = reader.GetInt32(0)
+                End Using
+            End Using
 
+            Dim strInsertQuery As String =
+                $"
+                INSERT INTO TPilotFlights
+                VALUES
+                ({intNextPrimaryKey}, '{cboPilots.SelectedValue}', '{cboFlights.SelectedValue});
+                "
+            Using command As New SQLiteCommand(strInsertQuery, conn)
+                command.ExecuteNonQuery()
+            End Using
+        End Using
     End Sub
 End Class
