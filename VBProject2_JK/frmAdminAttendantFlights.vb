@@ -56,10 +56,11 @@ Public Class frmAdminAttendantFlights
                 $"
                 INSERT INTO TAttendantFlights
                 VALUES
-                ({intNextPrimaryKey}, '{cboAttendants.SelectedValue}', '{cboFlights.SelectedValue});
+                ({intNextPrimaryKey}, '{cboAttendants.SelectedValue}', '{cboFlights.SelectedValue}');
                 "
             Using command As New SQLiteCommand(strInsertQuery, conn)
                 command.ExecuteNonQuery()
+                MessageBox.Show("Flight Added!")
             End Using
         End Using
     End Sub

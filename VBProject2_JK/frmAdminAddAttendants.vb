@@ -21,10 +21,11 @@ Public Class frmAdminAddAttendants
                 $"
                 INSERT INTO TAttendants
                 VALUES
-                ({intNextPrimaryKey}, '{txtFirstName.Text}', '{txtLastName.Text}', {txtEmployeeID.Text}, '{txtDateOfHire.Text}', '{txtDateOfTermination.Text});
+                ({intNextPrimaryKey}, '{txtFirstName.Text}', '{txtLastName.Text}', {txtEmployeeID.Text}, '{txtDateOfHire.Text}', '{txtDateOfTermination.Text}');
                 "
             Using command As New SQLiteCommand(strInsertQuery, conn)
                 command.ExecuteNonQuery()
+                MessageBox.Show("Attendant Added!")
             End Using
         End Using
     End Sub

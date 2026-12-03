@@ -45,6 +45,7 @@ Public Class frmAdminAddPilots
                 "
             Using command As New SQLiteCommand(strInsertQuery, conn)
                 command.ExecuteNonQuery()
+                MessageBox.Show("Pilot Added!")
             End Using
         End Using
     End Sub
