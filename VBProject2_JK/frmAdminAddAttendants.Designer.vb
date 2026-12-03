@@ -38,7 +38,7 @@ Partial Class frmAdminAddAttendants
         ' btnSubmit
         ' 
         btnSubmit.Location = New Point(45, 64)
-        btnSubmit.Margin = New Padding(2, 2, 2, 2)
+        btnSubmit.Margin = New Padding(2)
         btnSubmit.Name = "btnSubmit"
         btnSubmit.Size = New Size(148, 163)
         btnSubmit.TabIndex = 0
@@ -48,7 +48,7 @@ Partial Class frmAdminAddAttendants
         ' txtFirstName
         ' 
         txtFirstName.Location = New Point(449, 31)
-        txtFirstName.Margin = New Padding(2, 2, 2, 2)
+        txtFirstName.Margin = New Padding(2)
         txtFirstName.Name = "txtFirstName"
         txtFirstName.Size = New Size(63, 27)
         txtFirstName.TabIndex = 2
@@ -56,7 +56,7 @@ Partial Class frmAdminAddAttendants
         ' txtDateOfTermination
         ' 
         txtDateOfTermination.Location = New Point(449, 227)
-        txtDateOfTermination.Margin = New Padding(2, 2, 2, 2)
+        txtDateOfTermination.Margin = New Padding(2)
         txtDateOfTermination.Name = "txtDateOfTermination"
         txtDateOfTermination.Size = New Size(63, 27)
         txtDateOfTermination.TabIndex = 4
@@ -64,7 +64,7 @@ Partial Class frmAdminAddAttendants
         ' txtLastName
         ' 
         txtLastName.Location = New Point(449, 83)
-        txtLastName.Margin = New Padding(2, 2, 2, 2)
+        txtLastName.Margin = New Padding(2)
         txtLastName.Name = "txtLastName"
         txtLastName.Size = New Size(63, 27)
         txtLastName.TabIndex = 5
@@ -72,7 +72,7 @@ Partial Class frmAdminAddAttendants
         ' txtEmployeeID
         ' 
         txtEmployeeID.Location = New Point(449, 132)
-        txtEmployeeID.Margin = New Padding(2, 2, 2, 2)
+        txtEmployeeID.Margin = New Padding(2)
         txtEmployeeID.Name = "txtEmployeeID"
         txtEmployeeID.Size = New Size(63, 27)
         txtEmployeeID.TabIndex = 6
@@ -80,7 +80,7 @@ Partial Class frmAdminAddAttendants
         ' txtDateOfHire
         ' 
         txtDateOfHire.Location = New Point(449, 181)
-        txtDateOfHire.Margin = New Padding(2, 2, 2, 2)
+        txtDateOfHire.Margin = New Padding(2)
         txtDateOfHire.Name = "txtDateOfHire"
         txtDateOfHire.Size = New Size(63, 27)
         txtDateOfHire.TabIndex = 7
@@ -137,7 +137,7 @@ Partial Class frmAdminAddAttendants
         ' 
         ' frmAdminAddAttendants
         ' 
-        AutoScaleDimensions = New SizeF(8.0F, 20.0F)
+        AutoScaleDimensions = New SizeF(8F, 20F)
         AutoScaleMode = AutoScaleMode.Font
         ClientSize = New Size(668, 301)
         Controls.Add(Label5)
@@ -151,7 +151,7 @@ Partial Class frmAdminAddAttendants
         Controls.Add(txtDateOfTermination)
         Controls.Add(txtFirstName)
         Controls.Add(btnSubmit)
-        Font = New Font("Segoe UI", 9.0F)
+        Font = New Font("Segoe UI", 9F)
         Margin = New Padding(3, 4, 3, 4)
         Name = "frmAdminAddAttendants"
         Text = "frmAdminAddAttendants"

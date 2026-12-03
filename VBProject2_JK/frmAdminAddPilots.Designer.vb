@@ -22,171 +22,195 @@ Partial Class frmAdminAddPilots
     'Do not modify it using the code editor.
     <System.Diagnostics.DebuggerStepThrough()>
     Private Sub InitializeComponent()
-        Me.btnSubmit = New System.Windows.Forms.Button()
-        Me.cboPilotRoles = New System.Windows.Forms.ComboBox()
-        Me.txtFirstName = New System.Windows.Forms.TextBox()
-        Me.txtDateOfLicense = New System.Windows.Forms.TextBox()
-        Me.txtDateOfTermination = New System.Windows.Forms.TextBox()
-        Me.txtLastName = New System.Windows.Forms.TextBox()
-        Me.txtEmployeeID = New System.Windows.Forms.TextBox()
-        Me.txtDateOfHire = New System.Windows.Forms.TextBox()
-        Me.Label1 = New System.Windows.Forms.Label()
-        Me.Label2 = New System.Windows.Forms.Label()
-        Me.Label3 = New System.Windows.Forms.Label()
-        Me.Label4 = New System.Windows.Forms.Label()
-        Me.Label5 = New System.Windows.Forms.Label()
-        Me.Label6 = New System.Windows.Forms.Label()
-        Me.Label7 = New System.Windows.Forms.Label()
-        Me.SuspendLayout()
-        '
-        'btnSubmit
-        '
-        Me.btnSubmit.Location = New System.Drawing.Point(91, 198)
-        Me.btnSubmit.Name = "btnSubmit"
-        Me.btnSubmit.Size = New System.Drawing.Size(240, 245)
-        Me.btnSubmit.TabIndex = 0
-        Me.btnSubmit.Text = "Submit"
-        Me.btnSubmit.UseVisualStyleBackColor = True
-        '
-        'cboPilotRoles
-        '
-        Me.cboPilotRoles.FormattingEnabled = True
-        Me.cboPilotRoles.Location = New System.Drawing.Point(718, 500)
-        Me.cboPilotRoles.Name = "cboPilotRoles"
-        Me.cboPilotRoles.Size = New System.Drawing.Size(121, 38)
-        Me.cboPilotRoles.TabIndex = 1
-        '
-        'txtFirstName
-        '
-        Me.txtFirstName.Location = New System.Drawing.Point(729, 47)
-        Me.txtFirstName.Name = "txtFirstName"
-        Me.txtFirstName.Size = New System.Drawing.Size(100, 38)
-        Me.txtFirstName.TabIndex = 2
-        '
-        'txtDateOfLicense
-        '
-        Me.txtDateOfLicense.Location = New System.Drawing.Point(729, 415)
-        Me.txtDateOfLicense.Name = "txtDateOfLicense"
-        Me.txtDateOfLicense.Size = New System.Drawing.Size(100, 38)
-        Me.txtDateOfLicense.TabIndex = 3
-        '
-        'txtDateOfTermination
-        '
-        Me.txtDateOfTermination.Location = New System.Drawing.Point(729, 341)
-        Me.txtDateOfTermination.Name = "txtDateOfTermination"
-        Me.txtDateOfTermination.Size = New System.Drawing.Size(100, 38)
-        Me.txtDateOfTermination.TabIndex = 4
-        '
-        'txtLastName
-        '
-        Me.txtLastName.Location = New System.Drawing.Point(729, 125)
-        Me.txtLastName.Name = "txtLastName"
-        Me.txtLastName.Size = New System.Drawing.Size(100, 38)
-        Me.txtLastName.TabIndex = 5
-        '
-        'txtEmployeeID
-        '
-        Me.txtEmployeeID.Location = New System.Drawing.Point(729, 198)
-        Me.txtEmployeeID.Name = "txtEmployeeID"
-        Me.txtEmployeeID.Size = New System.Drawing.Size(100, 38)
-        Me.txtEmployeeID.TabIndex = 6
-        '
-        'txtDateOfHire
-        '
-        Me.txtDateOfHire.Location = New System.Drawing.Point(729, 271)
-        Me.txtDateOfHire.Name = "txtDateOfHire"
-        Me.txtDateOfHire.Size = New System.Drawing.Size(100, 38)
-        Me.txtDateOfHire.TabIndex = 7
-        '
-        'Label1
-        '
-        Me.Label1.AutoSize = True
-        Me.Label1.Location = New System.Drawing.Point(491, 55)
-        Me.Label1.Name = "Label1"
-        Me.Label1.Size = New System.Drawing.Size(135, 30)
-        Me.Label1.TabIndex = 8
-        Me.Label1.Text = "First Name:"
-        '
-        'Label2
-        '
-        Me.Label2.AutoSize = True
-        Me.Label2.Location = New System.Drawing.Point(491, 133)
-        Me.Label2.Name = "Label2"
-        Me.Label2.Size = New System.Drawing.Size(129, 30)
-        Me.Label2.TabIndex = 9
-        Me.Label2.Text = "Last Name:"
-        '
-        'Label3
-        '
-        Me.Label3.AutoSize = True
-        Me.Label3.Location = New System.Drawing.Point(491, 206)
-        Me.Label3.Name = "Label3"
-        Me.Label3.Size = New System.Drawing.Size(151, 30)
-        Me.Label3.TabIndex = 10
-        Me.Label3.Text = "Employee ID:"
-        '
-        'Label4
-        '
-        Me.Label4.AutoSize = True
-        Me.Label4.Location = New System.Drawing.Point(488, 279)
-        Me.Label4.Name = "Label4"
-        Me.Label4.Size = New System.Drawing.Size(151, 30)
-        Me.Label4.TabIndex = 11
-        Me.Label4.Text = "Date of Hire:"
-        '
-        'Label5
-        '
-        Me.Label5.AutoSize = True
-        Me.Label5.Location = New System.Drawing.Point(488, 349)
-        Me.Label5.Name = "Label5"
-        Me.Label5.Size = New System.Drawing.Size(229, 30)
-        Me.Label5.TabIndex = 12
-        Me.Label5.Text = "Date of Termination:"
-        '
-        'Label6
-        '
-        Me.Label6.AutoSize = True
-        Me.Label6.Location = New System.Drawing.Point(491, 423)
-        Me.Label6.Name = "Label6"
-        Me.Label6.Size = New System.Drawing.Size(182, 30)
-        Me.Label6.TabIndex = 13
-        Me.Label6.Text = "Date of License:"
-        '
-        'Label7
-        '
-        Me.Label7.AutoSize = True
-        Me.Label7.Location = New System.Drawing.Point(491, 500)
-        Me.Label7.Name = "Label7"
-        Me.Label7.Size = New System.Drawing.Size(116, 30)
-        Me.Label7.TabIndex = 14
-        Me.Label7.Text = "Pilot Role:"
-        '
-        'frmAddPilots
-        '
-        Me.AutoScaleDimensions = New System.Drawing.SizeF(13.0!, 30.0!)
-        Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
-        Me.ClientSize = New System.Drawing.Size(1086, 561)
-        Me.Controls.Add(Me.Label7)
-        Me.Controls.Add(Me.Label6)
-        Me.Controls.Add(Me.Label5)
-        Me.Controls.Add(Me.Label4)
-        Me.Controls.Add(Me.Label3)
-        Me.Controls.Add(Me.Label2)
-        Me.Controls.Add(Me.Label1)
-        Me.Controls.Add(Me.txtDateOfHire)
-        Me.Controls.Add(Me.txtEmployeeID)
-        Me.Controls.Add(Me.txtLastName)
-        Me.Controls.Add(Me.txtDateOfTermination)
-        Me.Controls.Add(Me.txtDateOfLicense)
-        Me.Controls.Add(Me.txtFirstName)
-        Me.Controls.Add(Me.cboPilotRoles)
-        Me.Controls.Add(Me.btnSubmit)
-        Me.Font = New System.Drawing.Font("Segoe UI", 9.0!)
-        Me.Margin = New System.Windows.Forms.Padding(5, 6, 5, 6)
-        Me.Name = "frmAdminAddPilots"
-        Me.Text = "frmAdminAddPilots"
-        Me.ResumeLayout(False)
-        Me.PerformLayout()
+        btnSubmit = New Button()
+        cboPilotRoles = New ComboBox()
+        txtFirstName = New TextBox()
+        txtDateOfLicense = New TextBox()
+        txtDateOfTermination = New TextBox()
+        txtLastName = New TextBox()
+        txtDateOfHire = New TextBox()
+        Label1 = New Label()
+        Label2 = New Label()
+        Label3 = New Label()
+        Label4 = New Label()
+        Label5 = New Label()
+        Label6 = New Label()
+        Label7 = New Label()
+        NumericUpDown1 = New NumericUpDown()
+        txtEmployeeID = New TextBox()
+        CType(NumericUpDown1, ComponentModel.ISupportInitialize).BeginInit()
+        SuspendLayout()
+        ' 
+        ' btnSubmit
+        ' 
+        btnSubmit.Location = New Point(56, 132)
+        btnSubmit.Margin = New Padding(2)
+        btnSubmit.Name = "btnSubmit"
+        btnSubmit.Size = New Size(148, 163)
+        btnSubmit.TabIndex = 0
+        btnSubmit.Text = "Submit"
+        btnSubmit.UseVisualStyleBackColor = True
+        ' 
+        ' cboPilotRoles
+        ' 
+        cboPilotRoles.FormattingEnabled = True
+        cboPilotRoles.Location = New Point(442, 333)
+        cboPilotRoles.Margin = New Padding(2)
+        cboPilotRoles.Name = "cboPilotRoles"
+        cboPilotRoles.Size = New Size(76, 28)
+        cboPilotRoles.TabIndex = 1
+        ' 
+        ' txtFirstName
+        ' 
+        txtFirstName.Location = New Point(449, 31)
+        txtFirstName.Margin = New Padding(2)
+        txtFirstName.Name = "txtFirstName"
+        txtFirstName.Size = New Size(63, 27)
+        txtFirstName.TabIndex = 2
+        ' 
+        ' txtDateOfLicense
+        ' 
+        txtDateOfLicense.Location = New Point(449, 277)
+        txtDateOfLicense.Margin = New Padding(2)
+        txtDateOfLicense.Name = "txtDateOfLicense"
+        txtDateOfLicense.Size = New Size(63, 27)
+        txtDateOfLicense.TabIndex = 3
+        ' 
+        ' txtDateOfTermination
+        ' 
+        txtDateOfTermination.Location = New Point(449, 227)
+        txtDateOfTermination.Margin = New Padding(2)
+        txtDateOfTermination.Name = "txtDateOfTermination"
+        txtDateOfTermination.Size = New Size(63, 27)
+        txtDateOfTermination.TabIndex = 4
+        ' 
+        ' txtLastName
+        ' 
+        txtLastName.Location = New Point(449, 83)
+        txtLastName.Margin = New Padding(2)
+        txtLastName.Name = "txtLastName"
+        txtLastName.Size = New Size(63, 27)
+        txtLastName.TabIndex = 5
+        ' 
+        ' txtDateOfHire
+        ' 
+        txtDateOfHire.Location = New Point(449, 181)
+        txtDateOfHire.Margin = New Padding(2)
+        txtDateOfHire.Name = "txtDateOfHire"
+        txtDateOfHire.Size = New Size(63, 27)
+        txtDateOfHire.TabIndex = 7
+        ' 
+        ' Label1
+        ' 
+        Label1.AutoSize = True
+        Label1.Location = New Point(302, 37)
+        Label1.Margin = New Padding(2, 0, 2, 0)
+        Label1.Name = "Label1"
+        Label1.Size = New Size(83, 20)
+        Label1.TabIndex = 8
+        Label1.Text = "First Name:"
+        ' 
+        ' Label2
+        ' 
+        Label2.AutoSize = True
+        Label2.Location = New Point(302, 89)
+        Label2.Margin = New Padding(2, 0, 2, 0)
+        Label2.Name = "Label2"
+        Label2.Size = New Size(82, 20)
+        Label2.TabIndex = 9
+        Label2.Text = "Last Name:"
+        ' 
+        ' Label3
+        ' 
+        Label3.AutoSize = True
+        Label3.Location = New Point(302, 137)
+        Label3.Margin = New Padding(2, 0, 2, 0)
+        Label3.Name = "Label3"
+        Label3.Size = New Size(97, 20)
+        Label3.TabIndex = 10
+        Label3.Text = "Employee ID:"
+        ' 
+        ' Label4
+        ' 
+        Label4.AutoSize = True
+        Label4.Location = New Point(300, 186)
+        Label4.Margin = New Padding(2, 0, 2, 0)
+        Label4.Name = "Label4"
+        Label4.Size = New Size(94, 20)
+        Label4.TabIndex = 11
+        Label4.Text = "Date of Hire:"
+        ' 
+        ' Label5
+        ' 
+        Label5.AutoSize = True
+        Label5.Location = New Point(300, 233)
+        Label5.Margin = New Padding(2, 0, 2, 0)
+        Label5.Name = "Label5"
+        Label5.Size = New Size(145, 20)
+        Label5.TabIndex = 12
+        Label5.Text = "Date of Termination:"
+        ' 
+        ' Label6
+        ' 
+        Label6.AutoSize = True
+        Label6.Location = New Point(302, 282)
+        Label6.Margin = New Padding(2, 0, 2, 0)
+        Label6.Name = "Label6"
+        Label6.Size = New Size(114, 20)
+        Label6.TabIndex = 13
+        Label6.Text = "Date of License:"
+        ' 
+        ' Label7
+        ' 
+        Label7.AutoSize = True
+        Label7.Location = New Point(302, 333)
+        Label7.Margin = New Padding(2, 0, 2, 0)
+        Label7.Name = "Label7"
+        Label7.Size = New Size(76, 20)
+        Label7.TabIndex = 14
+        Label7.Text = "Pilot Role:"
+        ' 
+        ' NumericUpDown1
+        ' 
+        NumericUpDown1.Location = New Point(0, 0)
+        NumericUpDown1.Name = "NumericUpDown1"
+        NumericUpDown1.Size = New Size(120, 27)
+        NumericUpDown1.TabIndex = 0
+        ' 
+        ' txtEmployeeID
+        ' 
+        txtEmployeeID.Location = New Point(449, 134)
+        txtEmployeeID.Name = "txtEmployeeID"
+        txtEmployeeID.Size = New Size(63, 27)
+        txtEmployeeID.TabIndex = 15
+        ' 
+        ' frmAdminAddPilots
+        ' 
+        AutoScaleDimensions = New SizeF(8F, 20F)
+        AutoScaleMode = AutoScaleMode.Font
+        ClientSize = New Size(668, 374)
+        Controls.Add(txtEmployeeID)
+        Controls.Add(Label7)
+        Controls.Add(Label6)
+        Controls.Add(Label5)
+        Controls.Add(Label4)
+        Controls.Add(Label3)
+        Controls.Add(Label2)
+        Controls.Add(Label1)
+        Controls.Add(txtDateOfHire)
+        Controls.Add(txtLastName)
+        Controls.Add(txtDateOfTermination)
+        Controls.Add(txtDateOfLicense)
+        Controls.Add(txtFirstName)
+        Controls.Add(cboPilotRoles)
+        Controls.Add(btnSubmit)
+        Font = New Font("Segoe UI", 9F)
+        Margin = New Padding(3, 4, 3, 4)
+        Name = "frmAdminAddPilots"
+        Text = "frmAdminAddPilots"
+        CType(NumericUpDown1, ComponentModel.ISupportInitialize).EndInit()
+        ResumeLayout(False)
+        PerformLayout()
 
     End Sub
 
@@ -196,7 +220,6 @@ Partial Class frmAdminAddPilots
     Friend WithEvents txtDateOfLicense As TextBox
     Friend WithEvents txtDateOfTermination As TextBox
     Friend WithEvents txtLastName As TextBox
-    Friend WithEvents txtEmployeeID As TextBox
     Friend WithEvents txtDateOfHire As TextBox
     Friend WithEvents Label1 As Label
     Friend WithEvents Label2 As Label
@@ -205,4 +228,6 @@ Partial Class frmAdminAddPilots
     Friend WithEvents Label5 As Label
     Friend WithEvents Label6 As Label
     Friend WithEvents Label7 As Label
+    Friend WithEvents NumericUpDown1 As NumericUpDown
+    Friend WithEvents txtEmployeeID As TextBox
 End Class
