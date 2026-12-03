@@ -12,12 +12,10 @@
     End Sub
 
     Private Sub btnAdministration_Click(sender As Object, e As EventArgs) Handles btnAdministration.Click
-        MessageBox.Show("Under Construction.")
-        btnAdministration.Enabled = False
+        frmAdminMain.ShowDialog()
     End Sub
 
     Private Sub btnStatistics_Click(sender As Object, e As EventArgs) Handles btnStatistics.Click
-        'Console.WriteLine("lorem ipsum")
         frmOverallStatistics.ShowDialog()
     End Sub
 End Class
