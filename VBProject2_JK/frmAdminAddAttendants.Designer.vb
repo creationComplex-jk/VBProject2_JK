@@ -33,113 +33,113 @@ Partial Class frmAdminAddAttendants
         Label3 = New Label()
         Label4 = New Label()
         Label5 = New Label()
+        btnExit = New Button()
         SuspendLayout()
         ' 
         ' btnSubmit
         ' 
-        btnSubmit.Location = New Point(45, 64)
-        btnSubmit.Margin = New Padding(2)
+        btnSubmit.Location = New Point(73, 96)
         btnSubmit.Name = "btnSubmit"
-        btnSubmit.Size = New Size(148, 163)
+        btnSubmit.Size = New Size(240, 244)
         btnSubmit.TabIndex = 0
         btnSubmit.Text = "Submit"
         btnSubmit.UseVisualStyleBackColor = True
         ' 
         ' txtFirstName
         ' 
-        txtFirstName.Location = New Point(449, 31)
-        txtFirstName.Margin = New Padding(2)
+        txtFirstName.Location = New Point(679, 46)
         txtFirstName.Name = "txtFirstName"
-        txtFirstName.Size = New Size(63, 27)
+        txtFirstName.Size = New Size(100, 38)
         txtFirstName.TabIndex = 2
         ' 
         ' txtDateOfTermination
         ' 
-        txtDateOfTermination.Location = New Point(449, 227)
-        txtDateOfTermination.Margin = New Padding(2)
+        txtDateOfTermination.Location = New Point(679, 340)
         txtDateOfTermination.Name = "txtDateOfTermination"
-        txtDateOfTermination.Size = New Size(63, 27)
+        txtDateOfTermination.Size = New Size(100, 38)
         txtDateOfTermination.TabIndex = 4
         ' 
         ' txtLastName
         ' 
-        txtLastName.Location = New Point(449, 83)
-        txtLastName.Margin = New Padding(2)
+        txtLastName.Location = New Point(679, 124)
         txtLastName.Name = "txtLastName"
-        txtLastName.Size = New Size(63, 27)
+        txtLastName.Size = New Size(100, 38)
         txtLastName.TabIndex = 5
         ' 
         ' txtEmployeeID
         ' 
-        txtEmployeeID.Location = New Point(449, 132)
-        txtEmployeeID.Margin = New Padding(2)
+        txtEmployeeID.Location = New Point(679, 198)
         txtEmployeeID.Name = "txtEmployeeID"
-        txtEmployeeID.Size = New Size(63, 27)
+        txtEmployeeID.Size = New Size(100, 38)
         txtEmployeeID.TabIndex = 6
         ' 
         ' txtDateOfHire
         ' 
-        txtDateOfHire.Location = New Point(449, 181)
-        txtDateOfHire.Margin = New Padding(2)
+        txtDateOfHire.Location = New Point(679, 272)
         txtDateOfHire.Name = "txtDateOfHire"
-        txtDateOfHire.Size = New Size(63, 27)
+        txtDateOfHire.Size = New Size(100, 38)
         txtDateOfHire.TabIndex = 7
         ' 
         ' Label1
         ' 
         Label1.AutoSize = True
-        Label1.Location = New Point(302, 37)
-        Label1.Margin = New Padding(2, 0, 2, 0)
+        Label1.Location = New Point(440, 56)
         Label1.Name = "Label1"
-        Label1.Size = New Size(83, 20)
+        Label1.Size = New Size(135, 30)
         Label1.TabIndex = 8
         Label1.Text = "First Name:"
         ' 
         ' Label2
         ' 
         Label2.AutoSize = True
-        Label2.Location = New Point(302, 89)
-        Label2.Margin = New Padding(2, 0, 2, 0)
+        Label2.Location = New Point(440, 134)
         Label2.Name = "Label2"
-        Label2.Size = New Size(82, 20)
+        Label2.Size = New Size(129, 30)
         Label2.TabIndex = 9
         Label2.Text = "Last Name:"
         ' 
         ' Label3
         ' 
         Label3.AutoSize = True
-        Label3.Location = New Point(302, 137)
-        Label3.Margin = New Padding(2, 0, 2, 0)
+        Label3.Location = New Point(440, 206)
         Label3.Name = "Label3"
-        Label3.Size = New Size(97, 20)
+        Label3.Size = New Size(151, 30)
         Label3.TabIndex = 10
         Label3.Text = "Employee ID:"
         ' 
         ' Label4
         ' 
         Label4.AutoSize = True
-        Label4.Location = New Point(300, 186)
-        Label4.Margin = New Padding(2, 0, 2, 0)
+        Label4.Location = New Point(437, 279)
         Label4.Name = "Label4"
-        Label4.Size = New Size(94, 20)
+        Label4.Size = New Size(151, 30)
         Label4.TabIndex = 11
         Label4.Text = "Date of Hire:"
         ' 
         ' Label5
         ' 
         Label5.AutoSize = True
-        Label5.Location = New Point(300, 233)
-        Label5.Margin = New Padding(2, 0, 2, 0)
+        Label5.Location = New Point(437, 350)
         Label5.Name = "Label5"
-        Label5.Size = New Size(145, 20)
+        Label5.Size = New Size(229, 30)
         Label5.TabIndex = 12
         Label5.Text = "Date of Termination:"
         ' 
+        ' btnExit
+        ' 
+        btnExit.Location = New Point(933, 47)
+        btnExit.Name = "btnExit"
+        btnExit.Size = New Size(122, 327)
+        btnExit.TabIndex = 25
+        btnExit.Text = "Exit"
+        btnExit.UseVisualStyleBackColor = True
+        ' 
         ' frmAdminAddAttendants
         ' 
-        AutoScaleDimensions = New SizeF(8F, 20F)
+        AutoScaleDimensions = New SizeF(13F, 30F)
         AutoScaleMode = AutoScaleMode.Font
-        ClientSize = New Size(668, 301)
+        ClientSize = New Size(1086, 452)
+        Controls.Add(btnExit)
         Controls.Add(Label5)
         Controls.Add(Label4)
         Controls.Add(Label3)
@@ -151,10 +151,10 @@ Partial Class frmAdminAddAttendants
         Controls.Add(txtDateOfTermination)
         Controls.Add(txtFirstName)
         Controls.Add(btnSubmit)
-        Font = New Font("Segoe UI", 9F)
-        Margin = New Padding(3, 4, 3, 4)
+        Font = New Font("Comic Sans MS", 13F)
+        Margin = New Padding(5, 6, 5, 6)
         Name = "frmAdminAddAttendants"
-        Text = "frmAdminAddAttendants"
+        Text = "Attendant Creation"
         ResumeLayout(False)
         PerformLayout()
 
@@ -171,4 +171,5 @@ Partial Class frmAdminAddAttendants
     Friend WithEvents Label3 As Label
     Friend WithEvents Label4 As Label
     Friend WithEvents Label5 As Label
+    Friend WithEvents btnExit As Button
 End Class

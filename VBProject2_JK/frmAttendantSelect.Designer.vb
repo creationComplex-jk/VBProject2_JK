@@ -25,44 +25,77 @@ Partial Class frmAttendantSelect
         Label1 = New Label()
         cboAttendants = New ComboBox()
         btnSubmit = New Button()
+        btnExit = New Button()
         SuspendLayout()
         ' 
         ' Label1
         ' 
         Label1.AutoSize = True
-        Label1.Location = New Point(262, 137)
+        Label1.Location = New Point(24, 40)
+        Label1.Margin = New Padding(5, 0, 5, 0)
         Label1.Name = "Label1"
-        Label1.Size = New Size(84, 20)
+        Label1.Size = New Size(137, 30)
         Label1.TabIndex = 7
         Label1.Text = "Attendants:"
         ' 
         ' cboAttendants
         ' 
         cboAttendants.FormattingEnabled = True
-        cboAttendants.Location = New Point(352, 134)
+        cboAttendants.Location = New Point(170, 35)
+        cboAttendants.Margin = New Padding(5, 4, 5, 4)
         cboAttendants.Name = "cboAttendants"
-        cboAttendants.Size = New Size(151, 28)
+        cboAttendants.Size = New Size(243, 38)
         cboAttendants.TabIndex = 6
         ' 
         ' btnSubmit
         ' 
-        btnSubmit.Location = New Point(352, 254)
+        btnSubmit.BackColor = Color.FromArgb(CByte(64), CByte(64), CByte(64))
+        btnSubmit.FlatAppearance.BorderColor = Color.Black
+        btnSubmit.FlatAppearance.BorderSize = 4
+        btnSubmit.FlatAppearance.MouseDownBackColor = Color.FromArgb(CByte(64), CByte(64), CByte(64))
+        btnSubmit.FlatAppearance.MouseOverBackColor = Color.Gray
+        btnSubmit.FlatStyle = FlatStyle.Flat
+        btnSubmit.ForeColor = Color.White
+        btnSubmit.Location = New Point(39, 191)
+        btnSubmit.Margin = New Padding(5, 4, 5, 4)
         btnSubmit.Name = "btnSubmit"
-        btnSubmit.Size = New Size(110, 63)
+        btnSubmit.Size = New Size(179, 94)
         btnSubmit.TabIndex = 5
         btnSubmit.Text = "Submit"
-        btnSubmit.UseVisualStyleBackColor = True
+        btnSubmit.UseVisualStyleBackColor = False
+        ' 
+        ' btnExit
+        ' 
+        btnExit.BackColor = Color.FromArgb(CByte(64), CByte(64), CByte(64))
+        btnExit.FlatAppearance.BorderColor = Color.Black
+        btnExit.FlatAppearance.BorderSize = 4
+        btnExit.FlatAppearance.MouseDownBackColor = Color.FromArgb(CByte(64), CByte(64), CByte(64))
+        btnExit.FlatAppearance.MouseOverBackColor = Color.Gray
+        btnExit.FlatStyle = FlatStyle.Flat
+        btnExit.ForeColor = Color.White
+        btnExit.Location = New Point(261, 191)
+        btnExit.Name = "btnExit"
+        btnExit.Size = New Size(167, 94)
+        btnExit.TabIndex = 25
+        btnExit.Text = "Back"
+        btnExit.UseVisualStyleBackColor = False
         ' 
         ' frmAttendantSelect
         ' 
-        AutoScaleDimensions = New SizeF(8F, 20F)
+        AutoScaleDimensions = New SizeF(13F, 30F)
         AutoScaleMode = AutoScaleMode.Font
-        ClientSize = New Size(800, 450)
+        BackColor = Color.Gray
+        ClientSize = New Size(466, 315)
+        Controls.Add(btnExit)
         Controls.Add(Label1)
         Controls.Add(cboAttendants)
         Controls.Add(btnSubmit)
+        Font = New Font("Comic Sans MS", 13F)
+        ForeColor = Color.Black
+        FormBorderStyle = FormBorderStyle.FixedDialog
+        Margin = New Padding(5, 4, 5, 4)
         Name = "frmAttendantSelect"
-        Text = "frmAttendantSelect"
+        Text = "Attendant Login"
         ResumeLayout(False)
         PerformLayout()
     End Sub
@@ -70,4 +103,5 @@ Partial Class frmAttendantSelect
     Friend WithEvents Label1 As Label
     Friend WithEvents cboAttendants As ComboBox
     Friend WithEvents btnSubmit As Button
+    Friend WithEvents btnExit As Button
 End Class

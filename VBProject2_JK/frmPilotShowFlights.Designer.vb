@@ -32,36 +32,38 @@ Partial Class frmPilotShowFlights
         ' lblTotalMilesFlown
         ' 
         lblTotalMilesFlown.AutoSize = True
-        lblTotalMilesFlown.Location = New Point(144, 362)
+        lblTotalMilesFlown.Location = New Point(234, 543)
+        lblTotalMilesFlown.Margin = New Padding(5, 0, 5, 0)
         lblTotalMilesFlown.Name = "lblTotalMilesFlown"
-        lblTotalMilesFlown.Size = New Size(13, 20)
+        lblTotalMilesFlown.Size = New Size(20, 30)
         lblTotalMilesFlown.TabIndex = 27
         lblTotalMilesFlown.Text = " "
         ' 
         ' Label2
         ' 
         Label2.AutoSize = True
-        Label2.Location = New Point(11, 362)
+        Label2.Location = New Point(18, 543)
+        Label2.Margin = New Padding(5, 0, 5, 0)
         Label2.Name = "Label2"
-        Label2.Size = New Size(127, 20)
+        Label2.Size = New Size(200, 30)
         Label2.TabIndex = 26
         Label2.Text = "Total Miles Flown:"
         ' 
         ' Label1
         ' 
         Label1.AutoSize = True
-        Label1.Location = New Point(2, 20)
+        Label1.Location = New Point(3, 30)
+        Label1.Margin = New Padding(5, 0, 5, 0)
         Label1.Name = "Label1"
-        Label1.Size = New Size(874, 20)
+        Label1.Size = New Size(1376, 30)
         Label1.TabIndex = 25
         Label1.Text = "Flight ID, Flight Number, Flight Date, Departure Time, Landing Time, Origin Airport, Destination Airport, Miles Flown, Plane Number"
         ' 
         ' btnExit
         ' 
-        btnExit.Location = New Point(820, 85)
-        btnExit.Margin = New Padding(2)
+        btnExit.Location = New Point(1332, 128)
         btnExit.Name = "btnExit"
-        btnExit.Size = New Size(75, 218)
+        btnExit.Size = New Size(122, 327)
         btnExit.TabIndex = 24
         btnExit.Text = "Exit"
         btnExit.UseVisualStyleBackColor = True
@@ -69,24 +71,25 @@ Partial Class frmPilotShowFlights
         ' lstPilotFlights
         ' 
         lstPilotFlights.FormattingEnabled = True
-        lstPilotFlights.Location = New Point(11, 52)
-        lstPilotFlights.Margin = New Padding(2)
+        lstPilotFlights.Location = New Point(18, 78)
         lstPilotFlights.Name = "lstPilotFlights"
-        lstPilotFlights.Size = New Size(778, 284)
+        lstPilotFlights.Size = New Size(1262, 424)
         lstPilotFlights.TabIndex = 23
         ' 
         ' frmPilotShowFlights
         ' 
-        AutoScaleDimensions = New SizeF(8F, 20F)
+        AutoScaleDimensions = New SizeF(13F, 30F)
         AutoScaleMode = AutoScaleMode.Font
-        ClientSize = New Size(922, 395)
+        ClientSize = New Size(1498, 592)
         Controls.Add(lblTotalMilesFlown)
         Controls.Add(Label2)
         Controls.Add(Label1)
         Controls.Add(btnExit)
         Controls.Add(lstPilotFlights)
+        Font = New Font("Comic Sans MS", 13F)
+        Margin = New Padding(5, 4, 5, 4)
         Name = "frmPilotShowFlights"
-        Text = "ShowPilotFlights"
+        Text = "Assigned Flights"
         ResumeLayout(False)
         PerformLayout()
     End Sub

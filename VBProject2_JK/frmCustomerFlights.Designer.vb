@@ -27,62 +27,80 @@ Partial Class frmCustomerFlights
         Label1 = New Label()
         Label2 = New Label()
         btnSubmit = New Button()
+        btnExit = New Button()
         SuspendLayout()
         ' 
         ' cboFlights
         ' 
         cboFlights.FormattingEnabled = True
-        cboFlights.Location = New Point(124, 66)
+        cboFlights.Location = New Point(202, 99)
+        cboFlights.Margin = New Padding(5, 4, 5, 4)
         cboFlights.Name = "cboFlights"
-        cboFlights.Size = New Size(151, 28)
+        cboFlights.Size = New Size(243, 38)
         cboFlights.TabIndex = 0
         ' 
         ' txtSeatNumber
         ' 
-        txtSeatNumber.Location = New Point(150, 266)
+        txtSeatNumber.Location = New Point(244, 378)
+        txtSeatNumber.Margin = New Padding(5, 4, 5, 4)
         txtSeatNumber.Name = "txtSeatNumber"
-        txtSeatNumber.Size = New Size(125, 27)
+        txtSeatNumber.Size = New Size(201, 38)
         txtSeatNumber.TabIndex = 1
         ' 
         ' Label1
         ' 
         Label1.AutoSize = True
-        Label1.Location = New Point(63, 66)
+        Label1.Location = New Point(102, 99)
+        Label1.Margin = New Padding(5, 0, 5, 0)
         Label1.Name = "Label1"
-        Label1.Size = New Size(55, 20)
+        Label1.Size = New Size(90, 30)
         Label1.TabIndex = 2
         Label1.Text = "Flights:"
         ' 
         ' Label2
         ' 
         Label2.AutoSize = True
-        Label2.Location = New Point(45, 269)
+        Label2.Location = New Point(73, 383)
+        Label2.Margin = New Padding(5, 0, 5, 0)
         Label2.Name = "Label2"
-        Label2.Size = New Size(99, 20)
+        Label2.Size = New Size(156, 30)
         Label2.TabIndex = 3
         Label2.Text = "Seat Number:"
         ' 
         ' btnSubmit
         ' 
-        btnSubmit.Location = New Point(105, 311)
+        btnSubmit.Location = New Point(35, 459)
+        btnSubmit.Margin = New Padding(5, 4, 5, 4)
         btnSubmit.Name = "btnSubmit"
-        btnSubmit.Size = New Size(140, 63)
+        btnSubmit.Size = New Size(228, 94)
         btnSubmit.TabIndex = 4
         btnSubmit.Text = "Submit"
         btnSubmit.UseVisualStyleBackColor = True
         ' 
+        ' btnExit
+        ' 
+        btnExit.Location = New Point(320, 459)
+        btnExit.Name = "btnExit"
+        btnExit.Size = New Size(226, 94)
+        btnExit.TabIndex = 25
+        btnExit.Text = "Exit"
+        btnExit.UseVisualStyleBackColor = True
+        ' 
         ' frmCustomerFlights
         ' 
-        AutoScaleDimensions = New SizeF(8F, 20F)
+        AutoScaleDimensions = New SizeF(13F, 30F)
         AutoScaleMode = AutoScaleMode.Font
-        ClientSize = New Size(358, 386)
+        ClientSize = New Size(582, 579)
+        Controls.Add(btnExit)
         Controls.Add(btnSubmit)
         Controls.Add(Label2)
         Controls.Add(Label1)
         Controls.Add(txtSeatNumber)
         Controls.Add(cboFlights)
+        Font = New Font("Comic Sans MS", 13F)
+        Margin = New Padding(5, 4, 5, 4)
         Name = "frmCustomerFlights"
-        Text = "frmCustomerFlight"
+        Text = "Reserve Flight"
         ResumeLayout(False)
         PerformLayout()
     End Sub
@@ -92,4 +110,5 @@ Partial Class frmCustomerFlights
     Friend WithEvents Label1 As Label
     Friend WithEvents Label2 As Label
     Friend WithEvents btnSubmit As Button
+    Friend WithEvents btnExit As Button
 End Class

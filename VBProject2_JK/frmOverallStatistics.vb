@@ -89,6 +89,10 @@ Public Class frmOverallStatistics
         End Using
     End Sub
 
+    Private Sub btnExit_Click(sender As Object, e As EventArgs) Handles btnExit.Click
+        Me.Close()
+    End Sub
+
     Private Sub Null_Handler(ByRef conn As SQLiteConnection, row As DataRow, ByVal strSubject As String, ByVal intCount As Integer)
         Dim strReplacementQuery As String =
             $"

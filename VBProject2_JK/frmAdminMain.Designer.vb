@@ -24,38 +24,54 @@ Partial Class frmAdminMain
     Private Sub InitializeComponent()
         btnManagePilots = New Button()
         btnManageAttendants = New Button()
+        btnExit = New Button()
         SuspendLayout()
         ' 
         ' btnManagePilots
         ' 
-        btnManagePilots.Location = New Point(31, 29)
+        btnManagePilots.Location = New Point(50, 44)
+        btnManagePilots.Margin = New Padding(5, 4, 5, 4)
         btnManagePilots.Name = "btnManagePilots"
-        btnManagePilots.Size = New Size(140, 126)
+        btnManagePilots.Size = New Size(228, 115)
         btnManagePilots.TabIndex = 0
         btnManagePilots.Text = "Manage Pilots"
         btnManagePilots.UseVisualStyleBackColor = True
         ' 
         ' btnManageAttendants
         ' 
-        btnManageAttendants.Location = New Point(31, 196)
+        btnManageAttendants.Location = New Point(50, 204)
+        btnManageAttendants.Margin = New Padding(5, 4, 5, 4)
         btnManageAttendants.Name = "btnManageAttendants"
-        btnManageAttendants.Size = New Size(140, 126)
+        btnManageAttendants.Size = New Size(228, 123)
         btnManageAttendants.TabIndex = 1
         btnManageAttendants.Text = "Manage Attendants"
         btnManageAttendants.UseVisualStyleBackColor = True
         ' 
+        ' btnExit
+        ' 
+        btnExit.Location = New Point(50, 373)
+        btnExit.Name = "btnExit"
+        btnExit.Size = New Size(228, 119)
+        btnExit.TabIndex = 25
+        btnExit.Text = "Back"
+        btnExit.UseVisualStyleBackColor = True
+        ' 
         ' frmAdminMain
         ' 
-        AutoScaleDimensions = New SizeF(8F, 20F)
+        AutoScaleDimensions = New SizeF(13F, 30F)
         AutoScaleMode = AutoScaleMode.Font
-        ClientSize = New Size(203, 363)
+        ClientSize = New Size(330, 544)
+        Controls.Add(btnExit)
         Controls.Add(btnManageAttendants)
         Controls.Add(btnManagePilots)
+        Font = New Font("Comic Sans MS", 13F)
+        Margin = New Padding(5, 4, 5, 4)
         Name = "frmAdminMain"
-        Text = "frmAdminMain"
+        Text = "Administration Menu"
         ResumeLayout(False)
     End Sub
 
     Friend WithEvents btnManagePilots As Button
     Friend WithEvents btnManageAttendants As Button
+    Friend WithEvents btnExit As Button
 End Class

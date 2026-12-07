@@ -27,63 +27,81 @@ Partial Class frmAdminAttendantFlights
         Label2 = New Label()
         cboFlights = New ComboBox()
         btnSubmit = New Button()
+        btnExit = New Button()
         SuspendLayout()
         ' 
         ' Label1
         ' 
         Label1.AutoSize = True
-        Label1.Location = New Point(17, 32)
+        Label1.Location = New Point(28, 48)
+        Label1.Margin = New Padding(5, 0, 5, 0)
         Label1.Name = "Label1"
-        Label1.Size = New Size(78, 20)
+        Label1.Size = New Size(126, 30)
         Label1.TabIndex = 3
         Label1.Text = "Attendant:"
         ' 
         ' cboAttendants
         ' 
         cboAttendants.FormattingEnabled = True
-        cboAttendants.Location = New Point(96, 29)
+        cboAttendants.Location = New Point(156, 44)
+        cboAttendants.Margin = New Padding(5, 4, 5, 4)
         cboAttendants.Name = "cboAttendants"
-        cboAttendants.Size = New Size(151, 28)
+        cboAttendants.Size = New Size(243, 38)
         cboAttendants.TabIndex = 2
         ' 
         ' Label2
         ' 
         Label2.AutoSize = True
-        Label2.Location = New Point(37, 85)
+        Label2.Location = New Point(60, 128)
+        Label2.Margin = New Padding(5, 0, 5, 0)
         Label2.Name = "Label2"
-        Label2.Size = New Size(49, 20)
+        Label2.Size = New Size(79, 30)
         Label2.TabIndex = 5
         Label2.Text = "Flight:"
         ' 
         ' cboFlights
         ' 
         cboFlights.FormattingEnabled = True
-        cboFlights.Location = New Point(96, 82)
+        cboFlights.Location = New Point(156, 123)
+        cboFlights.Margin = New Padding(5, 4, 5, 4)
         cboFlights.Name = "cboFlights"
-        cboFlights.Size = New Size(151, 28)
+        cboFlights.Size = New Size(243, 38)
         cboFlights.TabIndex = 4
         ' 
         ' btnSubmit
         ' 
-        btnSubmit.Location = New Point(48, 141)
+        btnSubmit.Location = New Point(37, 210)
+        btnSubmit.Margin = New Padding(5, 4, 5, 4)
         btnSubmit.Name = "btnSubmit"
-        btnSubmit.Size = New Size(208, 95)
+        btnSubmit.Size = New Size(186, 142)
         btnSubmit.TabIndex = 6
         btnSubmit.Text = "Submit"
         btnSubmit.UseVisualStyleBackColor = True
         ' 
+        ' btnExit
+        ' 
+        btnExit.Location = New Point(276, 210)
+        btnExit.Name = "btnExit"
+        btnExit.Size = New Size(176, 142)
+        btnExit.TabIndex = 25
+        btnExit.Text = "Exit"
+        btnExit.UseVisualStyleBackColor = True
+        ' 
         ' frmAdminAttendantFlights
         ' 
-        AutoScaleDimensions = New SizeF(8F, 20F)
+        AutoScaleDimensions = New SizeF(13F, 30F)
         AutoScaleMode = AutoScaleMode.Font
-        ClientSize = New Size(301, 260)
+        ClientSize = New Size(489, 390)
+        Controls.Add(btnExit)
         Controls.Add(btnSubmit)
         Controls.Add(Label2)
         Controls.Add(cboFlights)
         Controls.Add(Label1)
         Controls.Add(cboAttendants)
+        Font = New Font("Comic Sans MS", 13F)
+        Margin = New Padding(5, 4, 5, 4)
         Name = "frmAdminAttendantFlights"
-        Text = "frmAdminAttendantFlights"
+        Text = "Assign Attendant to Flight"
         ResumeLayout(False)
         PerformLayout()
     End Sub
@@ -93,4 +111,5 @@ Partial Class frmAdminAttendantFlights
     Friend WithEvents Label2 As Label
     Friend WithEvents cboFlights As ComboBox
     Friend WithEvents btnSubmit As Button
+    Friend WithEvents btnExit As Button
 End Class

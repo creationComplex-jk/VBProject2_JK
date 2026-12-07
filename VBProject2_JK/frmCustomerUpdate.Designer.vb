@@ -44,20 +44,18 @@ Partial Class frmCustomerUpdate
         ' 
         ' btnExit
         ' 
-        btnExit.Location = New Point(341, 195)
-        btnExit.Margin = New Padding(2)
+        btnExit.Location = New Point(554, 292)
         btnExit.Name = "btnExit"
-        btnExit.Size = New Size(75, 49)
+        btnExit.Size = New Size(122, 74)
         btnExit.TabIndex = 19
         btnExit.Text = "Exit"
         btnExit.UseVisualStyleBackColor = True
         ' 
         ' btnSubmit
         ' 
-        btnSubmit.Location = New Point(341, 108)
-        btnSubmit.Margin = New Padding(2)
+        btnSubmit.Location = New Point(554, 162)
         btnSubmit.Name = "btnSubmit"
-        btnSubmit.Size = New Size(75, 49)
+        btnSubmit.Size = New Size(122, 74)
         btnSubmit.TabIndex = 36
         btnSubmit.Text = "Submit"
         btnSubmit.UseVisualStyleBackColor = True
@@ -65,153 +63,137 @@ Partial Class frmCustomerUpdate
         ' cboStates
         ' 
         cboStates.FormattingEnabled = True
-        cboStates.Location = New Point(174, 184)
-        cboStates.Margin = New Padding(2)
+        cboStates.Location = New Point(283, 276)
         cboStates.Name = "cboStates"
-        cboStates.Size = New Size(112, 28)
+        cboStates.Size = New Size(180, 38)
         cboStates.TabIndex = 35
         ' 
         ' txtEmail
         ' 
-        txtEmail.Location = New Point(174, 284)
-        txtEmail.Margin = New Padding(2)
+        txtEmail.Location = New Point(283, 426)
         txtEmail.Name = "txtEmail"
-        txtEmail.Size = New Size(112, 27)
+        txtEmail.Size = New Size(180, 38)
         txtEmail.TabIndex = 34
         ' 
         ' txtPhoneNumber
         ' 
-        txtPhoneNumber.Location = New Point(174, 251)
-        txtPhoneNumber.Margin = New Padding(2)
+        txtPhoneNumber.Location = New Point(283, 376)
         txtPhoneNumber.Name = "txtPhoneNumber"
-        txtPhoneNumber.Size = New Size(112, 27)
+        txtPhoneNumber.Size = New Size(180, 38)
         txtPhoneNumber.TabIndex = 33
         ' 
         ' txtZip
         ' 
-        txtZip.Location = New Point(174, 217)
-        txtZip.Margin = New Padding(2)
+        txtZip.Location = New Point(283, 326)
         txtZip.Name = "txtZip"
-        txtZip.Size = New Size(112, 27)
+        txtZip.Size = New Size(180, 38)
         txtZip.TabIndex = 32
         ' 
         ' txtCity
         ' 
-        txtCity.Location = New Point(174, 149)
-        txtCity.Margin = New Padding(2)
+        txtCity.Location = New Point(283, 224)
         txtCity.Name = "txtCity"
-        txtCity.Size = New Size(112, 27)
+        txtCity.Size = New Size(180, 38)
         txtCity.TabIndex = 31
         ' 
         ' txtAddress
         ' 
-        txtAddress.Location = New Point(174, 114)
-        txtAddress.Margin = New Padding(2)
+        txtAddress.Location = New Point(283, 171)
         txtAddress.Name = "txtAddress"
-        txtAddress.Size = New Size(112, 27)
+        txtAddress.Size = New Size(180, 38)
         txtAddress.TabIndex = 30
         ' 
         ' txtLastName
         ' 
-        txtLastName.Location = New Point(174, 79)
-        txtLastName.Margin = New Padding(2)
+        txtLastName.Location = New Point(283, 118)
         txtLastName.Name = "txtLastName"
-        txtLastName.Size = New Size(112, 27)
+        txtLastName.Size = New Size(180, 38)
         txtLastName.TabIndex = 29
         ' 
         ' txtFirstName
         ' 
-        txtFirstName.Location = New Point(174, 46)
-        txtFirstName.Margin = New Padding(2)
+        txtFirstName.Location = New Point(283, 69)
         txtFirstName.Name = "txtFirstName"
-        txtFirstName.Size = New Size(112, 27)
+        txtFirstName.Size = New Size(180, 38)
         txtFirstName.TabIndex = 28
         ' 
         ' Label8
         ' 
         Label8.AutoSize = True
-        Label8.Location = New Point(30, 284)
-        Label8.Margin = New Padding(2, 0, 2, 0)
+        Label8.Location = New Point(49, 426)
         Label8.Name = "Label8"
-        Label8.Size = New Size(106, 20)
+        Label8.Size = New Size(167, 30)
         Label8.TabIndex = 27
         Label8.Text = "Email Address:"
         ' 
         ' Label7
         ' 
         Label7.AutoSize = True
-        Label7.Location = New Point(30, 251)
-        Label7.Margin = New Padding(2, 0, 2, 0)
+        Label7.Location = New Point(49, 376)
         Label7.Name = "Label7"
-        Label7.Size = New Size(111, 20)
+        Label7.Size = New Size(167, 30)
         Label7.TabIndex = 26
         Label7.Text = "Phone Number:"
         ' 
         ' Label6
         ' 
         Label6.AutoSize = True
-        Label6.Location = New Point(30, 217)
-        Label6.Margin = New Padding(2, 0, 2, 0)
+        Label6.Location = New Point(49, 326)
         Label6.Name = "Label6"
-        Label6.Size = New Size(34, 20)
+        Label6.Size = New Size(53, 30)
         Label6.TabIndex = 25
         Label6.Text = "Zip:"
         ' 
         ' Label5
         ' 
         Label5.AutoSize = True
-        Label5.Location = New Point(30, 184)
-        Label5.Margin = New Padding(2, 0, 2, 0)
+        Label5.Location = New Point(49, 276)
         Label5.Name = "Label5"
-        Label5.Size = New Size(46, 20)
+        Label5.Size = New Size(78, 30)
         Label5.TabIndex = 24
         Label5.Text = "State:"
         ' 
         ' Label4
         ' 
         Label4.AutoSize = True
-        Label4.Location = New Point(30, 149)
-        Label4.Margin = New Padding(2, 0, 2, 0)
+        Label4.Location = New Point(49, 224)
         Label4.Name = "Label4"
-        Label4.Size = New Size(37, 20)
+        Label4.Size = New Size(60, 30)
         Label4.TabIndex = 23
         Label4.Text = "City:"
         ' 
         ' Label3
         ' 
         Label3.AutoSize = True
-        Label3.Location = New Point(30, 114)
-        Label3.Margin = New Padding(2, 0, 2, 0)
+        Label3.Location = New Point(49, 171)
         Label3.Name = "Label3"
-        Label3.Size = New Size(65, 20)
+        Label3.Size = New Size(106, 30)
         Label3.TabIndex = 22
         Label3.Text = "Address:"
         ' 
         ' Label2
         ' 
         Label2.AutoSize = True
-        Label2.Location = New Point(30, 79)
-        Label2.Margin = New Padding(2, 0, 2, 0)
+        Label2.Location = New Point(49, 118)
         Label2.Name = "Label2"
-        Label2.Size = New Size(82, 20)
+        Label2.Size = New Size(129, 30)
         Label2.TabIndex = 21
         Label2.Text = "Last Name:"
         ' 
         ' Label1
         ' 
         Label1.AutoSize = True
-        Label1.Location = New Point(31, 46)
-        Label1.Margin = New Padding(2, 0, 2, 0)
+        Label1.Location = New Point(50, 69)
         Label1.Name = "Label1"
-        Label1.Size = New Size(83, 20)
+        Label1.Size = New Size(135, 30)
         Label1.TabIndex = 20
         Label1.Text = "First Name:"
         ' 
         ' frmCustomerUpdate
         ' 
-        AutoScaleDimensions = New SizeF(8F, 20F)
+        AutoScaleDimensions = New SizeF(13F, 30F)
         AutoScaleMode = AutoScaleMode.Font
-        ClientSize = New Size(456, 361)
+        ClientSize = New Size(741, 542)
         Controls.Add(btnSubmit)
         Controls.Add(cboStates)
         Controls.Add(txtEmail)
@@ -230,10 +212,10 @@ Partial Class frmCustomerUpdate
         Controls.Add(Label2)
         Controls.Add(Label1)
         Controls.Add(btnExit)
-        Font = New Font("Segoe UI", 9F)
-        Margin = New Padding(3, 4, 3, 4)
+        Font = New Font("Comic Sans MS", 13F)
+        Margin = New Padding(5, 6, 5, 6)
         Name = "frmCustomerUpdate"
-        Text = "frmCustomerUpdate"
+        Text = "Update Profile"
         ResumeLayout(False)
         PerformLayout()
 

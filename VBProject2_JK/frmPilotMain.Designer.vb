@@ -24,38 +24,54 @@ Partial Class frmPilotMain
     Private Sub InitializeComponent()
         btnUpdatePilots = New Button()
         btnShowPilotFlights = New Button()
+        btnExit = New Button()
         SuspendLayout()
         ' 
         ' btnUpdatePilots
         ' 
-        btnUpdatePilots.Location = New Point(77, 69)
+        btnUpdatePilots.Location = New Point(44, 45)
+        btnUpdatePilots.Margin = New Padding(5, 4, 5, 4)
         btnUpdatePilots.Name = "btnUpdatePilots"
-        btnUpdatePilots.Size = New Size(118, 98)
+        btnUpdatePilots.Size = New Size(192, 117)
         btnUpdatePilots.TabIndex = 0
         btnUpdatePilots.Text = "Update Pilot Profile"
         btnUpdatePilots.UseVisualStyleBackColor = True
         ' 
         ' btnShowPilotFlights
         ' 
-        btnShowPilotFlights.Location = New Point(77, 252)
+        btnShowPilotFlights.Location = New Point(44, 208)
+        btnShowPilotFlights.Margin = New Padding(5, 4, 5, 4)
         btnShowPilotFlights.Name = "btnShowPilotFlights"
-        btnShowPilotFlights.Size = New Size(118, 105)
+        btnShowPilotFlights.Size = New Size(192, 112)
         btnShowPilotFlights.TabIndex = 1
         btnShowPilotFlights.Text = "Show Flights"
         btnShowPilotFlights.UseVisualStyleBackColor = True
         ' 
+        ' btnExit
+        ' 
+        btnExit.Location = New Point(44, 364)
+        btnExit.Name = "btnExit"
+        btnExit.Size = New Size(192, 108)
+        btnExit.TabIndex = 25
+        btnExit.Text = "Exit"
+        btnExit.UseVisualStyleBackColor = True
+        ' 
         ' frmPilotMain
         ' 
-        AutoScaleDimensions = New SizeF(8F, 20F)
+        AutoScaleDimensions = New SizeF(13F, 30F)
         AutoScaleMode = AutoScaleMode.Font
-        ClientSize = New Size(271, 450)
+        ClientSize = New Size(278, 511)
+        Controls.Add(btnExit)
         Controls.Add(btnShowPilotFlights)
         Controls.Add(btnUpdatePilots)
+        Font = New Font("Comic Sans MS", 13F)
+        Margin = New Padding(5, 4, 5, 4)
         Name = "frmPilotMain"
-        Text = "frmPilotMain"
+        Text = "Pilot Menu"
         ResumeLayout(False)
     End Sub
 
     Friend WithEvents btnUpdatePilots As Button
     Friend WithEvents btnShowPilotFlights As Button
+    Friend WithEvents btnExit As Button
 End Class

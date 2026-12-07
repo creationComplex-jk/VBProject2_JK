@@ -24,38 +24,54 @@ Partial Class frmAttendantMain
     Private Sub InitializeComponent()
         btnUpdateAttendants = New Button()
         btnShowAttendantFlights = New Button()
+        btnExit = New Button()
         SuspendLayout()
         ' 
         ' btnUpdateAttendants
         ' 
-        btnUpdateAttendants.Location = New Point(56, 55)
+        btnUpdateAttendants.Location = New Point(28, 34)
+        btnUpdateAttendants.Margin = New Padding(5, 4, 5, 4)
         btnUpdateAttendants.Name = "btnUpdateAttendants"
-        btnUpdateAttendants.Size = New Size(123, 106)
+        btnUpdateAttendants.Size = New Size(200, 127)
         btnUpdateAttendants.TabIndex = 0
         btnUpdateAttendants.Text = "Update Attendant Profile"
         btnUpdateAttendants.UseVisualStyleBackColor = True
         ' 
         ' btnShowAttendantFlights
         ' 
-        btnShowAttendantFlights.Location = New Point(56, 256)
+        btnShowAttendantFlights.Location = New Point(28, 195)
+        btnShowAttendantFlights.Margin = New Padding(5, 4, 5, 4)
         btnShowAttendantFlights.Name = "btnShowAttendantFlights"
-        btnShowAttendantFlights.Size = New Size(123, 110)
+        btnShowAttendantFlights.Size = New Size(200, 116)
         btnShowAttendantFlights.TabIndex = 1
         btnShowAttendantFlights.Text = "Show Flights"
         btnShowAttendantFlights.UseVisualStyleBackColor = True
         ' 
+        ' btnExit
+        ' 
+        btnExit.Location = New Point(28, 347)
+        btnExit.Name = "btnExit"
+        btnExit.Size = New Size(200, 122)
+        btnExit.TabIndex = 25
+        btnExit.Text = "Back"
+        btnExit.UseVisualStyleBackColor = True
+        ' 
         ' frmAttendantMain
         ' 
-        AutoScaleDimensions = New SizeF(8F, 20F)
+        AutoScaleDimensions = New SizeF(13F, 30F)
         AutoScaleMode = AutoScaleMode.Font
-        ClientSize = New Size(241, 450)
+        ClientSize = New Size(257, 502)
+        Controls.Add(btnExit)
         Controls.Add(btnShowAttendantFlights)
         Controls.Add(btnUpdateAttendants)
+        Font = New Font("Comic Sans MS", 13F)
+        Margin = New Padding(5, 4, 5, 4)
         Name = "frmAttendantMain"
-        Text = "frmAttendantMain"
+        Text = "Attendant Menu"
         ResumeLayout(False)
     End Sub
 
     Friend WithEvents btnUpdateAttendants As Button
     Friend WithEvents btnShowAttendantFlights As Button
+    Friend WithEvents btnExit As Button
 End Class

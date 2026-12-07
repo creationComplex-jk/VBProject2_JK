@@ -24,38 +24,54 @@ Partial Class frmAdminPilots
     Private Sub InitializeComponent()
         btnAddPilotFlights = New Button()
         btnAddPilots = New Button()
+        btnExit = New Button()
         SuspendLayout()
         ' 
         ' btnAddPilotFlights
         ' 
-        btnAddPilotFlights.Location = New Point(12, 179)
+        btnAddPilotFlights.Location = New Point(20, 176)
+        btnAddPilotFlights.Margin = New Padding(5, 4, 5, 4)
         btnAddPilotFlights.Name = "btnAddPilotFlights"
-        btnAddPilotFlights.Size = New Size(140, 126)
+        btnAddPilotFlights.Size = New Size(228, 122)
         btnAddPilotFlights.TabIndex = 3
         btnAddPilotFlights.Text = "Add Pilots to Flights"
         btnAddPilotFlights.UseVisualStyleBackColor = True
         ' 
         ' btnAddPilots
         ' 
-        btnAddPilots.Location = New Point(12, 12)
+        btnAddPilots.Location = New Point(20, 18)
+        btnAddPilots.Margin = New Padding(5, 4, 5, 4)
         btnAddPilots.Name = "btnAddPilots"
-        btnAddPilots.Size = New Size(140, 126)
+        btnAddPilots.Size = New Size(228, 127)
         btnAddPilots.TabIndex = 2
         btnAddPilots.Text = "Add Pilots"
         btnAddPilots.UseVisualStyleBackColor = True
         ' 
+        ' btnExit
+        ' 
+        btnExit.Location = New Point(20, 329)
+        btnExit.Name = "btnExit"
+        btnExit.Size = New Size(228, 118)
+        btnExit.TabIndex = 25
+        btnExit.Text = "Back"
+        btnExit.UseVisualStyleBackColor = True
+        ' 
         ' frmAdminPilots
         ' 
-        AutoScaleDimensions = New SizeF(8F, 20F)
+        AutoScaleDimensions = New SizeF(13F, 30F)
         AutoScaleMode = AutoScaleMode.Font
-        ClientSize = New Size(169, 321)
+        ClientSize = New Size(275, 482)
+        Controls.Add(btnExit)
         Controls.Add(btnAddPilotFlights)
         Controls.Add(btnAddPilots)
+        Font = New Font("Comic Sans MS", 13F)
+        Margin = New Padding(5, 4, 5, 4)
         Name = "frmAdminPilots"
-        Text = "frmAdminPilots"
+        Text = "Manage Pilots"
         ResumeLayout(False)
     End Sub
 
     Friend WithEvents btnAddPilotFlights As Button
     Friend WithEvents btnAddPilots As Button
+    Friend WithEvents btnExit As Button
 End Class

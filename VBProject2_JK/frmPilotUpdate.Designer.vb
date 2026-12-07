@@ -42,10 +42,9 @@ Partial Class frmPilotUpdate
         ' 
         ' btnSubmit
         ' 
-        btnSubmit.Location = New Point(345, 104)
-        btnSubmit.Margin = New Padding(2)
+        btnSubmit.Location = New Point(561, 156)
         btnSubmit.Name = "btnSubmit"
-        btnSubmit.Size = New Size(75, 49)
+        btnSubmit.Size = New Size(122, 74)
         btnSubmit.TabIndex = 54
         btnSubmit.Text = "Submit"
         btnSubmit.UseVisualStyleBackColor = True
@@ -53,145 +52,130 @@ Partial Class frmPilotUpdate
         ' cboPilotRole
         ' 
         cboPilotRole.FormattingEnabled = True
-        cboPilotRole.Location = New Point(178, 247)
-        cboPilotRole.Margin = New Padding(2)
+        cboPilotRole.Location = New Point(289, 370)
         cboPilotRole.Name = "cboPilotRole"
-        cboPilotRole.Size = New Size(112, 28)
+        cboPilotRole.Size = New Size(180, 38)
         cboPilotRole.TabIndex = 53
         ' 
         ' txtTerminationDate
         ' 
-        txtTerminationDate.Location = New Point(178, 179)
-        txtTerminationDate.Margin = New Padding(2)
+        txtTerminationDate.Location = New Point(289, 268)
         txtTerminationDate.Name = "txtTerminationDate"
-        txtTerminationDate.Size = New Size(112, 27)
+        txtTerminationDate.Size = New Size(180, 38)
         txtTerminationDate.TabIndex = 51
         ' 
         ' txtLicenseDate
         ' 
-        txtLicenseDate.Location = New Point(178, 213)
-        txtLicenseDate.Margin = New Padding(2)
+        txtLicenseDate.Location = New Point(289, 320)
         txtLicenseDate.Name = "txtLicenseDate"
-        txtLicenseDate.Size = New Size(112, 27)
+        txtLicenseDate.Size = New Size(180, 38)
         txtLicenseDate.TabIndex = 50
         ' 
         ' txtHireDate
         ' 
-        txtHireDate.Location = New Point(178, 145)
-        txtHireDate.Margin = New Padding(2)
+        txtHireDate.Location = New Point(289, 218)
         txtHireDate.Name = "txtHireDate"
-        txtHireDate.Size = New Size(112, 27)
+        txtHireDate.Size = New Size(180, 38)
         txtHireDate.TabIndex = 49
         ' 
         ' txtEmployeeID
         ' 
-        txtEmployeeID.Location = New Point(178, 110)
-        txtEmployeeID.Margin = New Padding(2)
+        txtEmployeeID.Location = New Point(289, 165)
         txtEmployeeID.Name = "txtEmployeeID"
-        txtEmployeeID.Size = New Size(112, 27)
+        txtEmployeeID.Size = New Size(180, 38)
         txtEmployeeID.TabIndex = 48
         ' 
         ' txtLastName
         ' 
-        txtLastName.Location = New Point(178, 75)
-        txtLastName.Margin = New Padding(2)
+        txtLastName.Location = New Point(289, 112)
         txtLastName.Name = "txtLastName"
-        txtLastName.Size = New Size(112, 27)
+        txtLastName.Size = New Size(180, 38)
         txtLastName.TabIndex = 47
         ' 
         ' txtFirstName
         ' 
-        txtFirstName.Location = New Point(178, 42)
-        txtFirstName.Margin = New Padding(2)
+        txtFirstName.Location = New Point(289, 63)
         txtFirstName.Name = "txtFirstName"
-        txtFirstName.Size = New Size(112, 27)
+        txtFirstName.Size = New Size(180, 38)
         txtFirstName.TabIndex = 46
         ' 
         ' Label7
         ' 
         Label7.AutoSize = True
-        Label7.Location = New Point(34, 247)
-        Label7.Margin = New Padding(2, 0, 2, 0)
+        Label7.Location = New Point(55, 370)
         Label7.Name = "Label7"
-        Label7.Size = New Size(76, 20)
+        Label7.Size = New Size(116, 30)
         Label7.TabIndex = 44
         Label7.Text = "Pilot Role:"
         ' 
         ' Label6
         ' 
         Label6.AutoSize = True
-        Label6.Location = New Point(34, 213)
-        Label6.Margin = New Padding(2, 0, 2, 0)
+        Label6.Location = New Point(55, 320)
         Label6.Name = "Label6"
-        Label6.Size = New Size(96, 20)
+        Label6.Size = New Size(152, 30)
         Label6.TabIndex = 43
         Label6.Text = "License Date:"
         ' 
         ' Label5
         ' 
         Label5.AutoSize = True
-        Label5.Location = New Point(34, 180)
-        Label5.Margin = New Padding(2, 0, 2, 0)
+        Label5.Location = New Point(55, 270)
         Label5.Name = "Label5"
-        Label5.Size = New Size(127, 20)
+        Label5.Size = New Size(199, 30)
         Label5.TabIndex = 42
         Label5.Text = "Termination Date:"
         ' 
         ' Label4
         ' 
         Label4.AutoSize = True
-        Label4.Location = New Point(34, 145)
-        Label4.Margin = New Padding(2, 0, 2, 0)
+        Label4.Location = New Point(55, 218)
         Label4.Name = "Label4"
-        Label4.Size = New Size(76, 20)
+        Label4.Size = New Size(121, 30)
         Label4.TabIndex = 41
         Label4.Text = "Hire Date:"
         ' 
         ' Label3
         ' 
         Label3.AutoSize = True
-        Label3.Location = New Point(34, 110)
-        Label3.Margin = New Padding(2, 0, 2, 0)
+        Label3.Location = New Point(55, 165)
         Label3.Name = "Label3"
-        Label3.Size = New Size(97, 20)
+        Label3.Size = New Size(151, 30)
         Label3.TabIndex = 40
         Label3.Text = "Employee ID:"
         ' 
         ' Label2
         ' 
         Label2.AutoSize = True
-        Label2.Location = New Point(34, 75)
-        Label2.Margin = New Padding(2, 0, 2, 0)
+        Label2.Location = New Point(55, 112)
         Label2.Name = "Label2"
-        Label2.Size = New Size(82, 20)
+        Label2.Size = New Size(129, 30)
         Label2.TabIndex = 39
         Label2.Text = "Last Name:"
         ' 
         ' Label1
         ' 
         Label1.AutoSize = True
-        Label1.Location = New Point(35, 42)
-        Label1.Margin = New Padding(2, 0, 2, 0)
+        Label1.Location = New Point(57, 63)
         Label1.Name = "Label1"
-        Label1.Size = New Size(83, 20)
+        Label1.Size = New Size(135, 30)
         Label1.TabIndex = 38
         Label1.Text = "First Name:"
         ' 
         ' btnExit
         ' 
-        btnExit.Location = New Point(345, 191)
-        btnExit.Margin = New Padding(2)
+        btnExit.Location = New Point(561, 286)
         btnExit.Name = "btnExit"
-        btnExit.Size = New Size(75, 49)
+        btnExit.Size = New Size(122, 74)
         btnExit.TabIndex = 37
         btnExit.Text = "Exit"
         btnExit.UseVisualStyleBackColor = True
         ' 
-        ' frmUpdatePilots
+        ' frmPilotUpdate
         ' 
-        AutoScaleDimensions = New SizeF(8F, 20F)
+        AutoScaleDimensions = New SizeF(13F, 30F)
         AutoScaleMode = AutoScaleMode.Font
-        ClientSize = New Size(453, 322)
+        ClientSize = New Size(736, 483)
         Controls.Add(btnSubmit)
         Controls.Add(cboPilotRole)
         Controls.Add(txtTerminationDate)
@@ -208,8 +192,10 @@ Partial Class frmPilotUpdate
         Controls.Add(Label2)
         Controls.Add(Label1)
         Controls.Add(btnExit)
-        Name = "frmUpdatePilots"
-        Text = "frmUpdatePilots"
+        Font = New Font("Comic Sans MS", 13F)
+        Margin = New Padding(5, 4, 5, 4)
+        Name = "frmPilotUpdate"
+        Text = "Update Profile"
         ResumeLayout(False)
         PerformLayout()
     End Sub

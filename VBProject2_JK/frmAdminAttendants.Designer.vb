@@ -24,38 +24,54 @@ Partial Class frmAdminAttendants
     Private Sub InitializeComponent()
         btnAddAttendantFlights = New Button()
         btnAddAttendants = New Button()
+        btnExit = New Button()
         SuspendLayout()
         ' 
         ' btnAddAttendantFlights
         ' 
-        btnAddAttendantFlights.Location = New Point(12, 179)
+        btnAddAttendantFlights.Location = New Point(20, 182)
+        btnAddAttendantFlights.Margin = New Padding(5, 4, 5, 4)
         btnAddAttendantFlights.Name = "btnAddAttendantFlights"
-        btnAddAttendantFlights.Size = New Size(140, 126)
+        btnAddAttendantFlights.Size = New Size(228, 128)
         btnAddAttendantFlights.TabIndex = 3
         btnAddAttendantFlights.Text = "Add Attendants to Flights"
         btnAddAttendantFlights.UseVisualStyleBackColor = True
         ' 
         ' btnAddAttendants
         ' 
-        btnAddAttendants.Location = New Point(12, 12)
+        btnAddAttendants.Location = New Point(20, 18)
+        btnAddAttendants.Margin = New Padding(5, 4, 5, 4)
         btnAddAttendants.Name = "btnAddAttendants"
-        btnAddAttendants.Size = New Size(140, 126)
+        btnAddAttendants.Size = New Size(228, 130)
         btnAddAttendants.TabIndex = 2
         btnAddAttendants.Text = "Add Attendants"
         btnAddAttendants.UseVisualStyleBackColor = True
         ' 
+        ' btnExit
+        ' 
+        btnExit.Location = New Point(20, 350)
+        btnExit.Name = "btnExit"
+        btnExit.Size = New Size(228, 115)
+        btnExit.TabIndex = 25
+        btnExit.Text = "Back"
+        btnExit.UseVisualStyleBackColor = True
+        ' 
         ' frmAdminAttendants
         ' 
-        AutoScaleDimensions = New SizeF(8F, 20F)
+        AutoScaleDimensions = New SizeF(13F, 30F)
         AutoScaleMode = AutoScaleMode.Font
-        ClientSize = New Size(172, 326)
+        ClientSize = New Size(280, 489)
+        Controls.Add(btnExit)
         Controls.Add(btnAddAttendantFlights)
         Controls.Add(btnAddAttendants)
+        Font = New Font("Comic Sans MS", 13F)
+        Margin = New Padding(5, 4, 5, 4)
         Name = "frmAdminAttendants"
-        Text = "frmAdminAttendants"
+        Text = "Manage Attendants"
         ResumeLayout(False)
     End Sub
 
     Friend WithEvents btnAddAttendantFlights As Button
     Friend WithEvents btnAddAttendants As Button
+    Friend WithEvents btnExit As Button
 End Class

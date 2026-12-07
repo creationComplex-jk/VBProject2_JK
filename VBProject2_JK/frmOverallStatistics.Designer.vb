@@ -30,86 +30,105 @@ Partial Class frmOverallStatistics
         lblAverageMiles = New Label()
         lstPilots = New ListBox()
         lstAttendants = New ListBox()
+        btnExit = New Button()
         SuspendLayout()
         ' 
         ' Label1
         ' 
         Label1.AutoSize = True
-        Label1.Font = New Font("Segoe UI", 15F)
-        Label1.Location = New Point(12, 97)
+        Label1.Font = New Font("Comic Sans MS", 13F)
+        Label1.Location = New Point(34, 36)
+        Label1.Margin = New Padding(5, 0, 5, 0)
         Label1.Name = "Label1"
-        Label1.Size = New Size(198, 35)
+        Label1.Size = New Size(188, 30)
         Label1.TabIndex = 0
         Label1.Text = "Total Customers:"
         ' 
         ' Label2
         ' 
         Label2.AutoSize = True
-        Label2.Font = New Font("Segoe UI", 15F)
-        Label2.Location = New Point(12, 241)
+        Label2.Font = New Font("Comic Sans MS", 13F)
+        Label2.Location = New Point(34, 252)
+        Label2.Margin = New Padding(5, 0, 5, 0)
         Label2.Name = "Label2"
-        Label2.Size = New Size(221, 35)
+        Label2.Size = New Size(221, 30)
         Label2.TabIndex = 1
         Label2.Text = "Total Flights Taken:"
         ' 
         ' Label3
         ' 
         Label3.AutoSize = True
-        Label3.Font = New Font("Segoe UI", 15F)
-        Label3.Location = New Point(12, 378)
+        Label3.Font = New Font("Comic Sans MS", 13F)
+        Label3.Location = New Point(34, 457)
+        Label3.Margin = New Padding(5, 0, 5, 0)
         Label3.Name = "Label3"
-        Label3.Size = New Size(248, 35)
+        Label3.Size = New Size(230, 30)
         Label3.TabIndex = 2
         Label3.Text = "Average Miles Flown:"
         ' 
         ' lblTotalCustomers
         ' 
         lblTotalCustomers.AutoSize = True
-        lblTotalCustomers.Font = New Font("Segoe UI", 15F)
-        lblTotalCustomers.Location = New Point(216, 97)
+        lblTotalCustomers.Font = New Font("Comic Sans MS", 13F)
+        lblTotalCustomers.Location = New Point(228, 36)
+        lblTotalCustomers.Margin = New Padding(5, 0, 5, 0)
         lblTotalCustomers.Name = "lblTotalCustomers"
-        lblTotalCustomers.Size = New Size(0, 35)
+        lblTotalCustomers.Size = New Size(0, 30)
         lblTotalCustomers.TabIndex = 3
         ' 
         ' lblTotalFlights
         ' 
         lblTotalFlights.AutoSize = True
-        lblTotalFlights.Font = New Font("Segoe UI", 15F)
-        lblTotalFlights.Location = New Point(239, 241)
+        lblTotalFlights.Font = New Font("Comic Sans MS", 13F)
+        lblTotalFlights.Location = New Point(265, 252)
+        lblTotalFlights.Margin = New Padding(5, 0, 5, 0)
         lblTotalFlights.Name = "lblTotalFlights"
-        lblTotalFlights.Size = New Size(0, 35)
+        lblTotalFlights.Size = New Size(0, 30)
         lblTotalFlights.TabIndex = 4
         ' 
         ' lblAverageMiles
         ' 
         lblAverageMiles.AutoSize = True
-        lblAverageMiles.Font = New Font("Segoe UI", 15F)
-        lblAverageMiles.Location = New Point(266, 378)
+        lblAverageMiles.Font = New Font("Comic Sans MS", 13F)
+        lblAverageMiles.Location = New Point(274, 457)
+        lblAverageMiles.Margin = New Padding(5, 0, 5, 0)
         lblAverageMiles.Name = "lblAverageMiles"
-        lblAverageMiles.Size = New Size(0, 35)
+        lblAverageMiles.Size = New Size(0, 30)
         lblAverageMiles.TabIndex = 5
         ' 
         ' lstPilots
         ' 
         lstPilots.FormattingEnabled = True
-        lstPilots.Location = New Point(494, 278)
+        lstPilots.Location = New Point(482, 426)
+        lstPilots.Margin = New Padding(5, 4, 5, 4)
         lstPilots.Name = "lstPilots"
-        lstPilots.Size = New Size(465, 224)
+        lstPilots.Size = New Size(604, 334)
         lstPilots.TabIndex = 6
         ' 
         ' lstAttendants
         ' 
         lstAttendants.FormattingEnabled = True
-        lstAttendants.Location = New Point(494, 12)
+        lstAttendants.Location = New Point(482, 27)
+        lstAttendants.Margin = New Padding(5, 4, 5, 4)
         lstAttendants.Name = "lstAttendants"
-        lstAttendants.Size = New Size(465, 224)
+        lstAttendants.Size = New Size(604, 334)
         lstAttendants.TabIndex = 7
+        ' 
+        ' btnExit
+        ' 
+        btnExit.Location = New Point(97, 586)
+        btnExit.Name = "btnExit"
+        btnExit.Size = New Size(225, 112)
+        btnExit.TabIndex = 8
+        btnExit.Text = "Back"
+        btnExit.UseVisualStyleBackColor = True
         ' 
         ' frmOverallStatistics
         ' 
-        AutoScaleDimensions = New SizeF(8F, 20F)
+        AutoScaleDimensions = New SizeF(13F, 30F)
         AutoScaleMode = AutoScaleMode.Font
-        ClientSize = New Size(991, 528)
+        ClientSize = New Size(1130, 792)
+        Controls.Add(btnExit)
         Controls.Add(lstAttendants)
         Controls.Add(lstPilots)
         Controls.Add(lblAverageMiles)
@@ -118,8 +137,10 @@ Partial Class frmOverallStatistics
         Controls.Add(Label3)
         Controls.Add(Label2)
         Controls.Add(Label1)
+        Font = New Font("Comic Sans MS", 13F)
+        Margin = New Padding(5, 4, 5, 4)
         Name = "frmOverallStatistics"
-        Text = "frmOverallStatistics"
+        Text = "Statistics"
         ResumeLayout(False)
         PerformLayout()
     End Sub
@@ -132,4 +153,5 @@ Partial Class frmOverallStatistics
     Friend WithEvents lblAverageMiles As Label
     Friend WithEvents lstPilots As ListBox
     Friend WithEvents lstAttendants As ListBox
+    Friend WithEvents btnExit As Button
 End Class
