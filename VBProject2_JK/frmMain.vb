@@ -3,16 +3,12 @@
         frmCustomerSelect.ShowDialog()
     End Sub
 
-    Private Sub btnPilot_Click(sender As Object, e As EventArgs) Handles btnPilot.Click
-        frmPilotSelect.ShowDialog()
+    Private Sub btnEmployee_Click(sender As Object, e As EventArgs) Handles btnEmployee.Click
+        frmEmployeeSelect.ShowDialog()
     End Sub
 
-    Private Sub btnAttendant_Click(sender As Object, e As EventArgs) Handles btnAttendant.Click
-        frmAttendantSelect.ShowDialog()
-    End Sub
-
-    Private Sub btnAdministration_Click(sender As Object, e As EventArgs) Handles btnAdministration.Click
-        frmAdminMain.ShowDialog()
+    Private Sub btnAdministration_Click(sender As Object, e As EventArgs)
+        frmAdminMain.ShowDialog
     End Sub
 
     Private Sub btnStatistics_Click(sender As Object, e As EventArgs) Handles btnStatistics.Click

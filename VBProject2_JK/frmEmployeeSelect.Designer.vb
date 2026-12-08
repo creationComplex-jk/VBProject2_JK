@@ -1,9 +1,9 @@
-﻿<Global.Microsoft.VisualBasic.CompilerServices.DesignerGenerated()> _
-Partial Class frmAttendantSelect
+﻿<Global.Microsoft.VisualBasic.CompilerServices.DesignerGenerated()>
+Partial Class frmEmployeeSelect
     Inherits System.Windows.Forms.Form
 
     'Form overrides dispose to clean up the component list.
-    <System.Diagnostics.DebuggerNonUserCode()> _
+    <System.Diagnostics.DebuggerNonUserCode()>
     Protected Overrides Sub Dispose(ByVal disposing As Boolean)
         Try
             If disposing AndAlso components IsNot Nothing Then
@@ -20,32 +20,15 @@ Partial Class frmAttendantSelect
     'NOTE: The following procedure is required by the Windows Form Designer
     'It can be modified using the Windows Form Designer.  
     'Do not modify it using the code editor.
-    <System.Diagnostics.DebuggerStepThrough()> _
+    <System.Diagnostics.DebuggerStepThrough()>
     Private Sub InitializeComponent()
-        Label1 = New Label()
-        cboAttendants = New ComboBox()
         btnSubmit = New Button()
+        Label1 = New Label()
         btnExit = New Button()
+        Label2 = New Label()
+        txtLoginID = New TextBox()
+        txtLoginPassword = New TextBox()
         SuspendLayout()
-        ' 
-        ' Label1
-        ' 
-        Label1.AutoSize = True
-        Label1.Location = New Point(24, 40)
-        Label1.Margin = New Padding(5, 0, 5, 0)
-        Label1.Name = "Label1"
-        Label1.Size = New Size(137, 30)
-        Label1.TabIndex = 7
-        Label1.Text = "Attendants:"
-        ' 
-        ' cboAttendants
-        ' 
-        cboAttendants.FormattingEnabled = True
-        cboAttendants.Location = New Point(170, 35)
-        cboAttendants.Margin = New Padding(5, 4, 5, 4)
-        cboAttendants.Name = "cboAttendants"
-        cboAttendants.Size = New Size(243, 38)
-        cboAttendants.TabIndex = 6
         ' 
         ' btnSubmit
         ' 
@@ -56,13 +39,23 @@ Partial Class frmAttendantSelect
         btnSubmit.FlatAppearance.MouseOverBackColor = Color.Gray
         btnSubmit.FlatStyle = FlatStyle.Flat
         btnSubmit.ForeColor = Color.White
-        btnSubmit.Location = New Point(39, 191)
+        btnSubmit.Location = New Point(500, 39)
         btnSubmit.Margin = New Padding(5, 4, 5, 4)
         btnSubmit.Name = "btnSubmit"
         btnSubmit.Size = New Size(179, 94)
-        btnSubmit.TabIndex = 5
-        btnSubmit.Text = "Submit"
+        btnSubmit.TabIndex = 1
+        btnSubmit.Text = "Login"
         btnSubmit.UseVisualStyleBackColor = False
+        ' 
+        ' Label1
+        ' 
+        Label1.AutoSize = True
+        Label1.Location = New Point(16, 87)
+        Label1.Margin = New Padding(5, 0, 5, 0)
+        Label1.Name = "Label1"
+        Label1.Size = New Size(151, 30)
+        Label1.TabIndex = 3
+        Label1.Text = "Employee ID:"
         ' 
         ' btnExit
         ' 
@@ -73,35 +66,62 @@ Partial Class frmAttendantSelect
         btnExit.FlatAppearance.MouseOverBackColor = Color.Gray
         btnExit.FlatStyle = FlatStyle.Flat
         btnExit.ForeColor = Color.White
-        btnExit.Location = New Point(261, 191)
+        btnExit.Location = New Point(500, 183)
         btnExit.Name = "btnExit"
-        btnExit.Size = New Size(167, 94)
+        btnExit.Size = New Size(179, 101)
         btnExit.TabIndex = 25
         btnExit.Text = "Back"
         btnExit.UseVisualStyleBackColor = False
         ' 
-        ' frmAttendantSelect
+        ' Label2
+        ' 
+        Label2.AutoSize = True
+        Label2.Location = New Point(54, 183)
+        Label2.Name = "Label2"
+        Label2.Size = New Size(114, 30)
+        Label2.TabIndex = 26
+        Label2.Text = "Password:"
+        ' 
+        ' txtLoginID
+        ' 
+        txtLoginID.BackColor = Color.FromArgb(CByte(224), CByte(224), CByte(224))
+        txtLoginID.Location = New Point(172, 84)
+        txtLoginID.Name = "txtLoginID"
+        txtLoginID.Size = New Size(238, 38)
+        txtLoginID.TabIndex = 27
+        ' 
+        ' txtLoginPassword
+        ' 
+        txtLoginPassword.BackColor = Color.FromArgb(CByte(224), CByte(224), CByte(224))
+        txtLoginPassword.Location = New Point(172, 180)
+        txtLoginPassword.Name = "txtLoginPassword"
+        txtLoginPassword.Size = New Size(238, 38)
+        txtLoginPassword.TabIndex = 28
+        ' 
+        ' frmEmployeeSelect
         ' 
         AutoScaleDimensions = New SizeF(13F, 30F)
         AutoScaleMode = AutoScaleMode.Font
         BackColor = Color.Gray
-        ClientSize = New Size(466, 315)
+        ClientSize = New Size(729, 326)
+        Controls.Add(txtLoginPassword)
+        Controls.Add(txtLoginID)
+        Controls.Add(Label2)
         Controls.Add(btnExit)
         Controls.Add(Label1)
-        Controls.Add(cboAttendants)
         Controls.Add(btnSubmit)
         Font = New Font("Comic Sans MS", 13F)
-        ForeColor = Color.Black
         FormBorderStyle = FormBorderStyle.FixedDialog
         Margin = New Padding(5, 4, 5, 4)
-        Name = "frmAttendantSelect"
-        Text = "Attendant Login"
+        Name = "frmEmployeeSelect"
+        Text = "Employee Login"
         ResumeLayout(False)
         PerformLayout()
     End Sub
-
-    Friend WithEvents Label1 As Label
-    Friend WithEvents cboAttendants As ComboBox
     Friend WithEvents btnSubmit As Button
+    Friend WithEvents Label1 As Label
     Friend WithEvents btnExit As Button
+    Friend WithEvents Label2 As Label
+    Friend WithEvents txtLoginID As TextBox
+    Friend WithEvents txtLoginPassword As TextBox
 End Class

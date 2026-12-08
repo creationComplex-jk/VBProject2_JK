@@ -24,9 +24,11 @@ Partial Class frmCustomerSelect
     Private Sub InitializeComponent()
         btnAddCustomer = New Button()
         btnSubmit = New Button()
-        cboCustomers = New ComboBox()
         Label1 = New Label()
         btnExit = New Button()
+        Label2 = New Label()
+        txtLoginID = New TextBox()
+        txtLoginPassword = New TextBox()
         SuspendLayout()
         ' 
         ' btnAddCustomer
@@ -60,27 +62,18 @@ Partial Class frmCustomerSelect
         btnSubmit.Name = "btnSubmit"
         btnSubmit.Size = New Size(179, 94)
         btnSubmit.TabIndex = 1
-        btnSubmit.Text = "Submit"
+        btnSubmit.Text = "Login"
         btnSubmit.UseVisualStyleBackColor = False
-        ' 
-        ' cboCustomers
-        ' 
-        cboCustomers.FormattingEnabled = True
-        cboCustomers.Location = New Point(166, 68)
-        cboCustomers.Margin = New Padding(5, 4, 5, 4)
-        cboCustomers.Name = "cboCustomers"
-        cboCustomers.Size = New Size(243, 38)
-        cboCustomers.TabIndex = 2
         ' 
         ' Label1
         ' 
         Label1.AutoSize = True
-        Label1.Location = New Point(34, 73)
+        Label1.Location = New Point(16, 87)
         Label1.Margin = New Padding(5, 0, 5, 0)
         Label1.Name = "Label1"
-        Label1.Size = New Size(116, 30)
+        Label1.Size = New Size(151, 30)
         Label1.TabIndex = 3
-        Label1.Text = "Customer:"
+        Label1.Text = "Customer ID:"
         ' 
         ' btnExit
         ' 
@@ -98,15 +91,42 @@ Partial Class frmCustomerSelect
         btnExit.Text = "Back"
         btnExit.UseVisualStyleBackColor = False
         ' 
+        ' Label2
+        ' 
+        Label2.AutoSize = True
+        Label2.Location = New Point(54, 183)
+        Label2.Name = "Label2"
+        Label2.Size = New Size(114, 30)
+        Label2.TabIndex = 26
+        Label2.Text = "Password:"
+        ' 
+        ' txtLoginID
+        ' 
+        txtLoginID.BackColor = Color.FromArgb(CByte(224), CByte(224), CByte(224))
+        txtLoginID.Location = New Point(172, 84)
+        txtLoginID.Name = "txtLoginID"
+        txtLoginID.Size = New Size(238, 38)
+        txtLoginID.TabIndex = 27
+        ' 
+        ' txtLoginPassword
+        ' 
+        txtLoginPassword.BackColor = Color.FromArgb(CByte(224), CByte(224), CByte(224))
+        txtLoginPassword.Location = New Point(172, 180)
+        txtLoginPassword.Name = "txtLoginPassword"
+        txtLoginPassword.Size = New Size(238, 38)
+        txtLoginPassword.TabIndex = 28
+        ' 
         ' frmCustomerSelect
         ' 
         AutoScaleDimensions = New SizeF(13F, 30F)
         AutoScaleMode = AutoScaleMode.Font
         BackColor = Color.Gray
         ClientSize = New Size(729, 426)
+        Controls.Add(txtLoginPassword)
+        Controls.Add(txtLoginID)
+        Controls.Add(Label2)
         Controls.Add(btnExit)
         Controls.Add(Label1)
-        Controls.Add(cboCustomers)
         Controls.Add(btnSubmit)
         Controls.Add(btnAddCustomer)
         Font = New Font("Comic Sans MS", 13F)
@@ -120,7 +140,9 @@ Partial Class frmCustomerSelect
 
     Friend WithEvents btnAddCustomer As Button
     Friend WithEvents btnSubmit As Button
-    Friend WithEvents cboCustomers As ComboBox
     Friend WithEvents Label1 As Label
     Friend WithEvents btnExit As Button
+    Friend WithEvents Label2 As Label
+    Friend WithEvents txtLoginID As TextBox
+    Friend WithEvents txtLoginPassword As TextBox
 End Class

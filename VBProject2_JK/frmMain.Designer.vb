@@ -22,64 +22,28 @@ Partial Class frmMain
     'Do not modify it using the code editor.
     <System.Diagnostics.DebuggerStepThrough()>
     Private Sub InitializeComponent()
-        btnPilot = New Button()
-        btnAttendant = New Button()
-        btnAdministration = New Button()
+        btnEmployee = New Button()
         btnStatistics = New Button()
         btnCustomer = New Button()
         btnExit = New Button()
         SuspendLayout()
         ' 
-        ' btnPilot
+        ' btnEmployee
         ' 
-        btnPilot.BackColor = Color.FromArgb(CByte(64), CByte(64), CByte(64))
-        btnPilot.FlatAppearance.BorderColor = Color.Black
-        btnPilot.FlatAppearance.BorderSize = 4
-        btnPilot.FlatAppearance.MouseDownBackColor = Color.DimGray
-        btnPilot.FlatAppearance.MouseOverBackColor = Color.Gray
-        btnPilot.FlatStyle = FlatStyle.Flat
-        btnPilot.ForeColor = SystemColors.ButtonHighlight
-        btnPilot.Location = New Point(302, 38)
-        btnPilot.Margin = New Padding(5, 4, 5, 4)
-        btnPilot.Name = "btnPilot"
-        btnPilot.Size = New Size(182, 90)
-        btnPilot.TabIndex = 9
-        btnPilot.Text = "Pilot"
-        btnPilot.UseVisualStyleBackColor = False
-        ' 
-        ' btnAttendant
-        ' 
-        btnAttendant.BackColor = Color.FromArgb(CByte(64), CByte(64), CByte(64))
-        btnAttendant.FlatAppearance.BorderColor = Color.Black
-        btnAttendant.FlatAppearance.BorderSize = 4
-        btnAttendant.FlatAppearance.MouseDownBackColor = Color.DimGray
-        btnAttendant.FlatAppearance.MouseOverBackColor = Color.Gray
-        btnAttendant.FlatStyle = FlatStyle.Flat
-        btnAttendant.ForeColor = SystemColors.ButtonHighlight
-        btnAttendant.Location = New Point(51, 171)
-        btnAttendant.Margin = New Padding(5, 4, 5, 4)
-        btnAttendant.Name = "btnAttendant"
-        btnAttendant.Size = New Size(182, 90)
-        btnAttendant.TabIndex = 8
-        btnAttendant.Text = "Attendant"
-        btnAttendant.UseVisualStyleBackColor = False
-        ' 
-        ' btnAdministration
-        ' 
-        btnAdministration.BackColor = Color.FromArgb(CByte(64), CByte(64), CByte(64))
-        btnAdministration.FlatAppearance.BorderColor = Color.Black
-        btnAdministration.FlatAppearance.BorderSize = 4
-        btnAdministration.FlatAppearance.MouseDownBackColor = Color.DimGray
-        btnAdministration.FlatAppearance.MouseOverBackColor = Color.Gray
-        btnAdministration.FlatStyle = FlatStyle.Flat
-        btnAdministration.ForeColor = SystemColors.ButtonHighlight
-        btnAdministration.Location = New Point(302, 171)
-        btnAdministration.Margin = New Padding(5, 4, 5, 4)
-        btnAdministration.Name = "btnAdministration"
-        btnAdministration.Size = New Size(182, 90)
-        btnAdministration.TabIndex = 7
-        btnAdministration.Text = "Administration"
-        btnAdministration.UseVisualStyleBackColor = False
+        btnEmployee.BackColor = Color.FromArgb(CByte(64), CByte(64), CByte(64))
+        btnEmployee.FlatAppearance.BorderColor = Color.Black
+        btnEmployee.FlatAppearance.BorderSize = 4
+        btnEmployee.FlatAppearance.MouseDownBackColor = Color.DimGray
+        btnEmployee.FlatAppearance.MouseOverBackColor = Color.Gray
+        btnEmployee.FlatStyle = FlatStyle.Flat
+        btnEmployee.ForeColor = SystemColors.ButtonHighlight
+        btnEmployee.Location = New Point(302, 38)
+        btnEmployee.Margin = New Padding(5, 4, 5, 4)
+        btnEmployee.Name = "btnEmployee"
+        btnEmployee.Size = New Size(182, 90)
+        btnEmployee.TabIndex = 9
+        btnEmployee.Text = "Employee Login"
+        btnEmployee.UseVisualStyleBackColor = False
         ' 
         ' btnStatistics
         ' 
@@ -90,7 +54,7 @@ Partial Class frmMain
         btnStatistics.FlatAppearance.MouseOverBackColor = Color.Gray
         btnStatistics.FlatStyle = FlatStyle.Flat
         btnStatistics.ForeColor = SystemColors.ButtonHighlight
-        btnStatistics.Location = New Point(51, 312)
+        btnStatistics.Location = New Point(51, 166)
         btnStatistics.Margin = New Padding(5, 4, 5, 4)
         btnStatistics.Name = "btnStatistics"
         btnStatistics.Size = New Size(199, 93)
@@ -112,7 +76,7 @@ Partial Class frmMain
         btnCustomer.Name = "btnCustomer"
         btnCustomer.Size = New Size(182, 90)
         btnCustomer.TabIndex = 5
-        btnCustomer.Text = "Customer"
+        btnCustomer.Text = "Customer Login"
         btnCustomer.UseVisualStyleBackColor = False
         ' 
         ' btnExit
@@ -124,7 +88,7 @@ Partial Class frmMain
         btnExit.FlatAppearance.MouseOverBackColor = Color.Gray
         btnExit.FlatStyle = FlatStyle.Flat
         btnExit.ForeColor = SystemColors.ButtonHighlight
-        btnExit.Location = New Point(289, 312)
+        btnExit.Location = New Point(289, 166)
         btnExit.Name = "btnExit"
         btnExit.Size = New Size(195, 93)
         btnExit.TabIndex = 25
@@ -136,11 +100,9 @@ Partial Class frmMain
         AutoScaleDimensions = New SizeF(13F, 30F)
         AutoScaleMode = AutoScaleMode.Font
         BackColor = Color.Gray
-        ClientSize = New Size(527, 443)
+        ClientSize = New Size(527, 299)
         Controls.Add(btnExit)
-        Controls.Add(btnPilot)
-        Controls.Add(btnAttendant)
-        Controls.Add(btnAdministration)
+        Controls.Add(btnEmployee)
         Controls.Add(btnStatistics)
         Controls.Add(btnCustomer)
         Cursor = Cursors.Hand
@@ -153,9 +115,7 @@ Partial Class frmMain
         ResumeLayout(False)
     End Sub
 
-    Friend WithEvents btnPilot As Button
-    Friend WithEvents btnAttendant As Button
-    Friend WithEvents btnAdministration As Button
+    Friend WithEvents btnEmployee As Button
     Friend WithEvents btnStatistics As Button
     Friend WithEvents btnCustomer As Button
     Friend WithEvents btnExit As Button
