@@ -28,8 +28,9 @@ Public Class frmPilotUpdate
             Dim strPilotsQuery As String =
                     $"
                     SELECT *
-                    FROM TPilots
-                    WHERE intPilotID = {intPilotID}
+                    FROM TPilots JOIN TStaff
+                    ON intEmployeeTableKey = intPilotID
+                    WHERE intPilotID = {intPilotID} AND strEmployeeRole = 'Pilot'
                     "
             Using command As New SQLiteCommand(strPilotsQuery, conn)
                 Using reader As SQLiteDataReader = command.ExecuteReader()
@@ -41,6 +42,8 @@ Public Class frmPilotUpdate
                     txtTerminationDate.Text = reader.GetString(5)
                     txtLicenseDate.Text = reader.GetString(6)
                     cboPilotRole.SelectedValue = reader.GetInt32(7)
+                    txtID.Text = reader.GetString(9)
+                    txtPassword.Text = reader.GetString(10)
                 End Using
             End Using
         End Using
@@ -58,6 +61,10 @@ Public Class frmPilotUpdate
                 UPDATE TPilots
                 SET strFirstName = '{txtFirstName.Text}', strLastName = '{txtLastName.Text}', strEmployeeID = '{txtEmployeeID.Text}', dtmDateOfHire = '{txtHireDate.Text}', dtmDateOfTermination = '{txtTerminationDate.Text}', dtmDateOfLicense = '{txtLicenseDate.Text}', intPilotRoleID = '{cboPilotRole.SelectedValue}'
                 WHERE intPilotID = {intPilotID}
+
+                UPDATE TStaff
+                SET strEmployeeLoginID = '{txtID.Text}', strEmployeePassword = '{txtPassword.Text}'
+                WHERE strEmployeeRole = 'Pilot' AND intEmployeeTableKey = {intPilotID}
                 "
             Using command As New SQLiteCommand(strUpdateQuery, conn)
                 command.ExecuteNonQuery()
