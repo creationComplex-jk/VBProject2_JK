@@ -41,6 +41,8 @@ Public Class frmCustomerUpdate
                     txtZip.Text = reader.GetString(6)
                     txtPhoneNumber.Text = reader.GetString(7)
                     txtEmail.Text = reader.GetString(8)
+                    txtID.Text = reader.GetString(9)
+                    txtPassword.Text = reader.GetString(10)
                 End Using
             End Using
         End Using
@@ -58,7 +60,7 @@ Public Class frmCustomerUpdate
             Dim strUpdateQuery As String =
                 $"
                 UPDATE TPassengers
-                SET strFirstName = '{txtFirstName.Text}', strLastName = '{txtLastName.Text}', strAddress = '{txtAddress.Text}', strCity = '{txtCity.Text}', intStateID = '{cboStates.SelectedValue}', strZip = '{txtZip.Text}', strPhoneNumber = '{txtPhoneNumber.Text}',strEmail = '{txtEmail.Text}'
+                SET strFirstName = '{txtFirstName.Text}', strLastName = '{txtLastName.Text}', strAddress = '{txtAddress.Text}', strCity = '{txtCity.Text}', intStateID = '{cboStates.SelectedValue}', strZip = '{txtZip.Text}', strPhoneNumber = '{txtPhoneNumber.Text}', strEmail = '{txtEmail.Text}', strPassengerLoginID = '{txtID.Text}', strPassengerPassword = '{txtPassword.Text}'
                 WHERE intPassengerID = {intCustomerID}
                 "
             Using command As New SQLiteCommand(strUpdateQuery, conn)

@@ -47,7 +47,7 @@ Public Class frmAttendantUpdate
 
                 UPDATE TStaff
                 SET strEmployeeLoginID = '{txtID.Text}', strEmployeePassword = '{txtPassword.Text}'
-                WHERE strEmployeeRole = 'Attendant' AND intEmployeeTableKey = {txtEmployeeID.Text}
+                WHERE strEmployeeRole = 'Attendant' AND intEmployeeTableKey = {intAttendantID}
                 "
             Using command As New SQLiteCommand(strUpdateQuery, conn)
                 command.ExecuteNonQuery()
