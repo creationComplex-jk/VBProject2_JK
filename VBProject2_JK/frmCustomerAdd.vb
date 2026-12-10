@@ -44,7 +44,7 @@ Public Class frmCustomerAdd
                 $"
                 INSERT INTO TPassengers
                 VALUES
-                ({intNextPrimaryKey}, '{txtFirstName.Text}', '{txtLastName.Text}', '{txtAddress.Text}', '{txtCity.Text}', {cboStates.SelectedValue}, '{txtZip.Text}', '{txtPhoneNumber.Text}', '{txtEmail.Text}');
+                ({intNextPrimaryKey}, '{txtFirstName.Text}', '{txtLastName.Text}', '{txtAddress.Text}', '{txtCity.Text}', {cboStates.SelectedValue}, '{txtZip.Text}', '{txtPhoneNumber.Text}', '{txtEmail.Text}', '{txtID.Text}', '{txtPassword.Text}');
                 "
             Using command As New SQLiteCommand(strAddQuery, conn)
                 command.ExecuteNonQuery()
