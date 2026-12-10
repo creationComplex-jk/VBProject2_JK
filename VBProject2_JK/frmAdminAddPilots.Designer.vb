@@ -23,7 +23,6 @@ Partial Class frmAdminAddPilots
     <System.Diagnostics.DebuggerStepThrough()>
     Private Sub InitializeComponent()
         btnSubmit = New Button()
-        cboPilotRoles = New ComboBox()
         txtFirstName = New TextBox()
         txtDateOfLicense = New TextBox()
         txtDateOfTermination = New TextBox()
@@ -35,69 +34,66 @@ Partial Class frmAdminAddPilots
         Label4 = New Label()
         Label5 = New Label()
         Label6 = New Label()
-        Label7 = New Label()
         NumericUpDown1 = New NumericUpDown()
         txtEmployeeID = New TextBox()
         btnExit = New Button()
+        txtPassword = New TextBox()
+        txtID = New TextBox()
+        Label8 = New Label()
+        Label9 = New Label()
+        cboPilotRoles = New ComboBox()
+        Label7 = New Label()
         CType(NumericUpDown1, ComponentModel.ISupportInitialize).BeginInit()
         SuspendLayout()
         ' 
         ' btnSubmit
         ' 
-        btnSubmit.Location = New Point(91, 198)
+        btnSubmit.Location = New Point(59, 100)
         btnSubmit.Name = "btnSubmit"
-        btnSubmit.Size = New Size(240, 244)
+        btnSubmit.Size = New Size(122, 209)
         btnSubmit.TabIndex = 0
         btnSubmit.Text = "Submit"
         btnSubmit.UseVisualStyleBackColor = True
         ' 
-        ' cboPilotRoles
-        ' 
-        cboPilotRoles.FormattingEnabled = True
-        cboPilotRoles.Location = New Point(674, 500)
-        cboPilotRoles.Name = "cboPilotRoles"
-        cboPilotRoles.Size = New Size(121, 38)
-        cboPilotRoles.TabIndex = 1
-        ' 
         ' txtFirstName
         ' 
-        txtFirstName.Location = New Point(686, 46)
+        txtFirstName.Location = New Point(506, 100)
         txtFirstName.Name = "txtFirstName"
-        txtFirstName.Size = New Size(100, 38)
+        txtFirstName.Size = New Size(182, 38)
         txtFirstName.TabIndex = 2
         ' 
         ' txtDateOfLicense
         ' 
-        txtDateOfLicense.Location = New Point(686, 416)
+        txtDateOfLicense.Location = New Point(508, 357)
         txtDateOfLicense.Name = "txtDateOfLicense"
-        txtDateOfLicense.Size = New Size(100, 38)
+        txtDateOfLicense.Size = New Size(182, 38)
         txtDateOfLicense.TabIndex = 3
         ' 
         ' txtDateOfTermination
         ' 
-        txtDateOfTermination.Location = New Point(686, 340)
+        txtDateOfTermination.Location = New Point(508, 300)
         txtDateOfTermination.Name = "txtDateOfTermination"
-        txtDateOfTermination.Size = New Size(100, 38)
+        txtDateOfTermination.Size = New Size(182, 38)
         txtDateOfTermination.TabIndex = 4
         ' 
         ' txtLastName
         ' 
-        txtLastName.Location = New Point(686, 124)
+        txtLastName.Location = New Point(506, 152)
         txtLastName.Name = "txtLastName"
-        txtLastName.Size = New Size(100, 38)
+        txtLastName.Size = New Size(182, 38)
         txtLastName.TabIndex = 5
         ' 
         ' txtDateOfHire
         ' 
-        txtDateOfHire.Location = New Point(686, 272)
+        txtDateOfHire.Location = New Point(508, 246)
         txtDateOfHire.Name = "txtDateOfHire"
-        txtDateOfHire.Size = New Size(100, 38)
+        txtDateOfHire.Size = New Size(182, 38)
         txtDateOfHire.TabIndex = 7
         ' 
         ' Label1
         ' 
         Label1.AutoSize = True
-        Label1.Location = New Point(447, 56)
+        Label1.Location = New Point(266, 100)
         Label1.Name = "Label1"
         Label1.Size = New Size(135, 30)
         Label1.TabIndex = 8
@@ -106,7 +102,7 @@ Partial Class frmAdminAddPilots
         ' Label2
         ' 
         Label2.AutoSize = True
-        Label2.Location = New Point(447, 134)
+        Label2.Location = New Point(264, 152)
         Label2.Name = "Label2"
         Label2.Size = New Size(129, 30)
         Label2.TabIndex = 9
@@ -115,7 +111,7 @@ Partial Class frmAdminAddPilots
         ' Label3
         ' 
         Label3.AutoSize = True
-        Label3.Location = New Point(447, 206)
+        Label3.Location = New Point(264, 197)
         Label3.Name = "Label3"
         Label3.Size = New Size(151, 30)
         Label3.TabIndex = 10
@@ -124,7 +120,7 @@ Partial Class frmAdminAddPilots
         ' Label4
         ' 
         Label4.AutoSize = True
-        Label4.Location = New Point(444, 279)
+        Label4.Location = New Point(266, 246)
         Label4.Name = "Label4"
         Label4.Size = New Size(151, 30)
         Label4.TabIndex = 11
@@ -133,7 +129,7 @@ Partial Class frmAdminAddPilots
         ' Label5
         ' 
         Label5.AutoSize = True
-        Label5.Location = New Point(444, 350)
+        Label5.Location = New Point(266, 300)
         Label5.Name = "Label5"
         Label5.Size = New Size(229, 30)
         Label5.TabIndex = 12
@@ -142,20 +138,11 @@ Partial Class frmAdminAddPilots
         ' Label6
         ' 
         Label6.AutoSize = True
-        Label6.Location = New Point(447, 423)
+        Label6.Location = New Point(266, 357)
         Label6.Name = "Label6"
         Label6.Size = New Size(182, 30)
         Label6.TabIndex = 13
         Label6.Text = "Date of License:"
-        ' 
-        ' Label7
-        ' 
-        Label7.AutoSize = True
-        Label7.Location = New Point(447, 500)
-        Label7.Name = "Label7"
-        Label7.Size = New Size(116, 30)
-        Label7.TabIndex = 14
-        Label7.Text = "Pilot Role:"
         ' 
         ' NumericUpDown1
         ' 
@@ -166,26 +153,79 @@ Partial Class frmAdminAddPilots
         ' 
         ' txtEmployeeID
         ' 
-        txtEmployeeID.Location = New Point(686, 201)
+        txtEmployeeID.Location = New Point(506, 197)
         txtEmployeeID.Margin = New Padding(5, 4, 5, 4)
         txtEmployeeID.Name = "txtEmployeeID"
-        txtEmployeeID.Size = New Size(100, 38)
+        txtEmployeeID.Size = New Size(182, 38)
         txtEmployeeID.TabIndex = 15
         ' 
         ' btnExit
         ' 
-        btnExit.Location = New Point(920, 125)
+        btnExit.Location = New Point(59, 343)
         btnExit.Name = "btnExit"
-        btnExit.Size = New Size(122, 327)
+        btnExit.Size = New Size(122, 210)
         btnExit.TabIndex = 25
         btnExit.Text = "Exit"
         btnExit.UseVisualStyleBackColor = True
+        ' 
+        ' txtPassword
+        ' 
+        txtPassword.Location = New Point(508, 462)
+        txtPassword.Name = "txtPassword"
+        txtPassword.Size = New Size(180, 38)
+        txtPassword.TabIndex = 78
+        ' 
+        ' txtID
+        ' 
+        txtID.Location = New Point(508, 411)
+        txtID.Name = "txtID"
+        txtID.Size = New Size(180, 38)
+        txtID.TabIndex = 77
+        ' 
+        ' Label8
+        ' 
+        Label8.AutoSize = True
+        Label8.Location = New Point(268, 462)
+        Label8.Name = "Label8"
+        Label8.Size = New Size(114, 30)
+        Label8.TabIndex = 76
+        Label8.Text = "Password:"
+        ' 
+        ' Label9
+        ' 
+        Label9.AutoSize = True
+        Label9.Location = New Point(266, 411)
+        Label9.Name = "Label9"
+        Label9.Size = New Size(109, 30)
+        Label9.TabIndex = 75
+        Label9.Text = "Login ID:"
+        ' 
+        ' cboPilotRoles
+        ' 
+        cboPilotRoles.FormattingEnabled = True
+        cboPilotRoles.Location = New Point(506, 515)
+        cboPilotRoles.Name = "cboPilotRoles"
+        cboPilotRoles.Size = New Size(180, 38)
+        cboPilotRoles.TabIndex = 1
+        ' 
+        ' Label7
+        ' 
+        Label7.AutoSize = True
+        Label7.Location = New Point(264, 515)
+        Label7.Name = "Label7"
+        Label7.Size = New Size(116, 30)
+        Label7.TabIndex = 14
+        Label7.Text = "Pilot Role:"
         ' 
         ' frmAdminAddPilots
         ' 
         AutoScaleDimensions = New SizeF(13F, 30F)
         AutoScaleMode = AutoScaleMode.Font
-        ClientSize = New Size(1086, 561)
+        ClientSize = New Size(793, 667)
+        Controls.Add(txtPassword)
+        Controls.Add(txtID)
+        Controls.Add(Label8)
+        Controls.Add(Label9)
         Controls.Add(btnExit)
         Controls.Add(txtEmployeeID)
         Controls.Add(Label7)
@@ -213,7 +253,6 @@ Partial Class frmAdminAddPilots
     End Sub
 
     Friend WithEvents btnSubmit As Button
-    Friend WithEvents cboPilotRoles As ComboBox
     Friend WithEvents txtFirstName As TextBox
     Friend WithEvents txtDateOfLicense As TextBox
     Friend WithEvents txtDateOfTermination As TextBox
@@ -225,8 +264,13 @@ Partial Class frmAdminAddPilots
     Friend WithEvents Label4 As Label
     Friend WithEvents Label5 As Label
     Friend WithEvents Label6 As Label
-    Friend WithEvents Label7 As Label
     Friend WithEvents NumericUpDown1 As NumericUpDown
     Friend WithEvents txtEmployeeID As TextBox
     Friend WithEvents btnExit As Button
+    Friend WithEvents txtPassword As TextBox
+    Friend WithEvents txtID As TextBox
+    Friend WithEvents Label8 As Label
+    Friend WithEvents Label9 As Label
+    Friend WithEvents cboPilotRoles As ComboBox
+    Friend WithEvents Label7 As Label
 End Class

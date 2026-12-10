@@ -40,11 +40,15 @@ Partial Class frmCustomerUpdate
         Label3 = New Label()
         Label2 = New Label()
         Label1 = New Label()
+        txtPassword = New TextBox()
+        txtID = New TextBox()
+        Label9 = New Label()
+        Label10 = New Label()
         SuspendLayout()
         ' 
         ' btnExit
         ' 
-        btnExit.Location = New Point(554, 292)
+        btnExit.Location = New Point(554, 332)
         btnExit.Name = "btnExit"
         btnExit.Size = New Size(122, 74)
         btnExit.TabIndex = 19
@@ -189,11 +193,47 @@ Partial Class frmCustomerUpdate
         Label1.TabIndex = 20
         Label1.Text = "First Name:"
         ' 
+        ' txtPassword
+        ' 
+        txtPassword.Location = New Point(283, 530)
+        txtPassword.Name = "txtPassword"
+        txtPassword.Size = New Size(180, 38)
+        txtPassword.TabIndex = 78
+        ' 
+        ' txtID
+        ' 
+        txtID.Location = New Point(283, 479)
+        txtID.Name = "txtID"
+        txtID.Size = New Size(180, 38)
+        txtID.TabIndex = 77
+        ' 
+        ' Label9
+        ' 
+        Label9.AutoSize = True
+        Label9.Location = New Point(49, 530)
+        Label9.Name = "Label9"
+        Label9.Size = New Size(114, 30)
+        Label9.TabIndex = 76
+        Label9.Text = "Password:"
+        ' 
+        ' Label10
+        ' 
+        Label10.AutoSize = True
+        Label10.Location = New Point(50, 479)
+        Label10.Name = "Label10"
+        Label10.Size = New Size(109, 30)
+        Label10.TabIndex = 75
+        Label10.Text = "Login ID:"
+        ' 
         ' frmCustomerUpdate
         ' 
         AutoScaleDimensions = New SizeF(13F, 30F)
         AutoScaleMode = AutoScaleMode.Font
-        ClientSize = New Size(741, 542)
+        ClientSize = New Size(741, 630)
+        Controls.Add(txtPassword)
+        Controls.Add(txtID)
+        Controls.Add(Label9)
+        Controls.Add(Label10)
         Controls.Add(btnSubmit)
         Controls.Add(cboStates)
         Controls.Add(txtEmail)
@@ -239,4 +279,8 @@ Partial Class frmCustomerUpdate
     Friend WithEvents Label3 As Label
     Friend WithEvents Label2 As Label
     Friend WithEvents Label1 As Label
+    Friend WithEvents txtPassword As TextBox
+    Friend WithEvents txtID As TextBox
+    Friend WithEvents Label9 As Label
+    Friend WithEvents Label10 As Label
 End Class

@@ -13,8 +13,9 @@ Public Class frmAttendantUpdate
             Dim strAttendantsQuery As String =
                     $"
                     SELECT *
-                    FROM TAttendants
-                    WHERE intAttendantID = {intAttendantID}
+                    FROM TAttendants JOIN TStaff
+                    ON intEmployeeTableKey = intAttendantID
+                    WHERE intAttendantID = {intAttendantID} AND strEmployeeRole = 'Attendant'
                     "
             Using command As New SQLiteCommand(strAttendantsQuery, conn)
                 Using reader As SQLiteDataReader = command.ExecuteReader()
@@ -24,6 +25,8 @@ Public Class frmAttendantUpdate
                     txtEmployeeID.Text = reader.GetString(3)
                     txtHireDate.Text = reader.GetString(4)
                     txtTerminationDate.Text = reader.GetString(5)
+                    txtID.Text = reader.GetString(7)
+                    txtPassword.Text = reader.GetString(8)
                 End Using
             End Using
         End Using
@@ -38,9 +41,13 @@ Public Class frmAttendantUpdate
             conn.Open()
             Dim strUpdateQuery =
                 $"
-                UPDATE TAttendants
+                UPDATE TAttendants 
                 SET strFirstName = '{txtFirstName.Text}', strLastName = '{txtLastName.Text}', strEmployeeID = '{txtEmployeeID.Text}', dtmDateOfHire = '{txtHireDate.Text}', dtmDateOfTermination = '{txtTerminationDate.Text}'
-                WHERE intAttendantID = {intAttendantID}
+                WHERE intAttendantID = {intAttendantID};
+
+                UPDATE TStaff
+                SET strEmployeeLoginID = '{txtID.Text}', strEmployeePassword = '{txtPassword.Text}'
+                WHERE strEmployeeRole = 'Attendant' AND intEmployeeTableKey = {txtEmployeeID.Text}
                 "
             Using command As New SQLiteCommand(strUpdateQuery, conn)
                 command.ExecuteNonQuery()

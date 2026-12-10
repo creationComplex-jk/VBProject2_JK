@@ -34,6 +34,10 @@ Partial Class frmAttendantUpdate
         Label2 = New Label()
         Label1 = New Label()
         btnExit = New Button()
+        Label6 = New Label()
+        Label7 = New Label()
+        txtID = New TextBox()
+        txtPassword = New TextBox()
         SuspendLayout()
         ' 
         ' btnSubmit
@@ -47,7 +51,7 @@ Partial Class frmAttendantUpdate
         ' 
         ' txtTerminationDate
         ' 
-        txtTerminationDate.Location = New Point(280, 242)
+        txtTerminationDate.Location = New Point(280, 243)
         txtTerminationDate.Name = "txtTerminationDate"
         txtTerminationDate.Size = New Size(180, 38)
         txtTerminationDate.TabIndex = 68
@@ -127,18 +131,54 @@ Partial Class frmAttendantUpdate
         ' 
         ' btnExit
         ' 
-        btnExit.Location = New Point(548, 190)
+        btnExit.Location = New Point(548, 243)
         btnExit.Name = "btnExit"
         btnExit.Size = New Size(122, 74)
         btnExit.TabIndex = 55
         btnExit.Text = "Exit"
         btnExit.UseVisualStyleBackColor = True
         ' 
+        ' Label6
+        ' 
+        Label6.AutoSize = True
+        Label6.Location = New Point(47, 300)
+        Label6.Name = "Label6"
+        Label6.Size = New Size(109, 30)
+        Label6.TabIndex = 71
+        Label6.Text = "Login ID:"
+        ' 
+        ' Label7
+        ' 
+        Label7.AutoSize = True
+        Label7.Location = New Point(46, 351)
+        Label7.Name = "Label7"
+        Label7.Size = New Size(114, 30)
+        Label7.TabIndex = 72
+        Label7.Text = "Password:"
+        ' 
+        ' txtID
+        ' 
+        txtID.Location = New Point(280, 300)
+        txtID.Name = "txtID"
+        txtID.Size = New Size(180, 38)
+        txtID.TabIndex = 73
+        ' 
+        ' txtPassword
+        ' 
+        txtPassword.Location = New Point(280, 351)
+        txtPassword.Name = "txtPassword"
+        txtPassword.Size = New Size(180, 38)
+        txtPassword.TabIndex = 74
+        ' 
         ' frmAttendantUpdate
         ' 
         AutoScaleDimensions = New SizeF(13F, 30F)
         AutoScaleMode = AutoScaleMode.Font
-        ClientSize = New Size(739, 312)
+        ClientSize = New Size(739, 426)
+        Controls.Add(txtPassword)
+        Controls.Add(txtID)
+        Controls.Add(Label7)
+        Controls.Add(Label6)
         Controls.Add(btnSubmit)
         Controls.Add(txtTerminationDate)
         Controls.Add(txtHireDate)
@@ -171,4 +211,8 @@ Partial Class frmAttendantUpdate
     Friend WithEvents Label2 As Label
     Friend WithEvents Label1 As Label
     Friend WithEvents btnExit As Button
+    Friend WithEvents Label6 As Label
+    Friend WithEvents Label7 As Label
+    Friend WithEvents txtID As TextBox
+    Friend WithEvents txtPassword As TextBox
 End Class

@@ -40,6 +40,10 @@ Partial Class frmCustomerAdd
         cboStates = New ComboBox()
         btnSubmit = New Button()
         btnExit = New Button()
+        txtPassword = New TextBox()
+        txtID = New TextBox()
+        Label9 = New Label()
+        Label10 = New Label()
         SuspendLayout()
         ' 
         ' Label1
@@ -173,7 +177,7 @@ Partial Class frmCustomerAdd
         ' 
         ' btnSubmit
         ' 
-        btnSubmit.Location = New Point(117, 488)
+        btnSubmit.Location = New Point(117, 567)
         btnSubmit.Name = "btnSubmit"
         btnSubmit.Size = New Size(122, 74)
         btnSubmit.TabIndex = 17
@@ -182,18 +186,54 @@ Partial Class frmCustomerAdd
         ' 
         ' btnExit
         ' 
-        btnExit.Location = New Point(288, 488)
+        btnExit.Location = New Point(288, 567)
         btnExit.Name = "btnExit"
         btnExit.Size = New Size(122, 74)
         btnExit.TabIndex = 18
         btnExit.Text = "Exit"
         btnExit.UseVisualStyleBackColor = True
         ' 
+        ' txtPassword
+        ' 
+        txtPassword.Location = New Point(289, 503)
+        txtPassword.Name = "txtPassword"
+        txtPassword.Size = New Size(180, 38)
+        txtPassword.TabIndex = 78
+        ' 
+        ' txtID
+        ' 
+        txtID.Location = New Point(289, 452)
+        txtID.Name = "txtID"
+        txtID.Size = New Size(180, 38)
+        txtID.TabIndex = 77
+        ' 
+        ' Label9
+        ' 
+        Label9.AutoSize = True
+        Label9.Location = New Point(55, 503)
+        Label9.Name = "Label9"
+        Label9.Size = New Size(114, 30)
+        Label9.TabIndex = 76
+        Label9.Text = "Password:"
+        ' 
+        ' Label10
+        ' 
+        Label10.AutoSize = True
+        Label10.Location = New Point(56, 452)
+        Label10.Name = "Label10"
+        Label10.Size = New Size(109, 30)
+        Label10.TabIndex = 75
+        Label10.Text = "Login ID:"
+        ' 
         ' frmCustomerAdd
         ' 
         AutoScaleDimensions = New SizeF(13F, 30F)
         AutoScaleMode = AutoScaleMode.Font
-        ClientSize = New Size(562, 608)
+        ClientSize = New Size(562, 690)
+        Controls.Add(txtPassword)
+        Controls.Add(txtID)
+        Controls.Add(Label9)
+        Controls.Add(Label10)
         Controls.Add(btnExit)
         Controls.Add(btnSubmit)
         Controls.Add(cboStates)
@@ -239,4 +279,8 @@ Partial Class frmCustomerAdd
     Friend WithEvents cboStates As ComboBox
     Friend WithEvents btnSubmit As Button
     Friend WithEvents btnExit As Button
+    Friend WithEvents txtPassword As TextBox
+    Friend WithEvents txtID As TextBox
+    Friend WithEvents Label9 As Label
+    Friend WithEvents Label10 As Label
 End Class

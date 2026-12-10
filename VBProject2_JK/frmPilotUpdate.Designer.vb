@@ -38,6 +38,10 @@ Partial Class frmPilotUpdate
         Label2 = New Label()
         Label1 = New Label()
         btnExit = New Button()
+        txtPassword = New TextBox()
+        txtID = New TextBox()
+        Label8 = New Label()
+        Label9 = New Label()
         SuspendLayout()
         ' 
         ' btnSubmit
@@ -171,11 +175,47 @@ Partial Class frmPilotUpdate
         btnExit.Text = "Exit"
         btnExit.UseVisualStyleBackColor = True
         ' 
+        ' txtPassword
+        ' 
+        txtPassword.Location = New Point(288, 474)
+        txtPassword.Name = "txtPassword"
+        txtPassword.Size = New Size(180, 38)
+        txtPassword.TabIndex = 78
+        ' 
+        ' txtID
+        ' 
+        txtID.Location = New Point(288, 423)
+        txtID.Name = "txtID"
+        txtID.Size = New Size(180, 38)
+        txtID.TabIndex = 77
+        ' 
+        ' Label8
+        ' 
+        Label8.AutoSize = True
+        Label8.Location = New Point(54, 474)
+        Label8.Name = "Label8"
+        Label8.Size = New Size(114, 30)
+        Label8.TabIndex = 76
+        Label8.Text = "Password:"
+        ' 
+        ' Label9
+        ' 
+        Label9.AutoSize = True
+        Label9.Location = New Point(55, 423)
+        Label9.Name = "Label9"
+        Label9.Size = New Size(109, 30)
+        Label9.TabIndex = 75
+        Label9.Text = "Login ID:"
+        ' 
         ' frmPilotUpdate
         ' 
         AutoScaleDimensions = New SizeF(13F, 30F)
         AutoScaleMode = AutoScaleMode.Font
-        ClientSize = New Size(736, 483)
+        ClientSize = New Size(736, 581)
+        Controls.Add(txtPassword)
+        Controls.Add(txtID)
+        Controls.Add(Label8)
+        Controls.Add(Label9)
         Controls.Add(btnSubmit)
         Controls.Add(cboPilotRole)
         Controls.Add(txtTerminationDate)
@@ -216,4 +256,8 @@ Partial Class frmPilotUpdate
     Friend WithEvents Label2 As Label
     Friend WithEvents Label1 As Label
     Friend WithEvents btnExit As Button
+    Friend WithEvents txtPassword As TextBox
+    Friend WithEvents txtID As TextBox
+    Friend WithEvents Label8 As Label
+    Friend WithEvents Label9 As Label
 End Class
