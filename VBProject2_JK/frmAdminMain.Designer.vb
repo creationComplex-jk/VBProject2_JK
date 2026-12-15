@@ -25,6 +25,7 @@ Partial Class frmAdminMain
         btnManagePilots = New Button()
         btnManageAttendants = New Button()
         btnExit = New Button()
+        btnAdminFlights = New Button()
         SuspendLayout()
         ' 
         ' btnManagePilots
@@ -39,28 +40,38 @@ Partial Class frmAdminMain
         ' 
         ' btnManageAttendants
         ' 
-        btnManageAttendants.Location = New Point(50, 204)
+        btnManageAttendants.Location = New Point(334, 44)
         btnManageAttendants.Margin = New Padding(5, 4, 5, 4)
         btnManageAttendants.Name = "btnManageAttendants"
-        btnManageAttendants.Size = New Size(228, 123)
+        btnManageAttendants.Size = New Size(215, 115)
         btnManageAttendants.TabIndex = 1
         btnManageAttendants.Text = "Manage Attendants"
         btnManageAttendants.UseVisualStyleBackColor = True
         ' 
         ' btnExit
         ' 
-        btnExit.Location = New Point(50, 373)
+        btnExit.Location = New Point(334, 224)
         btnExit.Name = "btnExit"
-        btnExit.Size = New Size(228, 119)
+        btnExit.Size = New Size(215, 104)
         btnExit.TabIndex = 25
         btnExit.Text = "Back"
         btnExit.UseVisualStyleBackColor = True
+        ' 
+        ' btnAdminFlights
+        ' 
+        btnAdminFlights.Location = New Point(50, 224)
+        btnAdminFlights.Name = "btnAdminFlights"
+        btnAdminFlights.Size = New Size(228, 104)
+        btnAdminFlights.TabIndex = 26
+        btnAdminFlights.Text = "Create Flights"
+        btnAdminFlights.UseVisualStyleBackColor = True
         ' 
         ' frmAdminMain
         ' 
         AutoScaleDimensions = New SizeF(13F, 30F)
         AutoScaleMode = AutoScaleMode.Font
-        ClientSize = New Size(330, 544)
+        ClientSize = New Size(600, 363)
+        Controls.Add(btnAdminFlights)
         Controls.Add(btnExit)
         Controls.Add(btnManageAttendants)
         Controls.Add(btnManagePilots)
@@ -74,4 +85,5 @@ Partial Class frmAdminMain
     Friend WithEvents btnManagePilots As Button
     Friend WithEvents btnManageAttendants As Button
     Friend WithEvents btnExit As Button
+    Friend WithEvents btnAdminFlights As Button
 End Class

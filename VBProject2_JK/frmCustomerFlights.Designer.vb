@@ -100,7 +100,7 @@ Partial Class frmCustomerFlights
         Font = New Font("Comic Sans MS", 13F)
         Margin = New Padding(5, 4, 5, 4)
         Name = "frmCustomerFlights"
-        Text = "Reserve Flight"
+        Text = "Book Flight"
         ResumeLayout(False)
         PerformLayout()
     End Sub

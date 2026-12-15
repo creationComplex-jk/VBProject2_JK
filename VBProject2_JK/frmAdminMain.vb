@@ -10,4 +10,18 @@
     Private Sub btnExit_Click(sender As Object, e As EventArgs) Handles btnExit.Click
         Me.Close()
     End Sub
+
+    Private Sub btnAdminFlights_Click(sender As Object, e As EventArgs) Handles btnAdminFlights.Click
+        frmAdminAddFlights.ShowDialog()
+
+
+
+
+
+
+
+
+
+
+    End Sub
 End Class
