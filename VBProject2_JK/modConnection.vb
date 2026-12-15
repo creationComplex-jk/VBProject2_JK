@@ -1,9 +1,20 @@
-﻿Imports System.IO
+﻿Imports System.Data.SQLite
+Imports System.IO
 
 Module modConnection
-    Public ReadOnly databasePath As String = Path.GetFullPath(Path.Combine(Application.StartupPath, "..\..\..\flyme2themoon.db"))
-    Public ReadOnly connectionString As String = "Data Source=" & databasePath & ";Version=3;"
-End Module
+    Public databasePath As String = Path.GetFullPath(Path.Combine(Application.StartupPath, "..\..\..\flyme2themoon.db"))
+    Public connectionString As String = "Data Source=" & databasePath & ";Version=3;"
+    Public conn As SQLiteConnection
 
-'Using conn As New SQLiteConnection(connectionString)
-'   conn.Open()
+    Public Sub OpenDatabaseConnection()
+        conn = New SQLiteConnection(connectionString)
+        conn.Open()
+    End Sub
+
+    Public Sub CloseDatabaseConnection()
+        If conn IsNot Nothing Then
+            conn.Close()
+            conn.Dispose()
+        End If
+    End Sub
+End Module

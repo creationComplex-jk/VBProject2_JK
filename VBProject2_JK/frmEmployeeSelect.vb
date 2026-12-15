@@ -12,35 +12,33 @@ Public Class frmEmployeeSelect
         strLoginPassword = txtLoginPassword.Text
     End Sub
     Private Sub btnSubmit_Click(sender As Object, e As EventArgs) Handles btnSubmit.Click
-        Using conn As New SQLiteConnection(connectionString)
-            conn.Open()
-            Dim strLoginQuery As String =
-                $"
-                SELECT strEmployeePassword, strEmployeeRole, intEmployeeTableKey
-                FROM TStaff
-                WHERE strEmployeeLoginID = '{strLoginID}'
-                "
-            Using command As New SQLiteCommand(strLoginQuery, conn)
-                Using reader As SQLiteDataReader = command.ExecuteReader()
-                    If reader.Read() = Nothing Then
-                        MessageBox.Show("No employee under that ID")
-                    Else
-                        If reader.GetString(0) = strLoginPassword Then
-                            Dim intEmployeeID As Integer = reader.GetInt32(2)
-                            If reader.GetString(1) = "Admin" Then
-                                frmAdminMain.ShowDialog()
-                            ElseIf reader.GetString(1) = "Pilot" Then
-                                Dim frmPilotMain As New frmPilotMain(intEmployeeID)
-                                frmPilotMain.ShowDialog()
-                            ElseIf reader.GetString(1) = "Attendant" Then
-                                Dim frmAttendantMain As New frmAttendantMain(intEmployeeID)
-                                frmAttendantMain.ShowDialog()
-                            End If
-                        Else
-                            MessageBox.Show($"Incorrect password for {strLoginID}")
+
+        Dim strLoginQuery As String =
+            $"
+            SELECT strEmployeePassword, strEmployeeRole, intEmployeeTableKey
+            FROM TStaff
+            WHERE strEmployeeLoginID = '{strLoginID}'
+            "
+        Using command As New SQLiteCommand(strLoginQuery, conn)
+            Using reader As SQLiteDataReader = command.ExecuteReader()
+                If reader.Read() = Nothing Then
+                    MessageBox.Show("No employee under that ID")
+                Else
+                    If reader.GetString(0) = strLoginPassword Then
+                        Dim intEmployeeID As Integer = reader.GetInt32(2)
+                        If reader.GetString(1) = "Admin" Then
+                            frmAdminMain.ShowDialog()
+                        ElseIf reader.GetString(1) = "Pilot" Then
+                            Dim frmPilotMain As New frmPilotMain(intEmployeeID)
+                            frmPilotMain.ShowDialog()
+                        ElseIf reader.GetString(1) = "Attendant" Then
+                            Dim frmAttendantMain As New frmAttendantMain(intEmployeeID)
+                            frmAttendantMain.ShowDialog()
                         End If
+                    Else
+                        MessageBox.Show($"Incorrect password for {strLoginID}")
                     End If
-                End Using
+                End If
             End Using
         End Using
     End Sub
