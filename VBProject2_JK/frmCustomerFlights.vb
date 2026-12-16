@@ -7,6 +7,7 @@ Public Class frmCustomerFlights
     Dim intPassengers As Integer
     Dim strPlaneType As String
     Dim strDestination As String
+    Dim dblFinalFlightCost As Double
     Public Sub New(ByVal intReceivedValue As Integer)
         InitializeComponent()
         intCustomerID = intReceivedValue
@@ -120,7 +121,7 @@ Public Class frmCustomerFlights
             $"
             INSERT INTO TFlightPassengers
             VALUES
-            ({intNextPrimaryKey}, {cboFlights.SelectedValue}, {intCustomerID}, '{txtSeatNumber.Text}')
+            ({intNextPrimaryKey}, {cboFlights.SelectedValue}, {intCustomerID}, '{txtSeatNumber.Text}', {dblFinalFlightCost})
             "
 
         Using command As New SQLiteCommand(strAddQuery, conn)
@@ -136,45 +137,47 @@ Public Class frmCustomerFlights
 
     Private Sub Calculate_Prices()
         Dim intAge As Integer = numAge.Value
-        Dim intCost As Integer = 250
+        Dim dblCost As Double = 250
         If intMilesFlown > 750 Then
-            intCost += 50
+            dblCost += 50
         End If
         If intPassengers > 8 Then
-            intCost += 100
+            dblCost += 100
         ElseIf intPassengers < 4 Then
-            intCost -= 50
+            dblCost -= 50
         End If
         If strPlaneType = "Airbus A350" Then
-            intCost += 35
+            dblCost += 35
         ElseIf strPlaneType = "Boeing 747-8" Then
-            intCost -= 25
+            dblCost -= 25
         End If
         If strDestination = "MIA" Then
-            intCost += 15
+            dblCost += 15
         End If
         If radReservedSeat.Checked = True Then
-            intCost += 125
+            dblCost += 125
         End If
         If intAge >= 65 Then
-            intCost *= 0.8
+            dblCost *= 0.8
         ElseIf intAge <= 5 Then
-            intCost *= 0.35
+            dblCost *= 0.35
         End If
         If intFlightsTaken >= 5 Then
             If intFlightsTaken >= 10 Then
-                intCost *= 0.8
+                dblCost *= 0.8
             Else
-                intCost *= 0.9
+                dblCost *= 0.9
             End If
         End If
-            If radReservedSeat.Checked = True Then
-            radReservedSeat.Text = $"Reserved Seat: {intCost}"
-            radDesignatedSeat.Text = $"Designated Seat at Check-In: {intCost - 125}"
+        If radReservedSeat.Checked = True Then
+            radReservedSeat.Text = $"Reserved Seat: {dblCost}"
+            radDesignatedSeat.Text = $"Designated Seat at Check-In: {dblCost - 125}"
         Else
-            radReservedSeat.Text = $"Reserved Seat: {intCost + 125}"
-            radDesignatedSeat.Text = $"Designated Seat at Check-In: {intCost}"
+            radReservedSeat.Text = $"Reserved Seat: {dblCost + 125}"
+            radDesignatedSeat.Text = $"Designated Seat at Check-In: {dblCost}"
         End If
+
+        dblFinalFlightCost = dblCost
     End Sub
 
     Private Sub SeatOption_Chosen(sender As Object, e As EventArgs) Handles radReservedSeat.CheckedChanged, radDesignatedSeat.CheckedChanged
