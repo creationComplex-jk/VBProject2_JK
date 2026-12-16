@@ -59,7 +59,6 @@ Public Class frmCustomerFlights
     End Sub
 
     Private Sub Flight_Querying(sender As Object, e As EventArgs) Handles cboFlights.SelectedIndexChanged
-
         Dim strPassengerQuery As String =
             $"
             SELECT COUNT(TFlightPassengers.intPassengerID)
@@ -128,6 +127,7 @@ Public Class frmCustomerFlights
             command.ExecuteNonQuery()
             MessageBox.Show("Flight Added!")
         End Using
+        Call Calculate_Prices()
     End Sub
 
     Private Sub btnExit_Click(sender As Object, e As EventArgs) Handles btnExit.Click
@@ -137,6 +137,47 @@ Public Class frmCustomerFlights
     Private Sub Calculate_Prices()
         Dim intAge As Integer = numAge.Value
         Dim intCost As Integer = 250
+        If intMilesFlown > 750 Then
+            intCost += 50
+        End If
+        If intPassengers > 8 Then
+            intCost += 100
+        ElseIf intPassengers < 4 Then
+            intCost -= 50
+        End If
+        If strPlaneType = "Airbus A350" Then
+            intCost += 35
+        ElseIf strPlaneType = "Boeing 747-8" Then
+            intCost -= 25
+        End If
+        If strDestination = "MIA" Then
+            intCost += 15
+        End If
+        If radReservedSeat.Checked = True Then
+            intCost += 125
+        End If
+        If intAge >= 65 Then
+            intCost *= 0.8
+        ElseIf intAge <= 5 Then
+            intCost *= 0.35
+        End If
+        If intFlightsTaken >= 5 Then
+            If intFlightsTaken >= 10 Then
+                intCost *= 0.8
+            Else
+                intCost *= 0.9
+            End If
+        End If
+            If radReservedSeat.Checked = True Then
+            radReservedSeat.Text = $"Reserved Seat: {intCost}"
+            radDesignatedSeat.Text = $"Designated Seat at Check-In: {intCost - 125}"
+        Else
+            radReservedSeat.Text = $"Reserved Seat: {intCost + 125}"
+            radDesignatedSeat.Text = $"Designated Seat at Check-In: {intCost}"
+        End If
+    End Sub
 
+    Private Sub SeatOption_Chosen(sender As Object, e As EventArgs) Handles radReservedSeat.CheckedChanged, radDesignatedSeat.CheckedChanged
+        Call Calculate_Prices()
     End Sub
 End Class

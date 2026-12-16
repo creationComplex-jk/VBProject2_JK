@@ -30,7 +30,11 @@ Partial Class frmCustomerFlights
         btnExit = New Button()
         numAge = New NumericUpDown()
         Label3 = New Label()
+        radReservedSeat = New RadioButton()
+        radDesignatedSeat = New RadioButton()
+        GroupBox1 = New GroupBox()
         CType(numAge, ComponentModel.ISupportInitialize).BeginInit()
+        GroupBox1.SuspendLayout()
         SuspendLayout()
         ' 
         ' cboFlights
@@ -106,11 +110,45 @@ Partial Class frmCustomerFlights
         Label3.TabIndex = 27
         Label3.Text = "Age:"
         ' 
+        ' radReservedSeat
+        ' 
+        radReservedSeat.AutoSize = True
+        radReservedSeat.Location = New Point(13, 41)
+        radReservedSeat.Name = "radReservedSeat"
+        radReservedSeat.Size = New Size(184, 34)
+        radReservedSeat.TabIndex = 28
+        radReservedSeat.TabStop = True
+        radReservedSeat.Text = "Reserved Seat"
+        radReservedSeat.UseVisualStyleBackColor = True
+        ' 
+        ' radDesignatedSeat
+        ' 
+        radDesignatedSeat.AutoSize = True
+        radDesignatedSeat.Location = New Point(13, 96)
+        radDesignatedSeat.Name = "radDesignatedSeat"
+        radDesignatedSeat.Size = New Size(333, 34)
+        radDesignatedSeat.TabIndex = 29
+        radDesignatedSeat.TabStop = True
+        radDesignatedSeat.Text = "Designated Seat at Check-In"
+        radDesignatedSeat.UseVisualStyleBackColor = True
+        ' 
+        ' GroupBox1
+        ' 
+        GroupBox1.Controls.Add(radDesignatedSeat)
+        GroupBox1.Controls.Add(radReservedSeat)
+        GroupBox1.Location = New Point(73, 217)
+        GroupBox1.Name = "GroupBox1"
+        GroupBox1.Size = New Size(356, 139)
+        GroupBox1.TabIndex = 30
+        GroupBox1.TabStop = False
+        GroupBox1.Text = "grpSeat"
+        ' 
         ' frmCustomerFlights
         ' 
         AutoScaleDimensions = New SizeF(13F, 30F)
         AutoScaleMode = AutoScaleMode.Font
         ClientSize = New Size(582, 579)
+        Controls.Add(GroupBox1)
         Controls.Add(Label3)
         Controls.Add(numAge)
         Controls.Add(btnExit)
@@ -124,6 +162,8 @@ Partial Class frmCustomerFlights
         Name = "frmCustomerFlights"
         Text = "Book Flight"
         CType(numAge, ComponentModel.ISupportInitialize).EndInit()
+        GroupBox1.ResumeLayout(False)
+        GroupBox1.PerformLayout()
         ResumeLayout(False)
         PerformLayout()
     End Sub
@@ -136,4 +176,7 @@ Partial Class frmCustomerFlights
     Friend WithEvents btnExit As Button
     Friend WithEvents numAge As NumericUpDown
     Friend WithEvents Label3 As Label
+    Friend WithEvents radReservedSeat As RadioButton
+    Friend WithEvents radDesignatedSeat As RadioButton
+    Friend WithEvents GroupBox1 As GroupBox
 End Class
