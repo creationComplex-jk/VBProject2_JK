@@ -7,27 +7,27 @@ Public Class frmAdminAddAttendants
         Dim intNextStaffKey As Integer
         Dim strKeyQuery As String =
             "
-                SELECT MAX(intAttendantID) + 1, MAX(intStaffID) + 1
-                FROM TAttendants JOIN TStaff
-                "
+            SELECT MAX(intAttendantID) + 1, MAX(intStaffID) + 1
+            FROM TAttendants JOIN TStaff
+            "
         Using command As New SQLiteCommand(strKeyQuery, conn)
             Using reader As SQLiteDataReader = command.ExecuteReader()
                 reader.Read()
                 intNextAttendantKey = reader.GetInt32(0)
-                intNextStaffKey = reader.GetString(1)
+                intNextStaffKey = reader.GetInt32(1)
             End Using
         End Using
 
         Dim strInsertQuery As String =
             $"
-                INSERT INTO TAttendants
-                VALUES
-                ({intNextAttendantKey}, '{txtFirstName.Text}', '{txtLastName.Text}', {txtEmployeeID.Text}, '{txtDateOfHire.Text}', '{txtDateOfTermination.Text}');
+            INSERT INTO TAttendants
+            VALUES
+            ({intNextAttendantKey}, '{txtFirstName.Text}', '{txtLastName.Text}', {txtEmployeeID.Text}, '{txtDateOfHire.Text}', '{txtDateOfTermination.Text}');
 
-                INSERT INTO TStaff
-                VALUES
-                ({intNextStaffKey}, '{txtID.Text}', '{txtPassword.Text}', 'Attendant', '{intNextAttendantKey}')
-                "
+            INSERT INTO TStaff
+            VALUES
+            ({intNextStaffKey}, '{txtID.Text}', '{txtPassword.Text}', 'Attendant', '{intNextAttendantKey}')
+            "
         Using command As New SQLiteCommand(strInsertQuery, conn)
             command.ExecuteNonQuery()
             MessageBox.Show("Attendant Added!")

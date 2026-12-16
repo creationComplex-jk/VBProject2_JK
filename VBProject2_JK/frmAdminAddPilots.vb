@@ -24,26 +24,27 @@ Public Class frmAdminAddPilots
         Dim intNextStaffKey As Integer
         Dim strKeyQuery As String =
             "
-                SELECT MAX(intPilotID) + 1, MAX(intStaffID) + 1
-                FROM TPilots JOIN TStaff
-                "
+            SELECT MAX(intPilotID) + 1, MAX(intStaffID) + 1
+            FROM TPilots JOIN TStaff
+            "
         Using command As New SQLiteCommand(strKeyQuery, conn)
             Using reader As SQLiteDataReader = command.ExecuteReader()
                 reader.Read()
                 intNextPilotKey = reader.GetInt32(0)
+                intNextStaffKey = reader.GetInt32(1)
             End Using
         End Using
 
         Dim strInsertQuery As String =
             $"
-                INSERT INTO TPilots
-                VALUES
-                ({intNextPilotKey}, '{txtFirstName.Text}', '{txtLastName.Text}', {txtEmployeeID.Text}, '{txtDateOfHire.Text}', '{txtDateOfTermination.Text}', '{txtDateOfLicense.Text}', {cboPilotRoles.SelectedValue});
+            INSERT INTO TPilots
+            VALUES
+            ({intNextPilotKey}, '{txtFirstName.Text}', '{txtLastName.Text}', {txtEmployeeID.Text}, '{txtDateOfHire.Text}', '{txtDateOfTermination.Text}', '{txtDateOfLicense.Text}', {cboPilotRoles.SelectedValue});
                 
-                INSERT INTO TStaff
-                VALUES
-                ({intNextStaffKey}, '{txtID.Text}', '{txtPassword.Text}', 'Attendant', '{intNextPilotKey}')
-                "
+            INSERT INTO TStaff
+            VALUES
+            ({intNextStaffKey}, '{txtID.Text}', '{txtPassword.Text}', 'Pilot', '{intNextPilotKey}')
+            "
         Using command As New SQLiteCommand(strInsertQuery, conn)
             command.ExecuteNonQuery()
             MessageBox.Show("Pilot Added!")
