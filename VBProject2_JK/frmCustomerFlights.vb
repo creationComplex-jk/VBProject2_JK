@@ -60,47 +60,51 @@ Public Class frmCustomerFlights
     End Sub
 
     Private Sub Flight_Querying(sender As Object, e As EventArgs) Handles cboFlights.SelectedIndexChanged
-        Dim strPassengerQuery As String =
-            $"
-            SELECT COUNT(TFlightPassengers.intPassengerID)
-            FROM TFlights JOIN TFlightPassengers
-            ON TFlights.intFlightID = TFlightPassengers.intFlightID
-            WHERE TFlights.intFlightID = {cboFlights.SelectedValue}
-            "
-        Using command As New SQLiteCommand(strPassengerQuery, conn)
-            Using reader As SQLiteDataReader = command.ExecuteReader()
-                reader.Read()
-                intPassengers = reader.GetInt32(0)
+        If TypeOf cboFlights.SelectedValue Is DataRowView OrElse cboFlights.SelectedValue Is Nothing Then
+            Exit Sub
+        Else
+            Dim strPassengerQuery As String =
+                $"
+                SELECT COUNT(TFlightPassengers.intPassengerID)
+                FROM TFlights JOIN TFlightPassengers
+                ON TFlights.intFlightID = TFlightPassengers.intFlightID
+                WHERE TFlights.intFlightID = {cboFlights.SelectedValue}
+                "
+            Using command As New SQLiteCommand(strPassengerQuery, conn)
+                Using reader As SQLiteDataReader = command.ExecuteReader()
+                    reader.Read()
+                    intPassengers = reader.GetInt32(0)
+                End Using
             End Using
-        End Using
 
-        Dim strPlaneQuery As String =
-            $"
-            SELECT strPlaneType
-            FROM TFlights JOIN TPlanes JOIN TPlaneTypes
-            ON TFlights.intPlaneID = TPlanes.intPlaneID AND TPlanes.intPlaneTypeID = TPlaneTypes.intPlaneTypeID
-            WHERE TFlights.intFlightID = {cboFlights.SelectedValue}
-            "
-        Using command As New SQLiteCommand(strPlaneQuery, conn)
-            Using reader As SQLiteDataReader = command.ExecuteReader()
-                reader.Read()
-                strPlaneType = reader.GetString(0)
+            Dim strPlaneQuery As String =
+                    $"
+                SELECT strPlaneType
+                FROM TFlights JOIN TPlanes JOIN TPlaneTypes
+                ON TFlights.intPlaneID = TPlanes.intPlaneID AND TPlanes.intPlaneTypeID = TPlaneTypes.intPlaneTypeID
+                WHERE TFlights.intFlightID = {cboFlights.SelectedValue}
+                "
+            Using command As New SQLiteCommand(strPlaneQuery, conn)
+                Using reader As SQLiteDataReader = command.ExecuteReader()
+                    reader.Read()
+                    strPlaneType = reader.GetString(0)
+                End Using
             End Using
-        End Using
 
-        Dim strDestinationQuery As String =
-            $"
-            SELECT TAirports.strAirportCode
-            FROM TFlights JOIN TAirports
-            ON TFlights.intToAirportID = TAirports.intAirportID
-            WHERE TFlights.intFlightID = {cboFlights.SelectedValue}
-            "
-        Using command As New SQLiteCommand(strDestinationQuery, conn)
-            Using reader As SQLiteDataReader = command.ExecuteReader()
-                reader.Read()
-                strDestination = reader.GetString(0)
+            Dim strDestinationQuery As String =
+                    $"
+                SELECT TAirports.strAirportCode
+                FROM TFlights JOIN TAirports
+                ON TFlights.intToAirportID = TAirports.intAirportID
+                WHERE TFlights.intFlightID = {cboFlights.SelectedValue}
+                "
+            Using command As New SQLiteCommand(strDestinationQuery, conn)
+                Using reader As SQLiteDataReader = command.ExecuteReader()
+                    reader.Read()
+                    strDestination = reader.GetString(0)
+                End Using
             End Using
-        End Using
+        End If
     End Sub
 
     Private Sub btnSubmit_Click(sender As Object, e As EventArgs) Handles btnSubmit.Click
