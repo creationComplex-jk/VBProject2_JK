@@ -184,16 +184,22 @@ Partial Class frmAdminAddFlights
         ' numOrigin
         ' 
         numOrigin.Location = New Point(508, 296)
+        numOrigin.Maximum = New Decimal(New Integer() {6, 0, 0, 0})
+        numOrigin.Minimum = New Decimal(New Integer() {1, 0, 0, 0})
         numOrigin.Name = "numOrigin"
         numOrigin.Size = New Size(182, 38)
         numOrigin.TabIndex = 76
+        numOrigin.Value = New Decimal(New Integer() {1, 0, 0, 0})
         ' 
         ' numDestination
         ' 
         numDestination.Location = New Point(506, 353)
+        numDestination.Maximum = New Decimal(New Integer() {6, 0, 0, 0})
+        numDestination.Minimum = New Decimal(New Integer() {1, 0, 0, 0})
         numDestination.Name = "numDestination"
         numDestination.Size = New Size(184, 38)
         numDestination.TabIndex = 77
+        numDestination.Value = New Decimal(New Integer() {1, 0, 0, 0})
         ' 
         ' numMilesFlown
         ' 
@@ -205,7 +211,7 @@ Partial Class frmAdminAddFlights
         ' 
         ' frmAdminAddFlights
         ' 
-        AutoScaleDimensions = New SizeF(13.0F, 30.0F)
+        AutoScaleDimensions = New SizeF(13F, 30F)
         AutoScaleMode = AutoScaleMode.Font
         ClientSize = New Size(793, 667)
         Controls.Add(numMilesFlown)
@@ -226,7 +232,7 @@ Partial Class frmAdminAddFlights
         Controls.Add(txtFlightNumber)
         Controls.Add(cboPlaneNumber)
         Controls.Add(btnSubmit)
-        Font = New Font("Comic Sans MS", 13.0F)
+        Font = New Font("Comic Sans MS", 13F)
         Margin = New Padding(5, 6, 5, 6)
         Name = "frmAdminAddFlights"
         Text = "New Flight"

@@ -2,6 +2,11 @@
 
 Public Class frmCustomerFlights
     Dim intCustomerID As Integer
+    Dim intMilesFlown As Integer
+    Dim intFlightsTaken As Integer
+    Dim intPassengers
+    Dim strPlaneType
+    Dim strDestination
     Public Sub New(ByVal intReceivedValue As Integer)
         InitializeComponent()
         intCustomerID = intReceivedValue
@@ -21,6 +26,61 @@ Public Class frmCustomerFlights
             cboFlights.DisplayMember = "strFlightNumber"
             cboFlights.ValueMember = "intFlightID"
         End Using
+
+        Dim strMilesQuery As String =
+            $"
+            SELECT SUM(intMilesFlown)
+            FROM TPassengers JOIN TFlightPassengers JOIN TFlights
+            ON TPassengers.intPassengerID = TFlightPassengers.intPassengerID AND TFlightPassengers.intFlightID = TFlights.intFlightID
+            WHERE TPassengers.intPassengerID = {intCustomerID}
+            GROUP BY TPassengers.intPassengerID
+            "
+        Using command As New SQLiteCommand(strMilesQuery, conn)
+            Using reader As SQLiteDataReader = command.ExecuteReader()
+                reader.Read()
+                reader.GetInt32(0)
+            End Using
+        End Using
+
+        Dim strPassengerFlightsQuery As String =
+            $"
+            SELECT COUNT(TFlights.intFlightID)
+            FROM TPassengers JOIN TFlightPassengers JOIN TFlights
+            ON TPassengers.intPassengerID = TFlightPassengers.intPassengerID AND TFlightPassengers.intFlightID = TFlights.intFlightID
+            WHERE TPassengers.intPassengerID = {intCustomerID}
+            GROUP BY TPassengers.intPassengerID
+            "
+        Using command As New SQLiteCommand(strPassengerFlightsQuery, conn)
+            Using reader As SQLiteDataReader = command.ExecuteReader()
+                reader.Read()
+                reader.GetInt32(0)
+            End Using
+        End Using
+    End Sub
+
+    Private Sub Flight_Querying(sender As Object, e As EventArgs) Handles cboFlights.SelectedIndexChanged
+
+        Dim strPassengerQuery As String =
+            $"
+            SELECT COUNT(TFlightPassengers.intPassengerID)
+            FROM TFlights JOIN TFlightPassengers
+            ON TFlights.intFlightID = TFlightPassengers.intFlightID
+            WHERE TFlights.intFlightID = {cboFlights.SelectedValue}
+            "
+        Dim PlaneQuery As String =
+            $"
+            SELECT strPlaneType
+            FROM TFlights JOIN TPlanes JOIN TPlaneTypes
+            ON TFlights.intPlaneID = TPlanes.intPlaneID AND TPlanes.intPlaneTypeID = TPlaneTypes.intPlaneTypeID
+            WHERE TFlights.intFlightID = {cboFlights.SelectedValue}
+            "
+        Dim DestinationQuery As String =
+            $"
+            SELECT TAirports.strAirportCode
+            FROM TFlights JOIN TAirports
+            ON TFlights.intToAirportID = TAirports.intAirportID
+            WHERE TFlights.intFlightID = {cboFlights.SelectedValue}
+            "
     End Sub
 
     Private Sub btnSubmit_Click(sender As Object, e As EventArgs) Handles btnSubmit.Click
@@ -54,4 +114,8 @@ Public Class frmCustomerFlights
         Me.Close()
     End Sub
 
+    Private Sub Calculate_Prices()
+        Dim intCost As Integer = 250
+
+    End Sub
 End Class

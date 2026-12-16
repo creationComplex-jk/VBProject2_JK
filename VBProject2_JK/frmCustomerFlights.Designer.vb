@@ -28,6 +28,9 @@ Partial Class frmCustomerFlights
         Label2 = New Label()
         btnSubmit = New Button()
         btnExit = New Button()
+        numAge = New NumericUpDown()
+        Label3 = New Label()
+        CType(numAge, ComponentModel.ISupportInitialize).BeginInit()
         SuspendLayout()
         ' 
         ' cboFlights
@@ -86,11 +89,30 @@ Partial Class frmCustomerFlights
         btnExit.Text = "Exit"
         btnExit.UseVisualStyleBackColor = True
         ' 
+        ' numAge
+        ' 
+        numAge.Location = New Point(202, 173)
+        numAge.Maximum = New Decimal(New Integer() {200, 0, 0, 0})
+        numAge.Name = "numAge"
+        numAge.Size = New Size(150, 38)
+        numAge.TabIndex = 26
+        ' 
+        ' Label3
+        ' 
+        Label3.AutoSize = True
+        Label3.Location = New Point(102, 175)
+        Label3.Name = "Label3"
+        Label3.Size = New Size(60, 30)
+        Label3.TabIndex = 27
+        Label3.Text = "Age:"
+        ' 
         ' frmCustomerFlights
         ' 
         AutoScaleDimensions = New SizeF(13F, 30F)
         AutoScaleMode = AutoScaleMode.Font
         ClientSize = New Size(582, 579)
+        Controls.Add(Label3)
+        Controls.Add(numAge)
         Controls.Add(btnExit)
         Controls.Add(btnSubmit)
         Controls.Add(Label2)
@@ -101,6 +123,7 @@ Partial Class frmCustomerFlights
         Margin = New Padding(5, 4, 5, 4)
         Name = "frmCustomerFlights"
         Text = "Book Flight"
+        CType(numAge, ComponentModel.ISupportInitialize).EndInit()
         ResumeLayout(False)
         PerformLayout()
     End Sub
@@ -111,4 +134,6 @@ Partial Class frmCustomerFlights
     Friend WithEvents Label2 As Label
     Friend WithEvents btnSubmit As Button
     Friend WithEvents btnExit As Button
+    Friend WithEvents numAge As NumericUpDown
+    Friend WithEvents Label3 As Label
 End Class
