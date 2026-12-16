@@ -4,9 +4,9 @@ Public Class frmCustomerFlights
     Dim intCustomerID As Integer
     Dim intMilesFlown As Integer
     Dim intFlightsTaken As Integer
-    Dim intPassengers
-    Dim strPlaneType
-    Dim strDestination
+    Dim intPassengers As Integer
+    Dim strPlaneType As String
+    Dim strDestination As String
     Public Sub New(ByVal intReceivedValue As Integer)
         InitializeComponent()
         intCustomerID = intReceivedValue
@@ -38,7 +38,7 @@ Public Class frmCustomerFlights
         Using command As New SQLiteCommand(strMilesQuery, conn)
             Using reader As SQLiteDataReader = command.ExecuteReader()
                 reader.Read()
-                reader.GetInt32(0)
+                intMilesFlown = reader.GetInt32(0)
             End Using
         End Using
 
@@ -53,7 +53,7 @@ Public Class frmCustomerFlights
         Using command As New SQLiteCommand(strPassengerFlightsQuery, conn)
             Using reader As SQLiteDataReader = command.ExecuteReader()
                 reader.Read()
-                reader.GetInt32(0)
+                intFlightsTaken = reader.GetInt32(0)
             End Using
         End Using
     End Sub
@@ -67,20 +67,40 @@ Public Class frmCustomerFlights
             ON TFlights.intFlightID = TFlightPassengers.intFlightID
             WHERE TFlights.intFlightID = {cboFlights.SelectedValue}
             "
-        Dim PlaneQuery As String =
+        Using command As New SQLiteCommand(strPassengerQuery, conn)
+            Using reader As SQLiteDataReader = command.ExecuteReader()
+                reader.Read()
+                intPassengers = reader.GetInt32(0)
+            End Using
+        End Using
+
+        Dim strPlaneQuery As String =
             $"
             SELECT strPlaneType
             FROM TFlights JOIN TPlanes JOIN TPlaneTypes
             ON TFlights.intPlaneID = TPlanes.intPlaneID AND TPlanes.intPlaneTypeID = TPlaneTypes.intPlaneTypeID
             WHERE TFlights.intFlightID = {cboFlights.SelectedValue}
             "
-        Dim DestinationQuery As String =
+        Using command As New SQLiteCommand(strPlaneQuery, conn)
+            Using reader As SQLiteDataReader = command.ExecuteReader()
+                reader.Read()
+                strPlaneType = reader.GetString(0)
+            End Using
+        End Using
+
+        Dim strDestinationQuery As String =
             $"
             SELECT TAirports.strAirportCode
             FROM TFlights JOIN TAirports
             ON TFlights.intToAirportID = TAirports.intAirportID
             WHERE TFlights.intFlightID = {cboFlights.SelectedValue}
             "
+        Using command As New SQLiteCommand(strDestinationQuery, conn)
+            Using reader As SQLiteDataReader = command.ExecuteReader()
+                reader.Read()
+                strDestination = reader.GetString(0)
+            End Using
+        End Using
     End Sub
 
     Private Sub btnSubmit_Click(sender As Object, e As EventArgs) Handles btnSubmit.Click
@@ -115,6 +135,7 @@ Public Class frmCustomerFlights
     End Sub
 
     Private Sub Calculate_Prices()
+        Dim intAge As Integer = numAge.Value
         Dim intCost As Integer = 250
 
     End Sub
