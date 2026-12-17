@@ -38,8 +38,11 @@ Public Class frmCustomerFlights
             "
         Using command As New SQLiteCommand(strMilesQuery, conn)
             Using reader As SQLiteDataReader = command.ExecuteReader()
-                reader.Read()
-                intMilesFlown = reader.GetInt32(0)
+                If reader.Read() = True Then
+                    intMilesFlown = reader.GetInt32(0)
+                Else
+                    intMilesFlown = 0
+                End If
             End Using
         End Using
 
@@ -53,8 +56,11 @@ Public Class frmCustomerFlights
             "
         Using command As New SQLiteCommand(strPassengerFlightsQuery, conn)
             Using reader As SQLiteDataReader = command.ExecuteReader()
-                reader.Read()
-                intFlightsTaken = reader.GetInt32(0)
+                If reader.Read() = True Then
+                    intFlightsTaken = reader.GetInt32(0)
+                Else
+                    intFlightsTaken = 0
+                End If
             End Using
         End Using
     End Sub
