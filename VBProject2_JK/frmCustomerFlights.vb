@@ -198,18 +198,23 @@ Public Class frmCustomerFlights
                 FROM TFlightPassengers
                 WHERE intFlightID = {cboFlights.SelectedValue}
                 "
-            Using command As New SQLiteCommand
-                Using reader As SQLiteDataReader = command.ExecuteReader()
-                    While reader.Read()
-                        For Each read In reader
-                            If txtSeatNumber.Text = reader.GetString(read) Then
-                                txtSeatNumber.Text = ""
-                                MessageBox.Show("That seat is already booked.")
-                            End If
-                        Next
-                    End While
+            If radReservedSeat.Checked = True Then
+                Using command As New SQLiteCommand(strSeatQuery, conn)
+                    Using reader As SQLiteDataReader = command.ExecuteReader()
+                        While reader.Read()
+                            For Each read In reader
+                                If txtSeatNumber.Text = reader.GetString(read) Then
+                                    txtSeatNumber.Text = ""
+                                    MessageBox.Show("That seat is already booked.")
+                                End If
+                            Next
+                        End While
+                    End Using
                 End Using
-            End Using
+            Else
+                txtSeatNumber.Enabled = False
+                txtSeatNumber.Text = "Check-In"
+            End If
         End If
     End Sub
 End Class
