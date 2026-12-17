@@ -104,10 +104,39 @@ Public Class frmCustomerFlights
                     strDestination = reader.GetString(0)
                 End Using
             End Using
+            Call Calculate_Prices()
         End If
     End Sub
 
     Private Sub btnSubmit_Click(sender As Object, e As EventArgs) Handles btnSubmit.Click
+        If TypeOf cboFlights.SelectedValue Is DataRowView OrElse cboFlights.SelectedValue Is Nothing Then
+            Exit Sub
+        Else
+            Dim strSeatQuery As String =
+                $"
+                SELECT strSeat
+                FROM TFlightPassengers
+                WHERE intFlightID = {cboFlights.SelectedValue}
+                "
+            If radReservedSeat.Checked = True Then
+                Using command As New SQLiteCommand(strSeatQuery, conn)
+                    Using reader As SQLiteDataReader = command.ExecuteReader()
+                        While reader.Read()
+                            For Each row In reader
+                                If txtSeatNumber.Text = reader.GetString(0) Then
+                                    txtSeatNumber.Text = ""
+                                    MessageBox.Show("That seat is already booked.")
+                                    Exit Sub
+                                End If
+                            Next
+                        End While
+                    End Using
+                End Using
+            End If
+        End If
+
+        Call Calculate_Prices()
+
         Dim intNextPrimaryKey As Integer
         Dim strKeyQuery As String =
             "
@@ -132,7 +161,7 @@ Public Class frmCustomerFlights
             command.ExecuteNonQuery()
             MessageBox.Show("Flight Added!")
         End Using
-        Call Calculate_Prices()
+
     End Sub
 
     Private Sub btnExit_Click(sender As Object, e As EventArgs) Handles btnExit.Click
@@ -141,83 +170,64 @@ Public Class frmCustomerFlights
 
     Private Sub Calculate_Prices()
         Dim intAge As Integer = numAge.Value
-        Dim dblCost As Double = 250
-        Dim dblReservedCost As Double
-        Dim dblDesignatedCost As Double
+        Dim decCost As Decimal = 250
+        Dim decReservedCost As Decimal
+        Dim decDesignatedCost As Decimal
         If intMilesFlown > 750 Then
-            dblCost += 50
+            decCost += 50
         End If
         If intPassengers > 8 Then
-            dblCost += 100
+            decCost += 100
         ElseIf intPassengers < 4 Then
-            dblCost -= 50
+            decCost -= 50
         End If
         If strPlaneType = "Airbus A350" Then
-            dblCost += 35
+            decCost += 35
         ElseIf strPlaneType = "Boeing 747-8" Then
-            dblCost -= 25
+            decCost -= 25
         End If
         If strDestination = "MIA" Then
-            dblCost += 15
+            decCost += 15
         End If
-        dblReservedCost = dblCost + 125
-        dblDesignatedCost = dblCost
+        decReservedCost = decCost + 125
+        decDesignatedCost = decCost
         If intAge >= 65 Then
-            dblReservedCost *= 0.8
-            dblDesignatedCost *= 0.8
+            decReservedCost *= 0.8
+            decDesignatedCost *= 0.8
         ElseIf intAge <= 5 Then
-            dblReservedCost *= 0.35
-            dblDesignatedCost *= 0.35
+            decReservedCost *= 0.35
+            decDesignatedCost *= 0.35
         End If
         If intFlightsTaken >= 5 Then
             If intFlightsTaken >= 10 Then
-                dblReservedCost *= 0.8
-                dblDesignatedCost *= 0.8
+                decReservedCost *= 0.8
+                decDesignatedCost *= 0.8
             Else
-                dblReservedCost *= 0.9
-                dblDesignatedCost *= 0.9
+                decReservedCost *= 0.9
+                decDesignatedCost *= 0.9
             End If
         End If
-        radReservedSeat.Text = $"Reserved Seat: {dblReservedCost}"
-        radDesignatedSeat.Text = $"Designated Seat at Check-In: {dblDesignatedCost}"
+        radReservedSeat.Text = $"Reserved Seat: ${decReservedCost}"
+        radDesignatedSeat.Text = $"Designated Seat at Check-In: ${decDesignatedCost}"
         If radReservedSeat.Checked = True Then
-            dblFinalFlightCost = dblReservedCost
+            dblFinalFlightCost = decReservedCost
+            txtSeatNumber.Text = ""
         Else
-            dblFinalFlightCost = dblDesignatedCost
+            dblFinalFlightCost = decDesignatedCost
         End If
     End Sub
 
     Private Sub SeatOption_Chosen(sender As Object, e As EventArgs) Handles radReservedSeat.CheckedChanged, radDesignatedSeat.CheckedChanged
         Call Calculate_Prices()
+        If radDesignatedSeat.Checked = True Then
+            txtSeatNumber.Enabled = False
+            txtSeatNumber.Text = "Check-In"
+        Else
+            txtSeatNumber.Enabled = True
+        End If
     End Sub
 
-    Private Sub txtSeatNumber_TextChanged(sender As Object, e As EventArgs) Handles txtSeatNumber.TextChanged
-        If TypeOf cboFlights.SelectedValue Is DataRowView OrElse cboFlights.SelectedValue Is Nothing Then
-            Exit Sub
-        Else
-            Dim strSeatQuery As String =
-                $"
-                SELECT strSeat
-                FROM TFlightPassengers
-                WHERE intFlightID = {cboFlights.SelectedValue}
-                "
-            If radReservedSeat.Checked = True Then
-                Using command As New SQLiteCommand(strSeatQuery, conn)
-                    Using reader As SQLiteDataReader = command.ExecuteReader()
-                        While reader.Read()
-                            For Each read In reader
-                                If txtSeatNumber.Text = reader.GetString(read) Then
-                                    txtSeatNumber.Text = ""
-                                    MessageBox.Show("That seat is already booked.")
-                                End If
-                            Next
-                        End While
-                    End Using
-                End Using
-            Else
-                txtSeatNumber.Enabled = False
-                txtSeatNumber.Text = "Check-In"
-            End If
-        End If
+    Private Sub numAge_ValueChanged(sender As Object, e As EventArgs) Handles numAge.ValueChanged
+        Call Calculate_Prices()
     End Sub
 End Class
