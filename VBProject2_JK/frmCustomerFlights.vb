@@ -142,6 +142,8 @@ Public Class frmCustomerFlights
     Private Sub Calculate_Prices()
         Dim intAge As Integer = numAge.Value
         Dim dblCost As Double = 250
+        Dim dblReservedCost As Double
+        Dim dblDesignatedCost As Double
         If intMilesFlown > 750 Then
             dblCost += 50
         End If
@@ -158,30 +160,31 @@ Public Class frmCustomerFlights
         If strDestination = "MIA" Then
             dblCost += 15
         End If
-        If radReservedSeat.Checked = True Then
-            dblCost += 125
-        End If
+        dblReservedCost = dblCost + 125
+        dblDesignatedCost = dblCost
         If intAge >= 65 Then
-            dblCost *= 0.8
+            dblReservedCost *= 0.8
+            dblDesignatedCost *= 0.8
         ElseIf intAge <= 5 Then
-            dblCost *= 0.35
+            dblReservedCost *= 0.35
+            dblDesignatedCost *= 0.35
         End If
         If intFlightsTaken >= 5 Then
             If intFlightsTaken >= 10 Then
-                dblCost *= 0.8
+                dblReservedCost *= 0.8
+                dblDesignatedCost *= 0.8
             Else
-                dblCost *= 0.9
+                dblReservedCost *= 0.9
+                dblDesignatedCost *= 0.9
             End If
         End If
+        radReservedSeat.Text = $"Reserved Seat: {dblReservedCost}"
+        radDesignatedSeat.Text = $"Designated Seat at Check-In: {dblDesignatedCost}"
         If radReservedSeat.Checked = True Then
-            radReservedSeat.Text = $"Reserved Seat: {dblCost}"
-            radDesignatedSeat.Text = $"Designated Seat at Check-In: {dblCost - 125}"
+            dblFinalFlightCost = dblReservedCost
         Else
-            radReservedSeat.Text = $"Reserved Seat: {dblCost + 125}"
-            radDesignatedSeat.Text = $"Designated Seat at Check-In: {dblCost}"
+            dblFinalFlightCost = dblDesignatedCost
         End If
-
-        dblFinalFlightCost = dblCost
     End Sub
 
     Private Sub SeatOption_Chosen(sender As Object, e As EventArgs) Handles radReservedSeat.CheckedChanged, radDesignatedSeat.CheckedChanged
