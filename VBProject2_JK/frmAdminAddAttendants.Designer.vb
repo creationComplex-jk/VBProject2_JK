@@ -42,6 +42,13 @@ Partial Class frmAdminAddAttendants
         ' 
         ' btnSubmit
         ' 
+        btnSubmit.BackColor = Color.FromArgb(CByte(64), CByte(64), CByte(64))
+        btnSubmit.FlatAppearance.BorderColor = Color.Black
+        btnSubmit.FlatAppearance.BorderSize = 4
+        btnSubmit.FlatAppearance.MouseDownBackColor = Color.FromArgb(CByte(64), CByte(64), CByte(64))
+        btnSubmit.FlatAppearance.MouseOverBackColor = Color.Gray
+        btnSubmit.FlatStyle = FlatStyle.Flat
+        btnSubmit.ForeColor = Color.White
         btnSubmit.Location = New Point(54, 23)
         btnSubmit.Name = "btnSubmit"
         btnSubmit.Size = New Size(122, 198)
@@ -131,6 +138,13 @@ Partial Class frmAdminAddAttendants
         ' 
         ' btnExit
         ' 
+        btnExit.BackColor = Color.FromArgb(CByte(64), CByte(64), CByte(64))
+        btnExit.FlatAppearance.BorderColor = Color.Black
+        btnExit.FlatAppearance.BorderSize = 4
+        btnExit.FlatAppearance.MouseDownBackColor = Color.FromArgb(CByte(64), CByte(64), CByte(64))
+        btnExit.FlatAppearance.MouseOverBackColor = Color.Gray
+        btnExit.FlatStyle = FlatStyle.Flat
+        btnExit.ForeColor = Color.White
         btnExit.Location = New Point(54, 264)
         btnExit.Name = "btnExit"
         btnExit.Size = New Size(122, 236)
@@ -174,6 +188,7 @@ Partial Class frmAdminAddAttendants
         ' 
         AutoScaleDimensions = New SizeF(13F, 30F)
         AutoScaleMode = AutoScaleMode.Font
+        BackColor = Color.Gray
         ClientSize = New Size(724, 518)
         Controls.Add(txtPassword)
         Controls.Add(txtID)
@@ -192,6 +207,7 @@ Partial Class frmAdminAddAttendants
         Controls.Add(txtFirstName)
         Controls.Add(btnSubmit)
         Font = New Font("Comic Sans MS", 13F)
+        FormBorderStyle = FormBorderStyle.FixedDialog
         Margin = New Padding(5, 6, 5, 6)
         Name = "frmAdminAddAttendants"
         Text = "Attendant Creation"

@@ -98,6 +98,7 @@ Partial Class frmOverallStatistics
         ' 
         ' lstPilots
         ' 
+        lstPilots.BackColor = SystemColors.ControlLight
         lstPilots.FormattingEnabled = True
         lstPilots.Location = New Point(482, 426)
         lstPilots.Margin = New Padding(5, 4, 5, 4)
@@ -107,6 +108,7 @@ Partial Class frmOverallStatistics
         ' 
         ' lstAttendants
         ' 
+        lstAttendants.BackColor = SystemColors.ControlLight
         lstAttendants.FormattingEnabled = True
         lstAttendants.Location = New Point(482, 27)
         lstAttendants.Margin = New Padding(5, 4, 5, 4)
@@ -116,6 +118,13 @@ Partial Class frmOverallStatistics
         ' 
         ' btnExit
         ' 
+        btnExit.BackColor = Color.FromArgb(CByte(64), CByte(64), CByte(64))
+        btnExit.FlatAppearance.BorderColor = Color.Black
+        btnExit.FlatAppearance.BorderSize = 4
+        btnExit.FlatAppearance.MouseDownBackColor = Color.FromArgb(CByte(64), CByte(64), CByte(64))
+        btnExit.FlatAppearance.MouseOverBackColor = Color.Gray
+        btnExit.FlatStyle = FlatStyle.Flat
+        btnExit.ForeColor = Color.White
         btnExit.Location = New Point(97, 586)
         btnExit.Name = "btnExit"
         btnExit.Size = New Size(225, 112)
@@ -127,6 +136,7 @@ Partial Class frmOverallStatistics
         ' 
         AutoScaleDimensions = New SizeF(13F, 30F)
         AutoScaleMode = AutoScaleMode.Font
+        BackColor = Color.Gray
         ClientSize = New Size(1130, 792)
         Controls.Add(btnExit)
         Controls.Add(lstAttendants)
@@ -138,6 +148,7 @@ Partial Class frmOverallStatistics
         Controls.Add(Label2)
         Controls.Add(Label1)
         Font = New Font("Comic Sans MS", 13F)
+        FormBorderStyle = FormBorderStyle.FixedDialog
         Margin = New Padding(5, 4, 5, 4)
         Name = "frmOverallStatistics"
         Text = "Statistics"

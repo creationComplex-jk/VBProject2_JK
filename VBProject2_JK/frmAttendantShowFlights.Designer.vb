@@ -61,6 +61,13 @@ Partial Class frmAttendantShowFlights
         ' 
         ' btnExit
         ' 
+        btnExit.BackColor = Color.FromArgb(CByte(64), CByte(64), CByte(64))
+        btnExit.FlatAppearance.BorderColor = Color.Black
+        btnExit.FlatAppearance.BorderSize = 4
+        btnExit.FlatAppearance.MouseDownBackColor = Color.FromArgb(CByte(64), CByte(64), CByte(64))
+        btnExit.FlatAppearance.MouseOverBackColor = Color.Gray
+        btnExit.FlatStyle = FlatStyle.Flat
+        btnExit.ForeColor = Color.White
         btnExit.Location = New Point(1332, 108)
         btnExit.Name = "btnExit"
         btnExit.Size = New Size(122, 327)
@@ -70,6 +77,7 @@ Partial Class frmAttendantShowFlights
         ' 
         ' lstAttendantFlights
         ' 
+        lstAttendantFlights.BackColor = SystemColors.ControlLight
         lstAttendantFlights.FormattingEnabled = True
         lstAttendantFlights.Location = New Point(18, 58)
         lstAttendantFlights.Name = "lstAttendantFlights"
@@ -80,6 +88,7 @@ Partial Class frmAttendantShowFlights
         ' 
         AutoScaleDimensions = New SizeF(13F, 30F)
         AutoScaleMode = AutoScaleMode.Font
+        BackColor = Color.Gray
         ClientSize = New Size(1479, 600)
         Controls.Add(lblTotalMilesFlown)
         Controls.Add(Label2)
@@ -87,6 +96,7 @@ Partial Class frmAttendantShowFlights
         Controls.Add(btnExit)
         Controls.Add(lstAttendantFlights)
         Font = New Font("Comic Sans MS", 13F)
+        FormBorderStyle = FormBorderStyle.FixedDialog
         Margin = New Padding(5, 4, 5, 4)
         Name = "frmAttendantShowFlights"
         Text = "Assigned Flights"

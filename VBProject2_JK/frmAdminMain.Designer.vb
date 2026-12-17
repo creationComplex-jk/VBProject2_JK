@@ -30,6 +30,13 @@ Partial Class frmAdminMain
         ' 
         ' btnManagePilots
         ' 
+        btnManagePilots.BackColor = Color.FromArgb(CByte(64), CByte(64), CByte(64))
+        btnManagePilots.FlatAppearance.BorderColor = Color.Black
+        btnManagePilots.FlatAppearance.BorderSize = 4
+        btnManagePilots.FlatAppearance.MouseDownBackColor = Color.FromArgb(CByte(64), CByte(64), CByte(64))
+        btnManagePilots.FlatAppearance.MouseOverBackColor = Color.Gray
+        btnManagePilots.FlatStyle = FlatStyle.Flat
+        btnManagePilots.ForeColor = Color.White
         btnManagePilots.Location = New Point(50, 44)
         btnManagePilots.Margin = New Padding(5, 4, 5, 4)
         btnManagePilots.Name = "btnManagePilots"
@@ -40,6 +47,13 @@ Partial Class frmAdminMain
         ' 
         ' btnManageAttendants
         ' 
+        btnManageAttendants.BackColor = Color.FromArgb(CByte(64), CByte(64), CByte(64))
+        btnManageAttendants.FlatAppearance.BorderColor = Color.Black
+        btnManageAttendants.FlatAppearance.BorderSize = 4
+        btnManageAttendants.FlatAppearance.MouseDownBackColor = Color.FromArgb(CByte(64), CByte(64), CByte(64))
+        btnManageAttendants.FlatAppearance.MouseOverBackColor = Color.Gray
+        btnManageAttendants.FlatStyle = FlatStyle.Flat
+        btnManageAttendants.ForeColor = Color.White
         btnManageAttendants.Location = New Point(334, 44)
         btnManageAttendants.Margin = New Padding(5, 4, 5, 4)
         btnManageAttendants.Name = "btnManageAttendants"
@@ -50,6 +64,13 @@ Partial Class frmAdminMain
         ' 
         ' btnExit
         ' 
+        btnExit.BackColor = Color.FromArgb(CByte(64), CByte(64), CByte(64))
+        btnExit.FlatAppearance.BorderColor = Color.Black
+        btnExit.FlatAppearance.BorderSize = 4
+        btnExit.FlatAppearance.MouseDownBackColor = Color.FromArgb(CByte(64), CByte(64), CByte(64))
+        btnExit.FlatAppearance.MouseOverBackColor = Color.Gray
+        btnExit.FlatStyle = FlatStyle.Flat
+        btnExit.ForeColor = Color.White
         btnExit.Location = New Point(334, 224)
         btnExit.Name = "btnExit"
         btnExit.Size = New Size(215, 104)
@@ -59,6 +80,13 @@ Partial Class frmAdminMain
         ' 
         ' btnAdminFlights
         ' 
+        btnAdminFlights.BackColor = Color.FromArgb(CByte(64), CByte(64), CByte(64))
+        btnAdminFlights.FlatAppearance.BorderColor = Color.Black
+        btnAdminFlights.FlatAppearance.BorderSize = 4
+        btnAdminFlights.FlatAppearance.MouseDownBackColor = Color.FromArgb(CByte(64), CByte(64), CByte(64))
+        btnAdminFlights.FlatAppearance.MouseOverBackColor = Color.Gray
+        btnAdminFlights.FlatStyle = FlatStyle.Flat
+        btnAdminFlights.ForeColor = Color.White
         btnAdminFlights.Location = New Point(50, 224)
         btnAdminFlights.Name = "btnAdminFlights"
         btnAdminFlights.Size = New Size(228, 104)
@@ -70,12 +98,14 @@ Partial Class frmAdminMain
         ' 
         AutoScaleDimensions = New SizeF(13F, 30F)
         AutoScaleMode = AutoScaleMode.Font
+        BackColor = Color.Gray
         ClientSize = New Size(600, 363)
         Controls.Add(btnAdminFlights)
         Controls.Add(btnExit)
         Controls.Add(btnManageAttendants)
         Controls.Add(btnManagePilots)
         Font = New Font("Comic Sans MS", 13F)
+        FormBorderStyle = FormBorderStyle.FixedDialog
         Margin = New Padding(5, 4, 5, 4)
         Name = "frmAdminMain"
         Text = "Administration Menu"

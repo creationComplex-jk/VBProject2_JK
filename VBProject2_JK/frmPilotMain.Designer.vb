@@ -29,6 +29,13 @@ Partial Class frmPilotMain
         ' 
         ' btnUpdatePilots
         ' 
+        btnUpdatePilots.BackColor = Color.FromArgb(CByte(64), CByte(64), CByte(64))
+        btnUpdatePilots.FlatAppearance.BorderColor = Color.Black
+        btnUpdatePilots.FlatAppearance.BorderSize = 4
+        btnUpdatePilots.FlatAppearance.MouseDownBackColor = Color.FromArgb(CByte(64), CByte(64), CByte(64))
+        btnUpdatePilots.FlatAppearance.MouseOverBackColor = Color.Gray
+        btnUpdatePilots.FlatStyle = FlatStyle.Flat
+        btnUpdatePilots.ForeColor = Color.White
         btnUpdatePilots.Location = New Point(44, 45)
         btnUpdatePilots.Margin = New Padding(5, 4, 5, 4)
         btnUpdatePilots.Name = "btnUpdatePilots"
@@ -39,6 +46,13 @@ Partial Class frmPilotMain
         ' 
         ' btnShowPilotFlights
         ' 
+        btnShowPilotFlights.BackColor = Color.FromArgb(CByte(64), CByte(64), CByte(64))
+        btnShowPilotFlights.FlatAppearance.BorderColor = Color.Black
+        btnShowPilotFlights.FlatAppearance.BorderSize = 4
+        btnShowPilotFlights.FlatAppearance.MouseDownBackColor = Color.FromArgb(CByte(64), CByte(64), CByte(64))
+        btnShowPilotFlights.FlatAppearance.MouseOverBackColor = Color.Gray
+        btnShowPilotFlights.FlatStyle = FlatStyle.Flat
+        btnShowPilotFlights.ForeColor = Color.White
         btnShowPilotFlights.Location = New Point(44, 208)
         btnShowPilotFlights.Margin = New Padding(5, 4, 5, 4)
         btnShowPilotFlights.Name = "btnShowPilotFlights"
@@ -49,6 +63,13 @@ Partial Class frmPilotMain
         ' 
         ' btnExit
         ' 
+        btnExit.BackColor = Color.FromArgb(CByte(64), CByte(64), CByte(64))
+        btnExit.FlatAppearance.BorderColor = Color.Black
+        btnExit.FlatAppearance.BorderSize = 4
+        btnExit.FlatAppearance.MouseDownBackColor = Color.FromArgb(CByte(64), CByte(64), CByte(64))
+        btnExit.FlatAppearance.MouseOverBackColor = Color.Gray
+        btnExit.FlatStyle = FlatStyle.Flat
+        btnExit.ForeColor = Color.White
         btnExit.Location = New Point(44, 364)
         btnExit.Name = "btnExit"
         btnExit.Size = New Size(192, 108)
@@ -60,11 +81,13 @@ Partial Class frmPilotMain
         ' 
         AutoScaleDimensions = New SizeF(13F, 30F)
         AutoScaleMode = AutoScaleMode.Font
+        BackColor = Color.Gray
         ClientSize = New Size(278, 511)
         Controls.Add(btnExit)
         Controls.Add(btnShowPilotFlights)
         Controls.Add(btnUpdatePilots)
         Font = New Font("Comic Sans MS", 13F)
+        FormBorderStyle = FormBorderStyle.FixedDialog
         Margin = New Padding(5, 4, 5, 4)
         Name = "frmPilotMain"
         Text = "Pilot Menu"

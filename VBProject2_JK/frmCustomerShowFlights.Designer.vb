@@ -31,6 +31,7 @@ Partial Class frmCustomerShowFlights
         ' 
         ' lstCustomerFlights
         ' 
+        lstCustomerFlights.BackColor = SystemColors.ControlLight
         lstCustomerFlights.FormattingEnabled = True
         lstCustomerFlights.Location = New Point(34, 75)
         lstCustomerFlights.Name = "lstCustomerFlights"
@@ -39,6 +40,13 @@ Partial Class frmCustomerShowFlights
         ' 
         ' btnExit
         ' 
+        btnExit.BackColor = Color.FromArgb(CByte(64), CByte(64), CByte(64))
+        btnExit.FlatAppearance.BorderColor = Color.Black
+        btnExit.FlatAppearance.BorderSize = 4
+        btnExit.FlatAppearance.MouseDownBackColor = Color.FromArgb(CByte(64), CByte(64), CByte(64))
+        btnExit.FlatAppearance.MouseOverBackColor = Color.Gray
+        btnExit.FlatStyle = FlatStyle.Flat
+        btnExit.ForeColor = Color.White
         btnExit.Location = New Point(1349, 124)
         btnExit.Name = "btnExit"
         btnExit.Size = New Size(122, 327)
@@ -80,6 +88,7 @@ Partial Class frmCustomerShowFlights
         ' 
         AutoScaleDimensions = New SizeF(13F, 30F)
         AutoScaleMode = AutoScaleMode.Font
+        BackColor = Color.Gray
         ClientSize = New Size(1519, 584)
         Controls.Add(lblTotalMilesFlown)
         Controls.Add(Label2)
@@ -87,6 +96,7 @@ Partial Class frmCustomerShowFlights
         Controls.Add(btnExit)
         Controls.Add(lstCustomerFlights)
         Font = New Font("Comic Sans MS", 13F)
+        FormBorderStyle = FormBorderStyle.FixedDialog
         Margin = New Padding(5, 6, 5, 6)
         Name = "frmCustomerShowFlights"
         Text = "Reserved Flights"

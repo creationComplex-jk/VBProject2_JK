@@ -40,7 +40,7 @@ Partial Class frmCustomerFlights
         ' cboFlights
         ' 
         cboFlights.FormattingEnabled = True
-        cboFlights.Location = New Point(202, 99)
+        cboFlights.Location = New Point(202, 47)
         cboFlights.Margin = New Padding(5, 4, 5, 4)
         cboFlights.Name = "cboFlights"
         cboFlights.Size = New Size(243, 38)
@@ -57,7 +57,7 @@ Partial Class frmCustomerFlights
         ' Label1
         ' 
         Label1.AutoSize = True
-        Label1.Location = New Point(102, 99)
+        Label1.Location = New Point(102, 47)
         Label1.Margin = New Padding(5, 0, 5, 0)
         Label1.Name = "Label1"
         Label1.Size = New Size(90, 30)
@@ -76,6 +76,13 @@ Partial Class frmCustomerFlights
         ' 
         ' btnSubmit
         ' 
+        btnSubmit.BackColor = Color.FromArgb(CByte(64), CByte(64), CByte(64))
+        btnSubmit.FlatAppearance.BorderColor = Color.Black
+        btnSubmit.FlatAppearance.BorderSize = 4
+        btnSubmit.FlatAppearance.MouseDownBackColor = Color.FromArgb(CByte(64), CByte(64), CByte(64))
+        btnSubmit.FlatAppearance.MouseOverBackColor = Color.Gray
+        btnSubmit.FlatStyle = FlatStyle.Flat
+        btnSubmit.ForeColor = Color.White
         btnSubmit.Location = New Point(35, 459)
         btnSubmit.Margin = New Padding(5, 4, 5, 4)
         btnSubmit.Name = "btnSubmit"
@@ -86,6 +93,13 @@ Partial Class frmCustomerFlights
         ' 
         ' btnExit
         ' 
+        btnExit.BackColor = Color.FromArgb(CByte(64), CByte(64), CByte(64))
+        btnExit.FlatAppearance.BorderColor = Color.Black
+        btnExit.FlatAppearance.BorderSize = 4
+        btnExit.FlatAppearance.MouseDownBackColor = Color.FromArgb(CByte(64), CByte(64), CByte(64))
+        btnExit.FlatAppearance.MouseOverBackColor = Color.Gray
+        btnExit.FlatStyle = FlatStyle.Flat
+        btnExit.ForeColor = Color.White
         btnExit.Location = New Point(320, 459)
         btnExit.Name = "btnExit"
         btnExit.Size = New Size(226, 94)
@@ -95,7 +109,7 @@ Partial Class frmCustomerFlights
         ' 
         ' numAge
         ' 
-        numAge.Location = New Point(202, 173)
+        numAge.Location = New Point(202, 121)
         numAge.Maximum = New Decimal(New Integer() {200, 0, 0, 0})
         numAge.Name = "numAge"
         numAge.Size = New Size(150, 38)
@@ -104,7 +118,7 @@ Partial Class frmCustomerFlights
         ' Label3
         ' 
         Label3.AutoSize = True
-        Label3.Location = New Point(102, 175)
+        Label3.Location = New Point(102, 123)
         Label3.Name = "Label3"
         Label3.Size = New Size(60, 30)
         Label3.TabIndex = 27
@@ -150,6 +164,7 @@ Partial Class frmCustomerFlights
         ' 
         AutoScaleDimensions = New SizeF(13F, 30F)
         AutoScaleMode = AutoScaleMode.Font
+        BackColor = Color.Gray
         ClientSize = New Size(582, 579)
         Controls.Add(GroupBox1)
         Controls.Add(Label3)
@@ -161,6 +176,7 @@ Partial Class frmCustomerFlights
         Controls.Add(txtSeatNumber)
         Controls.Add(cboFlights)
         Font = New Font("Comic Sans MS", 13F)
+        FormBorderStyle = FormBorderStyle.FixedDialog
         Margin = New Padding(5, 4, 5, 4)
         Name = "frmCustomerFlights"
         Text = "Book Flight"

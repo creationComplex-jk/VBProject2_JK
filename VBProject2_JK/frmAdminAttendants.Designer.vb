@@ -29,6 +29,13 @@ Partial Class frmAdminAttendants
         ' 
         ' btnAddAttendantFlights
         ' 
+        btnAddAttendantFlights.BackColor = Color.FromArgb(CByte(64), CByte(64), CByte(64))
+        btnAddAttendantFlights.FlatAppearance.BorderColor = Color.Black
+        btnAddAttendantFlights.FlatAppearance.BorderSize = 4
+        btnAddAttendantFlights.FlatAppearance.MouseDownBackColor = Color.FromArgb(CByte(64), CByte(64), CByte(64))
+        btnAddAttendantFlights.FlatAppearance.MouseOverBackColor = Color.Gray
+        btnAddAttendantFlights.FlatStyle = FlatStyle.Flat
+        btnAddAttendantFlights.ForeColor = Color.White
         btnAddAttendantFlights.Location = New Point(20, 182)
         btnAddAttendantFlights.Margin = New Padding(5, 4, 5, 4)
         btnAddAttendantFlights.Name = "btnAddAttendantFlights"
@@ -39,6 +46,13 @@ Partial Class frmAdminAttendants
         ' 
         ' btnAddAttendants
         ' 
+        btnAddAttendants.BackColor = Color.FromArgb(CByte(64), CByte(64), CByte(64))
+        btnAddAttendants.FlatAppearance.BorderColor = Color.Black
+        btnAddAttendants.FlatAppearance.BorderSize = 4
+        btnAddAttendants.FlatAppearance.MouseDownBackColor = Color.FromArgb(CByte(64), CByte(64), CByte(64))
+        btnAddAttendants.FlatAppearance.MouseOverBackColor = Color.Gray
+        btnAddAttendants.FlatStyle = FlatStyle.Flat
+        btnAddAttendants.ForeColor = Color.White
         btnAddAttendants.Location = New Point(20, 18)
         btnAddAttendants.Margin = New Padding(5, 4, 5, 4)
         btnAddAttendants.Name = "btnAddAttendants"
@@ -49,6 +63,13 @@ Partial Class frmAdminAttendants
         ' 
         ' btnExit
         ' 
+        btnExit.BackColor = Color.FromArgb(CByte(64), CByte(64), CByte(64))
+        btnExit.FlatAppearance.BorderColor = Color.Black
+        btnExit.FlatAppearance.BorderSize = 4
+        btnExit.FlatAppearance.MouseDownBackColor = Color.FromArgb(CByte(64), CByte(64), CByte(64))
+        btnExit.FlatAppearance.MouseOverBackColor = Color.Gray
+        btnExit.FlatStyle = FlatStyle.Flat
+        btnExit.ForeColor = Color.White
         btnExit.Location = New Point(20, 350)
         btnExit.Name = "btnExit"
         btnExit.Size = New Size(228, 115)
@@ -60,11 +81,13 @@ Partial Class frmAdminAttendants
         ' 
         AutoScaleDimensions = New SizeF(13F, 30F)
         AutoScaleMode = AutoScaleMode.Font
+        BackColor = Color.Gray
         ClientSize = New Size(280, 489)
         Controls.Add(btnExit)
         Controls.Add(btnAddAttendantFlights)
         Controls.Add(btnAddAttendants)
         Font = New Font("Comic Sans MS", 13F)
+        FormBorderStyle = FormBorderStyle.FixedDialog
         Margin = New Padding(5, 4, 5, 4)
         Name = "frmAdminAttendants"
         Text = "Manage Attendants"

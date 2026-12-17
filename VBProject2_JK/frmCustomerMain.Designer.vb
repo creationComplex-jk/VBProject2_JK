@@ -30,6 +30,13 @@ Partial Class frmCustomerMain
         ' 
         ' btnUpdateCustomer
         ' 
+        btnUpdateCustomer.BackColor = Color.FromArgb(CByte(64), CByte(64), CByte(64))
+        btnUpdateCustomer.FlatAppearance.BorderColor = Color.Black
+        btnUpdateCustomer.FlatAppearance.BorderSize = 4
+        btnUpdateCustomer.FlatAppearance.MouseDownBackColor = Color.FromArgb(CByte(64), CByte(64), CByte(64))
+        btnUpdateCustomer.FlatAppearance.MouseOverBackColor = Color.Gray
+        btnUpdateCustomer.FlatStyle = FlatStyle.Flat
+        btnUpdateCustomer.ForeColor = Color.White
         btnUpdateCustomer.Location = New Point(42, 43)
         btnUpdateCustomer.Margin = New Padding(5, 4, 5, 4)
         btnUpdateCustomer.Name = "btnUpdateCustomer"
@@ -40,6 +47,13 @@ Partial Class frmCustomerMain
         ' 
         ' btnCustomerFlights
         ' 
+        btnCustomerFlights.BackColor = Color.FromArgb(CByte(64), CByte(64), CByte(64))
+        btnCustomerFlights.FlatAppearance.BorderColor = Color.Black
+        btnCustomerFlights.FlatAppearance.BorderSize = 4
+        btnCustomerFlights.FlatAppearance.MouseDownBackColor = Color.FromArgb(CByte(64), CByte(64), CByte(64))
+        btnCustomerFlights.FlatAppearance.MouseOverBackColor = Color.Gray
+        btnCustomerFlights.FlatStyle = FlatStyle.Flat
+        btnCustomerFlights.ForeColor = Color.White
         btnCustomerFlights.Location = New Point(350, 43)
         btnCustomerFlights.Margin = New Padding(5, 4, 5, 4)
         btnCustomerFlights.Name = "btnCustomerFlights"
@@ -50,6 +64,13 @@ Partial Class frmCustomerMain
         ' 
         ' btnShowFlights
         ' 
+        btnShowFlights.BackColor = Color.FromArgb(CByte(64), CByte(64), CByte(64))
+        btnShowFlights.FlatAppearance.BorderColor = Color.Black
+        btnShowFlights.FlatAppearance.BorderSize = 4
+        btnShowFlights.FlatAppearance.MouseDownBackColor = Color.FromArgb(CByte(64), CByte(64), CByte(64))
+        btnShowFlights.FlatAppearance.MouseOverBackColor = Color.Gray
+        btnShowFlights.FlatStyle = FlatStyle.Flat
+        btnShowFlights.ForeColor = Color.White
         btnShowFlights.Location = New Point(42, 260)
         btnShowFlights.Margin = New Padding(5, 4, 5, 4)
         btnShowFlights.Name = "btnShowFlights"
@@ -60,6 +81,13 @@ Partial Class frmCustomerMain
         ' 
         ' btnExit
         ' 
+        btnExit.BackColor = Color.FromArgb(CByte(64), CByte(64), CByte(64))
+        btnExit.FlatAppearance.BorderColor = Color.Black
+        btnExit.FlatAppearance.BorderSize = 4
+        btnExit.FlatAppearance.MouseDownBackColor = Color.FromArgb(CByte(64), CByte(64), CByte(64))
+        btnExit.FlatAppearance.MouseOverBackColor = Color.Gray
+        btnExit.FlatStyle = FlatStyle.Flat
+        btnExit.ForeColor = Color.White
         btnExit.Location = New Point(350, 260)
         btnExit.Name = "btnExit"
         btnExit.Size = New Size(229, 154)
@@ -71,12 +99,14 @@ Partial Class frmCustomerMain
         ' 
         AutoScaleDimensions = New SizeF(13F, 30F)
         AutoScaleMode = AutoScaleMode.Font
+        BackColor = Color.Gray
         ClientSize = New Size(622, 455)
         Controls.Add(btnExit)
         Controls.Add(btnShowFlights)
         Controls.Add(btnCustomerFlights)
         Controls.Add(btnUpdateCustomer)
         Font = New Font("Comic Sans MS", 13F)
+        FormBorderStyle = FormBorderStyle.FixedDialog
         Margin = New Padding(5, 4, 5, 4)
         Name = "frmCustomerMain"
         Text = "Customer Menu"
