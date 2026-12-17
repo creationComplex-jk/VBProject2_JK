@@ -134,11 +134,14 @@ Partial Class frmCustomerFlights
         ' 
         ' GroupBox1
         ' 
+        GroupBox1.BackColor = SystemColors.Control
         GroupBox1.Controls.Add(radDesignatedSeat)
         GroupBox1.Controls.Add(radReservedSeat)
+        GroupBox1.FlatStyle = FlatStyle.Flat
+        GroupBox1.ForeColor = SystemColors.ActiveCaptionText
         GroupBox1.Location = New Point(73, 217)
         GroupBox1.Name = "GroupBox1"
-        GroupBox1.Size = New Size(356, 139)
+        GroupBox1.Size = New Size(473, 139)
         GroupBox1.TabIndex = 30
         GroupBox1.TabStop = False
         GroupBox1.Text = "grpSeat"

@@ -78,7 +78,7 @@ Public Class frmCustomerFlights
             End Using
 
             Dim strPlaneQuery As String =
-                    $"
+                $"
                 SELECT strPlaneType
                 FROM TFlights JOIN TPlanes JOIN TPlaneTypes
                 ON TFlights.intPlaneID = TPlanes.intPlaneID AND TPlanes.intPlaneTypeID = TPlaneTypes.intPlaneTypeID
@@ -92,7 +92,7 @@ Public Class frmCustomerFlights
             End Using
 
             Dim strDestinationQuery As String =
-                    $"
+                $"
                 SELECT TAirports.strAirportCode
                 FROM TFlights JOIN TAirports
                 ON TFlights.intToAirportID = TAirports.intAirportID
@@ -111,9 +111,9 @@ Public Class frmCustomerFlights
         Dim intNextPrimaryKey As Integer
         Dim strKeyQuery As String =
             "
-                SELECT MAX(intFlightPassengerID) + 1
-                FROM TFlightPassengers
-                "
+            SELECT MAX(intFlightPassengerID) + 1
+            FROM TFlightPassengers
+            "
         Using command As New SQLiteCommand(strKeyQuery, conn)
             Using reader As SQLiteDataReader = command.ExecuteReader()
                 reader.Read()
@@ -186,5 +186,30 @@ Public Class frmCustomerFlights
 
     Private Sub SeatOption_Chosen(sender As Object, e As EventArgs) Handles radReservedSeat.CheckedChanged, radDesignatedSeat.CheckedChanged
         Call Calculate_Prices()
+    End Sub
+
+    Private Sub txtSeatNumber_TextChanged(sender As Object, e As EventArgs) Handles txtSeatNumber.TextChanged
+        If TypeOf cboFlights.SelectedValue Is DataRowView OrElse cboFlights.SelectedValue Is Nothing Then
+            Exit Sub
+        Else
+            Dim strSeatQuery As String =
+                $"
+                SELECT strSeat
+                FROM TFlightPassengers
+                WHERE intFlightID = {cboFlights.SelectedValue}
+                "
+            Using command As New SQLiteCommand
+                Using reader As SQLiteDataReader = command.ExecuteReader()
+                    While reader.Read()
+                        For Each read In reader
+                            If txtSeatNumber.Text = reader.GetString(read) Then
+                                txtSeatNumber.Text = ""
+                                MessageBox.Show("That seat is already booked.")
+                            End If
+                        Next
+                    End While
+                End Using
+            End Using
+        End If
     End Sub
 End Class
